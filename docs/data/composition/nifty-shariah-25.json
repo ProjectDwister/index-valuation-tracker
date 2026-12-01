@@ -1,122 +1,122 @@
 {
   "slug": "nifty-shariah-25",
   "index_name": "NIFTY Shariah 25",
-  "as_of": "2026-10-30",
+  "as_of": "2026-11-30",
   "source": "NSE Indices — Index factsheet (top constituents)",
   "source_url": "https://www.niftyindices.com/Factsheet/Factsheet_nifty_Shariah25.pdf",
   "source_type": "official_nse_indices_factsheet",
   "completeness": "partial (top stocks)",
   "stock_count": 25,
-  "weight_coverage": 61.22,
-  "top10_weight": 61.22,
+  "weight_coverage": 61.36,
+  "top10_weight": 61.36,
   "coverage_note": "Partial composition: the official factsheet shows only its top constituents. Other stocks and their individual weights are not listed here.",
   "holdings": [
     {
       "name": "Tata Consultancy Services Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 11.33
+      "weight": 10.89
     },
     {
       "name": "Sun Pharmaceutical Industries Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 8.35
+      "weight": 8.56
     },
     {
       "name": "Hindustan Unilever Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 7.34
-    },
-    {
-      "name": "HCL Technologies Ltd.",
-      "symbol": "",
-      "sector": "",
-      "weight": 6.67
+      "weight": 7.82
     },
     {
       "name": "UltraTech Cement Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 5.8
+      "weight": 6.23
+    },
+    {
+      "name": "HCL Technologies Ltd.",
+      "symbol": "",
+      "sector": "",
+      "weight": 6.2
     },
     {
       "name": "Tech Mahindra Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 5.04
+      "weight": 4.96
     },
     {
       "name": "Asian Paints Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 4.65
+      "weight": 4.72
     },
     {
       "name": "Trent Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 4.45
-    },
-    {
-      "name": "Oil & Natural Gas Corporation Ltd.",
-      "symbol": "",
-      "sector": "",
-      "weight": 3.88
+      "weight": 4.52
     },
     {
       "name": "Nestle India Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 3.71
+      "weight": 3.9
+    },
+    {
+      "name": "Oil & Natural Gas Corporation Ltd.",
+      "symbol": "",
+      "sector": "",
+      "weight": 3.56
     }
   ],
   "sectors": [
     {
       "name": "Information Technology",
       "count": null,
-      "weight": 25.97
+      "weight": 25.14
     },
     {
       "name": "Fast Moving Consumer Goods",
       "count": null,
-      "weight": 17.89
+      "weight": 18.61
     },
     {
       "name": "Healthcare",
       "count": null,
-      "weight": 17.61
+      "weight": 17.45
     },
     {
       "name": "Oil, Gas & Consumable Fuels",
       "count": null,
-      "weight": 8.43
+      "weight": 8.24
     },
     {
       "name": "Consumer Durables",
       "count": null,
-      "weight": 6.68
-    },
-    {
-      "name": "Automobile and Auto Components",
-      "count": null,
-      "weight": 6.04
+      "weight": 6.95
     },
     {
       "name": "Construction Materials",
       "count": null,
-      "weight": 5.8
+      "weight": 6.23
+    },
+    {
+      "name": "Automobile and Auto Components",
+      "count": null,
+      "weight": 6.19
     },
     {
       "name": "Capital Goods",
       "count": null,
-      "weight": 5.11
+      "weight": 4.67
     },
     {
       "name": "Consumer Services",
       "count": null,
-      "weight": 4.45
+      "weight": 4.52
     },
     {
       "name": "Chemicals",

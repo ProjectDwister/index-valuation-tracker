@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-01T01:23:28Z",
+  "generated_at": "2026-12-01T18:09:40Z",
   "report_month": "Nov 2026",
   "source_url": "https://www.niftyindices.com/Indices_-_Market_Capitalisation_and_Weightage/indices_dataNov2026.zip",
   "indices": {
@@ -476,12 +476,12 @@
       "file": "nifty-shariah-25.json",
       "name": "NIFTY Shariah 25",
       "available": true,
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "retrieved_on": null,
       "completeness": "partial (top stocks)",
       "stock_count": 25,
-      "weight_coverage": 61.22,
-      "top10_weight": 61.22,
+      "weight_coverage": 61.36,
+      "top10_weight": 61.36,
       "source_type": "official_nse_indices_factsheet"
     },
     "nifty-sme-emerge": {
@@ -500,24 +500,24 @@
       "file": "nifty100-esg.json",
       "name": "Nifty100 ESG",
       "available": true,
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "retrieved_on": null,
       "completeness": "partial (top stocks)",
       "stock_count": 79,
-      "weight_coverage": 40.63,
-      "top10_weight": 40.63,
+      "weight_coverage": 41.58,
+      "top10_weight": 41.58,
       "source_type": "official_nse_indices_factsheet"
     },
     "nifty100-enhanced-esg": {
       "file": "nifty100-enhanced-esg.json",
       "name": "Nifty100 Enhanced ESG",
       "available": true,
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "retrieved_on": null,
       "completeness": "partial (top stocks)",
       "stock_count": 77,
-      "weight_coverage": 40.73,
-      "top10_weight": 40.73,
+      "weight_coverage": 41.68,
+      "top10_weight": 41.68,
       "source_type": "official_nse_indices_factsheet"
     },
     "nifty100-equal-weight": {
@@ -584,12 +584,12 @@
       "file": "nifty50-shariah.json",
       "name": "Nifty50 Shariah",
       "available": true,
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "retrieved_on": null,
       "completeness": "partial (top stocks)",
       "stock_count": 17,
-      "weight_coverage": 78.38,
-      "top10_weight": 78.38,
+      "weight_coverage": 78.39,
+      "top10_weight": 78.39,
       "source_type": "official_nse_indices_factsheet"
     },
     "nifty50-value-20": {
@@ -608,12 +608,12 @@
       "file": "nifty500-shariah.json",
       "name": "Nifty500 Shariah",
       "available": true,
-      "as_of": "2026-10-30",
+      "as_of": "2026-11-30",
       "retrieved_on": null,
       "completeness": "partial (top stocks)",
       "stock_count": 204,
-      "weight_coverage": 31.69,
-      "top10_weight": 31.69,
+      "weight_coverage": 31.64,
+      "top10_weight": 31.64,
       "source_type": "official_nse_indices_factsheet"
     },
     "nifty500-value-50": {

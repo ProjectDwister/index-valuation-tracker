@@ -1,39 +1,39 @@
 {
   "slug": "nifty100-enhanced-esg",
   "index_name": "Nifty100 Enhanced ESG",
-  "as_of": "2026-10-30",
+  "as_of": "2026-11-30",
   "source": "NSE Indices — Index factsheet (top constituents)",
   "source_url": "https://www.niftyindices.com/Factsheet/Factsheet_NIFTY100_Enhanced_ESG_Index.pdf",
   "source_type": "official_nse_indices_factsheet",
   "completeness": "partial (top stocks)",
   "stock_count": 77,
-  "weight_coverage": 40.73,
-  "top10_weight": 40.73,
+  "weight_coverage": 41.68,
+  "top10_weight": 41.68,
   "coverage_note": "Partial composition: the official factsheet shows only its top constituents. Other stocks and their individual weights are not listed here.",
   "holdings": [
     {
       "name": "ICICI Bank Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 6.51
-    },
-    {
-      "name": "Infosys Ltd.",
-      "symbol": "",
-      "sector": "",
-      "weight": 5.55
+      "weight": 7.06
     },
     {
       "name": "Bharti Airtel Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 5.42
+      "weight": 5.31
+    },
+    {
+      "name": "Infosys Ltd.",
+      "symbol": "",
+      "sector": "",
+      "weight": 4.99
     },
     {
       "name": "HDFC Bank Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 4.36
+      "weight": 4.95
     },
     {
       "name": "Eternal Ltd.",
@@ -45,48 +45,48 @@
       "name": "Axis Bank Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 3.36
-    },
-    {
-      "name": "HCL Technologies Ltd.",
-      "symbol": "",
-      "sector": "",
-      "weight": 3.19
+      "weight": 3.46
     },
     {
       "name": "Bajaj Finance Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 2.96
+      "weight": 3.12
     },
     {
       "name": "State Bank of India",
       "symbol": "",
       "sector": "",
-      "weight": 2.76
+      "weight": 3.0
     },
     {
       "name": "Mahindra & Mahindra Ltd.",
       "symbol": "",
       "sector": "",
-      "weight": 2.68
+      "weight": 2.97
+    },
+    {
+      "name": "HCL Technologies Ltd.",
+      "symbol": "",
+      "sector": "",
+      "weight": 2.88
     }
   ],
   "sectors": [
     {
       "name": "Financial Services",
       "count": null,
-      "weight": 32.55
+      "weight": 34.33
     },
     {
       "name": "Information Technology",
       "count": null,
-      "weight": 14.05
+      "weight": 12.8
     },
     {
       "name": "Automobile and Auto Components",
       "count": null,
-      "weight": 11.71
+      "weight": 11.99
     },
     {
       "name": "Consumer Services",
@@ -96,62 +96,62 @@
     {
       "name": "Telecommunication",
       "count": null,
-      "weight": 5.42
+      "weight": 5.31
     },
     {
       "name": "Fast Moving Consumer Goods",
       "count": null,
-      "weight": 5.05
+      "weight": 5.12
     },
     {
       "name": "Power",
       "count": null,
-      "weight": 4.99
+      "weight": 4.55
     },
     {
       "name": "Healthcare",
       "count": null,
-      "weight": 3.6
+      "weight": 3.74
     },
     {
       "name": "Metals & Mining",
       "count": null,
-      "weight": 3.5
+      "weight": 3.27
     },
     {
       "name": "Capital Goods",
       "count": null,
-      "weight": 3.32
+      "weight": 3.19
     },
     {
       "name": "Oil, Gas & Consumable Fuels",
       "count": null,
-      "weight": 3.0
+      "weight": 3.04
     },
     {
       "name": "Consumer Durables",
       "count": null,
-      "weight": 2.61
+      "weight": 2.53
     },
     {
       "name": "Construction Materials",
       "count": null,
-      "weight": 1.83
+      "weight": 1.86
     },
     {
       "name": "Chemicals",
       "count": null,
-      "weight": 0.87
+      "weight": 0.84
     },
     {
       "name": "Services",
       "count": null,
-      "weight": 0.87
+      "weight": 0.78
     },
     {
       "name": "Realty",
       "count": null,
-      "weight": 0.39
+      "weight": 0.41
     }
   ]
 }
