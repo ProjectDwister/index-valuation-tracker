@@ -9,10 +9,15 @@ on:
         default: false
         type: boolean
   schedule:
-    # Two chances after the NSE close. The second checks whether data is already current.
+    # Off-hour retries after close, plus a daily next-morning catch-up.
+    # Every run checks freshness before doing any expensive work.
     - cron: '17 18 * * 1-5'
       timezone: 'Asia/Kolkata'
     - cron: '47 21 * * 1-5'
+      timezone: 'Asia/Kolkata'
+    - cron: '17 23 * * 1-5'
+      timezone: 'Asia/Kolkata'
+    - cron: '17 7 * * *'
       timezone: 'Asia/Kolkata'
   push:
     branches: ['main']
@@ -41,11 +46,12 @@ concurrency:
 jobs:
   update-and-deploy:
     outputs:
-      needs_deploy: ${{ github.event_name != 'schedule' || steps.freshness.outputs.needs_deploy == 'true' }}
+      needs_deploy: ${{ steps.freshness.outputs.needs_deploy == 'true' }}
       artifact_name: ${{ steps.publication.outputs.artifact_name }}
       artifact_id: ${{ steps.pages_artifact.outputs.artifact_id }}
       as_of: ${{ steps.publication.outputs.as_of }}
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     environment:
       name: github-pages
 
@@ -59,7 +65,8 @@ jobs:
 
       - name: Check repository and live website freshness
         id: freshness
-        if: github.event_name == 'schedule'
+        env:
+          FORCE_TEST_REFRESH: ${{ github.event_name == 'workflow_dispatch' && inputs.test_email_alert || false }}
         run: |
           python3 - <<'PY'
           import json
@@ -82,7 +89,8 @@ jobs:
               raise RuntimeError(f"NSE holiday calendar does not cover {target.year}")
 
           latest = json.loads(Path('docs/data/multi_index_latest.json').read_text()).get('as_of', '')
-          needs_refresh = latest < target.isoformat()
+          needs_refresh = (latest < target.isoformat()
+                           or os.environ.get('FORCE_TEST_REFRESH', '').lower() == 'true')
           hosted = ''
           if not needs_refresh:
               url = ('https://projectdwister.github.io/index-valuation-tracker/'
@@ -95,8 +103,9 @@ jobs:
                   print(f"Live data could not be verified; republishing: {error}")
 
           # Recover an unsuccessful deployment even if the bot already committed fresh data.
-          needs_deploy = needs_refresh or hosted != latest
+          needs_deploy = needs_refresh or hosted != latest or os.environ['GITHUB_EVENT_NAME'] == 'push'
           with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write(f"expected_as_of={target.isoformat()}\n")
               output.write(f"needs_refresh={str(needs_refresh).lower()}\n")
               output.write(f"needs_deploy={str(needs_deploy).lower()}\n")
           print(f"Repository: {latest or 'none'}; website: {hosted or 'not verified'}; "
@@ -104,18 +113,18 @@ jobs:
           PY
 
       - name: Set up Python
-        if: (github.event_name != 'push' && steps.freshness.outputs.needs_refresh != 'false') || contains(github.event.head_commit.message, '[refresh composition]')
+        if: steps.freshness.outputs.needs_refresh == 'true' || contains(github.event.head_commit.message, '[refresh composition]')
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: 'pip'
 
       - name: Install dependencies
-        if: (github.event_name != 'push' && steps.freshness.outputs.needs_refresh != 'false') || contains(github.event.head_commit.message, '[refresh composition]')
+        if: steps.freshness.outputs.needs_refresh == 'true' || contains(github.event.head_commit.message, '[refresh composition]')
         run: python -m pip install -r requirements.txt
 
       - name: Refresh NIFTY 50 canonical model
-        if: github.event_name != 'push' && steps.freshness.outputs.needs_refresh != 'false'
+        if: steps.freshness.outputs.needs_refresh == 'true'
         run: >-
           python nifty_tracker_update.py
           --workbook NIFTY_Valuation_Backtest_Live_Tracker.xlsx
@@ -123,7 +132,7 @@ jobs:
           --web-dir docs
 
       - name: Refresh multi-index universe, backtests and alerts
-        if: github.event_name != 'push' && steps.freshness.outputs.needs_refresh != 'false'
+        if: steps.freshness.outputs.needs_refresh == 'true'
         env:
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
           SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
@@ -141,14 +150,35 @@ jobs:
           --quarterly-csv multi_index_quarterly.csv
           --monthly-csv multi_index_monthly.csv
 
+      - name: Reject a refresh that did not reach the expected trading session
+        if: steps.freshness.outputs.needs_refresh == 'true'
+        env:
+          EXPECTED_AS_OF: ${{ steps.freshness.outputs.expected_as_of }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from datetime import date
+          from pathlib import Path
+
+          expected = date.fromisoformat(os.environ['EXPECTED_AS_OF'])
+          for filename in ('latest.json', 'multi_index_latest.json'):
+              path = Path('docs/data') / filename
+              observed = json.loads(path.read_text()).get('as_of', '')
+              if not observed or date.fromisoformat(observed) < expected:
+                  raise RuntimeError(f"{path}: data is {observed or 'missing'}; expected {expected}. "
+                                     "Refusing to publish a stale refresh.")
+              print(f"Validated {path}: {observed}; expected {expected}")
+          PY
+
       - name: Refresh official index composition and weightage
-        if: (github.event_name != 'push' && steps.freshness.outputs.needs_refresh != 'false') || contains(github.event.head_commit.message, '[refresh composition]')
+        if: steps.freshness.outputs.needs_refresh == 'true' || contains(github.event.head_commit.message, '[refresh composition]')
         run: >-
           python composition_tracker.py
           --web-dir docs
 
       - name: Repository housekeeping
-        if: (github.event_name != 'push' && steps.freshness.outputs.needs_refresh != 'false') || contains(github.event.head_commit.message, '[refresh composition]')
+        if: steps.freshness.outputs.needs_refresh == 'true' || contains(github.event.head_commit.message, '[refresh composition]')
         run: |
           # GitHub Pages is served only from docs/. Remove old webpage copies and
           # the superseded NIFTY-only threshold alert state if they still exist.
@@ -157,7 +187,7 @@ jobs:
           rm -f docs/data/threshold_alert_state.json
 
       - name: Commit refreshed model history
-        if: (github.event_name != 'push' && steps.freshness.outputs.needs_refresh != 'false') || contains(github.event.head_commit.message, '[refresh composition]')
+        if: steps.freshness.outputs.needs_refresh == 'true' || contains(github.event.head_commit.message, '[refresh composition]')
         run: |
           git config user.name "Index Valuation Tracker Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -177,7 +207,7 @@ jobs:
 
       - name: Prepare Pages publication
         id: publication
-        if: github.event_name != 'schedule' || steps.freshness.outputs.needs_deploy == 'true'
+        if: steps.freshness.outputs.needs_deploy == 'true'
         run: |
           python3 - <<'PY'
           import json
@@ -193,12 +223,12 @@ jobs:
           PY
 
       - name: Configure GitHub Pages
-        if: github.event_name != 'schedule' || steps.freshness.outputs.needs_deploy == 'true'
+        if: steps.freshness.outputs.needs_deploy == 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
         id: pages_artifact
-        if: github.event_name != 'schedule' || steps.freshness.outputs.needs_deploy == 'true'
+        if: steps.freshness.outputs.needs_deploy == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           name: ${{ steps.publication.outputs.artifact_name }}
