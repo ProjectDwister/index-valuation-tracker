@@ -1,10 +1,10 @@
 {
   "slug": "nifty-it",
   "index_name": "NIFTY IT",
-  "as_of": "2026-10-30",
-  "report_month": "Oct 2026",
+  "as_of": "2026-11-30",
+  "report_month": "Nov 2026",
   "source": "NSE Indices — Indices Market Capitalisation & Weightage",
-  "source_url": "https://www.niftyindices.com/Indices_-_Market_Capitalisation_and_Weightage/indices_dataOct2026.zip",
+  "source_url": "https://www.niftyindices.com/Indices_-_Market_Capitalisation_and_Weightage/indices_dataNov2026.zip",
   "source_type": "official_nse_indices_monthly_report",
   "completeness": "full",
   "stock_count": 10,
@@ -16,61 +16,61 @@
       "name": "Infosys Ltd.",
       "symbol": "INFY",
       "sector": "Information Technology",
-      "weight": 31.7
+      "weight": 30.96
     },
     {
       "name": "Tata Consultancy Services Ltd.",
       "symbol": "TCS",
       "sector": "Information Technology",
-      "weight": 19.78
+      "weight": 20.08
     },
     {
       "name": "HCL Technologies Ltd.",
       "symbol": "HCLTECH",
       "sector": "Information Technology",
-      "weight": 11.65
+      "weight": 11.44
     },
     {
       "name": "Tech Mahindra Ltd.",
       "symbol": "TECHM",
       "sector": "Information Technology",
-      "weight": 10.46
-    },
-    {
-      "name": "Coforge Ltd.",
-      "symbol": "COFORGE",
-      "sector": "Information Technology",
-      "weight": 6.55
+      "weight": 10.85
     },
     {
       "name": "Persistent Systems Ltd.",
       "symbol": "PERSISTENT",
       "sector": "Information Technology",
-      "weight": 6.05
+      "weight": 6.76
+    },
+    {
+      "name": "Coforge Ltd.",
+      "symbol": "COFORGE",
+      "sector": "Information Technology",
+      "weight": 6.57
     },
     {
       "name": "Wipro Ltd.",
       "symbol": "WIPRO",
       "sector": "Information Technology",
-      "weight": 4.94
+      "weight": 4.71
     },
     {
       "name": "LTM Ltd.",
       "symbol": "LTM",
       "sector": "Information Technology",
-      "weight": 3.61
+      "weight": 3.65
     },
     {
       "name": "MphasiS Ltd.",
       "symbol": "MPHASIS",
       "sector": "Information Technology",
-      "weight": 3.07
+      "weight": 2.91
     },
     {
       "name": "Oracle Financial Services Software Ltd.",
       "symbol": "OFSS",
       "sector": "Information Technology",
-      "weight": 2.19
+      "weight": 2.07
     }
   ],
   "sectors": [
