@@ -1,992 +1,992 @@
 {
-  "updated_at": "2026-12-01T18:09:15Z",
+  "updated_at": "2026-12-02T13:54:47Z",
   "indices": {
     "nifty-100": {
       "slug": "nifty-100",
       "index_name": "NIFTY 100",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 78.65013655635765,
-      "index_level": 26779.9,
-      "pe": 20.44,
+      "composite_score": 78.6659686776575,
+      "index_level": 26566.35,
+      "pe": 20.28,
       "buy_hold": {
-        "pe": 21.24678808350845,
-        "index_level": 27836.930538040506,
-        "move_from_current": 0.03947104126753653
+        "pe": 21.24771087000707,
+        "index_level": 27834.029766834923,
+        "move_from_current": 0.047717498521058666
       },
       "hold_sell": {
-        "pe": 22.856906341386583,
-        "index_level": 29946.461161042003,
-        "move_from_current": 0.11824395016568401
+        "pe": 22.857521532385665,
+        "index_level": 29942.846013900093,
+        "move_from_current": 0.1270967225042241
       }
     },
     "nifty-200": {
       "slug": "nifty-200",
       "index_name": "NIFTY 200",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 76.39844888708942,
-      "index_level": 14670.75,
-      "pe": 21.58,
+      "composite_score": 78.48663932235434,
+      "index_level": 14546.95,
+      "pe": 21.39,
       "buy_hold": {
-        "pe": 22.04534476641454,
-        "index_level": 14987.105733636523,
-        "move_from_current": 0.02156370557991405
+        "pe": 22.045919900001007,
+        "index_level": 14993.029195386613,
+        "move_from_current": 0.030664791958906257
       },
       "hold_sell": {
-        "pe": 23.944186702744904,
-        "index_level": 16277.997083841281,
-        "move_from_current": 0.10955452746732663
+        "pe": 23.94878777143663,
+        "index_level": 16287.135029064988,
+        "move_from_current": 0.11962542175954316
       }
     },
     "nifty-50": {
       "slug": "nifty-50",
       "index_name": "NIFTY 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 65.5052295851126,
-      "index_level": 25893.25,
-      "pe": 21.09,
+      "composite_score": 66.48005963704806,
+      "index_level": 25670.0,
+      "pe": 20.91,
       "buy_hold": {
         "pe": 20.73,
-        "index_level": 25451.259957325747,
-        "move_from_current": -0.017069701280227556
+        "index_level": 25449.024390243903,
+        "move_from_current": -0.008608321377331363
       },
       "hold_sell": {
-        "pe": 22.460671423823577,
-        "index_level": 27576.09200307823,
-        "move_from_current": 0.06499153266114632
+        "pe": 22.456986331615518,
+        "index_level": 27569.145821739377,
+        "move_from_current": 0.07398308616047444
       }
     },
     "nifty-500": {
       "slug": "nifty-500",
       "index_name": "NIFTY 500",
-      "as_of": "2026-12-01",
-      "signal": "HOLD",
-      "composite_score": 69.4383119346614,
-      "index_level": 24248.8,
-      "pe": 22.66,
+      "as_of": "2026-12-02",
+      "signal": "BUY",
+      "composite_score": 70.45977978508805,
+      "index_level": 24054.3,
+      "pe": 22.47,
       "buy_hold": {
-        "pe": 22.630073697669385,
-        "index_level": 24216.775422773404,
-        "move_from_current": -0.0013206664753140362
+        "pe": 22.533676150651548,
+        "index_level": 24122.46578685436,
+        "move_from_current": 0.0028338295795080626
       },
       "hold_sell": {
         "pe": 24.48,
-        "index_level": 26196.40882612533,
-        "move_from_current": 0.08031774051191531
+        "index_level": 26206.019759679573,
+        "move_from_current": 0.08945260347129502
       }
     },
     "nifty-largemidcap-250": {
       "slug": "nifty-largemidcap-250",
       "index_name": "NIFTY LargeMidcap 250",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 79.07806384788246,
-      "index_level": 17157.9,
-      "pe": 23.66,
+      "composite_score": 80.08160378810405,
+      "index_level": 17004.25,
+      "pe": 23.45,
       "buy_hold": {
-        "pe": 24.29845276348343,
-        "index_level": 17620.89698523129,
-        "move_from_current": 0.026984478591860928
+        "pe": 24.296643984584538,
+        "index_level": 17618.175201487065,
+        "move_from_current": 0.03610422109102518
       },
       "hold_sell": {
-        "pe": 27.660112224832538,
-        "index_level": 20058.725255386908,
-        "move_from_current": 0.16906645075369986
+        "pe": 27.659261034762473,
+        "index_level": 20056.5027484162,
+        "move_from_current": 0.17949940446748314
       }
     },
     "nifty-midcap-100": {
       "slug": "nifty-midcap-100",
       "index_name": "NIFTY Midcap 100",
-      "as_of": "2026-12-01",
-      "signal": "HOLD",
-      "composite_score": 68.67566229273761,
-      "index_level": 62725.5,
-      "pe": 28.17,
+      "as_of": "2026-12-02",
+      "signal": "BUY",
+      "composite_score": 70.68376931420222,
+      "index_level": 62074.65,
+      "pe": 27.88,
       "buy_hold": {
-        "pe": 27.975719285621224,
-        "index_level": 62292.89954029939,
-        "move_from_current": -0.006896723975107544
+        "pe": 27.94125458587556,
+        "index_level": 62211.03296194837,
+        "move_from_current": 0.0021970798377173306
       },
       "hold_sell": {
-        "pe": 35.37522749576556,
-        "index_level": 78769.21662355847,
-        "move_from_current": 0.25577662391784006
+        "pe": 35.356770914334476,
+        "index_level": 78721.63485069916,
+        "move_from_current": 0.2681768620636469
       }
     },
     "nifty-midcap-150": {
       "slug": "nifty-midcap-150",
       "index_name": "NIFTY Midcap 150",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 68.1637196174408,
-      "index_level": 22945.15,
-      "pe": 28.49,
+      "composite_score": 69.71166089751512,
+      "index_level": 22715.55,
+      "pe": 28.2,
       "buy_hold": {
-        "pe": 28.260628258593467,
-        "index_level": 22760.419602936676,
-        "move_from_current": -0.008050956174325496
+        "pe": 28.199999999999996,
+        "index_level": 22715.55,
+        "move_from_current": 0.0
       },
       "hold_sell": {
-        "pe": 34.89881895200241,
-        "index_level": 28106.656218902706,
-        "move_from_current": 0.22494977016505469
+        "pe": 34.9158728082535,
+        "index_level": 28125.29271523131,
+        "move_from_current": 0.2381515180231739
       }
     },
     "nifty-midcap-50": {
       "slug": "nifty-midcap-50",
       "index_name": "NIFTY Midcap 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 60.862394671230845,
-      "index_level": 18147.6,
-      "pe": 30.76,
+      "composite_score": 61.83761043233416,
+      "index_level": 17948.3,
+      "pe": 30.43,
       "buy_hold": {
-        "pe": 24.51439273863073,
-        "index_level": 14462.85415031128,
-        "move_from_current": -0.20304314893918307
+        "pe": 24.50828797179335,
+        "index_level": 14455.540749396601,
+        "move_from_current": -0.1946011182453713
       },
       "hold_sell": {
-        "pe": 37.49081199632345,
-        "index_level": 22118.60402420284,
-        "move_from_current": 0.21881703499100924
+        "pe": 37.464866737264614,
+        "index_level": 22097.62299245634,
+        "move_from_current": 0.23118194995940233
       }
     },
     "nifty-midsmallcap-400": {
       "slug": "nifty-midsmallcap-400",
       "index_name": "NIFTY Midsmallcap 400",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 59.59445758371427,
-      "index_level": 21185.95,
-      "pe": 29.84,
+      "composite_score": 59.58247534737191,
+      "index_level": 21013.8,
+      "pe": 29.6,
       "buy_hold": {
-        "pe": 26.200697866568266,
-        "index_level": 18602.100367500734,
-        "move_from_current": -0.12196052725977669
+        "pe": 26.197671496017794,
+        "index_level": 18598.39963793982,
+        "move_from_current": -0.11494353053993944
       },
       "hold_sell": {
-        "pe": 32.08392036185556,
-        "index_level": 22779.099617635853,
-        "move_from_current": 0.07519840354743845
+        "pe": 32.082407176580325,
+        "index_level": 22776.124592135933,
+        "move_from_current": 0.083865107316903
       }
     },
     "nifty-next-50": {
       "slug": "nifty-next-50",
       "index_name": "NIFTY Next 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 94.51533602086009,
-      "index_level": 73801.1,
-      "pe": 17.89,
+      "composite_score": 94.51578836135897,
+      "index_level": 73433.0,
+      "pe": 17.8,
       "buy_hold": {
-        "pe": 21.828359978943325,
-        "index_level": 90047.90260715451,
-        "move_from_current": 0.22014309552505984
+        "pe": 21.828373161437867,
+        "index_level": 90051.84979572285,
+        "move_from_current": 0.22631309895718354
       },
       "hold_sell": {
-        "pe": 25.768430462152693,
-        "index_level": 106301.76150812618,
-        "move_from_current": 0.4403818033623641
+        "pe": 25.768439250482388,
+        "index_level": 106306.39322925129,
+        "move_from_current": 0.44766512643159473
       }
     },
     "nifty-smallcap-100": {
       "slug": "nifty-smallcap-100",
       "index_name": "NIFTY Smallcap 100",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
-      "composite_score": 12.672938100868267,
-      "index_level": 19816.05,
-      "pe": 35.32,
+      "composite_score": 12.66115233467475,
+      "index_level": 19732.0,
+      "pe": 35.17,
       "buy_hold": {
-        "pe": 17.33373543201361,
-        "index_level": 9724.976444154963,
-        "move_from_current": -0.5092373886745863
+        "pe": 17.330987664809637,
+        "index_level": 9723.487307421772,
+        "move_from_current": -0.5072224149897744
       },
       "hold_sell": {
-        "pe": 29.923676358720524,
-        "index_level": 16788.47867803578,
-        "move_from_current": -0.15278379505321293
+        "pe": 29.9224169654187,
+        "index_level": 16787.862711448444,
+        "move_from_current": -0.14920622788118565
       }
     },
     "nifty-smallcap-250": {
       "slug": "nifty-smallcap-250",
       "index_name": "NIFTY Smallcap 250",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
       "composite_score": 18.68115942028986,
-      "index_level": 18098.95,
-      "pe": 32.74,
+      "index_level": 18015.3,
+      "pe": 32.59,
       "buy_hold": {
         "pe": 19.048285714285715,
-        "index_level": 10530.054084562353,
-        "move_from_current": -0.41819530500043633
+        "index_level": 10529.628156752728,
+        "move_from_current": -0.415517468110288
       },
       "hold_sell": {
         "pe": 29.33542857142857,
-        "index_level": 16216.874005585129,
-        "move_from_current": -0.10398813159961606
+        "index_level": 16216.218052864591,
+        "move_from_current": -0.09986411256739591
       }
     },
     "nifty-smallcap-50": {
       "slug": "nifty-smallcap-50",
       "index_name": "NIFTY Smallcap 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
-      "composite_score": 26.788212568867902,
-      "index_level": 10117.45,
-      "pe": 33.82,
+      "composite_score": 26.787050951678665,
+      "index_level": 10072.6,
+      "pe": 33.67,
       "buy_hold": {
-        "pe": 24.32946837909816,
-        "index_level": 7278.302183681451,
-        "move_from_current": -0.28061891250448967
+        "pe": 24.329344252004223,
+        "index_level": 7278.28193979025,
+        "move_from_current": -0.2774177531332278
       },
       "hold_sell": {
-        "pe": 31.863231635857943,
-        "index_level": 9532.071345777971,
-        "move_from_current": -0.057858319460143526
+        "pe": 31.86319778301414,
+        "index_level": 9532.083337962229,
+        "move_from_current": -0.053662079506559546
       }
     },
     "nifty-auto": {
       "slug": "nifty-auto",
       "index_name": "NIFTY Auto",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
       "composite_score": 36.94202898550724,
-      "index_level": 28178.1,
-      "pe": 30.76,
+      "index_level": 28199.4,
+      "pe": 30.79,
       "buy_hold": {
         "pe": 22.72142857142857,
-        "index_level": 20814.26158740479,
-        "move_from_current": -0.2613319710198774
+        "index_level": 20809.699670579506,
+        "move_from_current": -0.26205168654015665
       },
       "hold_sell": {
         "pe": 30.559714285714286,
-        "index_level": 27994.625653910454,
-        "move_from_current": -0.006511239086011589
+        "index_level": 27988.489997680143,
+        "move_from_current": -0.007479237229155888
       }
     },
     "nifty-bank": {
       "slug": "nifty-bank",
       "index_name": "NIFTY Bank",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 85.79710144927536,
-      "index_level": 64168.05,
-      "pe": 14.18,
+      "composite_score": 87.31884057971013,
+      "index_level": 63785.55,
+      "pe": 14.1,
       "buy_hold": {
         "pe": 15.258571428571429,
-        "index_level": 69048.8557374572,
-        "move_from_current": 0.07606286520249861
+        "index_level": 69026.69296352584,
+        "move_from_current": 0.08216818642350554
       },
       "hold_sell": {
         "pe": 21.142857142857142,
-        "index_level": 95676.72174088254,
-        "move_from_current": 0.4910336490026195
+        "index_level": 95646.01215805471,
+        "move_from_current": 0.4994934143870313
       }
     },
     "nifty-energy": {
       "slug": "nifty-energy",
       "index_name": "NIFTY Energy",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 64.18502246903375,
-      "index_level": 37456.55,
-      "pe": 13.44,
+      "composite_score": 65.1417314806588,
+      "index_level": 37134.65,
+      "pe": 13.33,
       "buy_hold": {
-        "pe": 12.813946429450738,
-        "index_level": 35711.77270327701,
-        "move_from_current": -0.04658136685634395
+        "pe": 12.813385101671328,
+        "index_level": 35695.46669660759,
+        "move_from_current": -0.03875580632623199
       },
       "hold_sell": {
-        "pe": 15.54537500087931,
-        "index_level": 43324.11577300491,
-        "move_from_current": 0.15664992566066305
+        "pe": 15.544813673099899,
+        "index_level": 43304.66729675762,
+        "move_from_current": 0.16615256362339803
       }
     },
     "nifty-fmcg": {
       "slug": "nifty-fmcg",
       "index_name": "NIFTY FMCG",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 73.01498616188464,
-      "index_level": 49628.3,
-      "pe": 34.85,
+      "composite_score": 73.53471972432257,
+      "index_level": 48906.65,
+      "pe": 34.34,
       "buy_hold": {
-        "pe": 36.843225417782755,
-        "index_level": 52466.76166431414,
-        "move_from_current": 0.057194416579132046
+        "pe": 36.84625802000629,
+        "index_level": 52476.035084278985,
+        "move_from_current": 0.07298363482837167
       },
       "hold_sell": {
-        "pe": 42.12778794069941,
-        "index_level": 59992.266807960186,
-        "move_from_current": 0.2088317916986917
+        "pe": 42.12839446114412,
+        "index_level": 59998.79566025375,
+        "move_from_current": 0.22680240131462193
       }
     },
     "nifty-financial-services": {
       "slug": "nifty-financial-services",
       "index_name": "NIFTY Financial Services",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 68.28219588003262,
-      "index_level": 28823.7,
-      "pe": 16.96,
+      "composite_score": 69.23551881873189,
+      "index_level": 28635.3,
+      "pe": 16.85,
       "buy_hold": {
-        "pe": 16.898759200331767,
-        "index_level": 28719.62061100252,
-        "move_from_current": -0.003610896206853398
+        "pe": 16.844747524425443,
+        "index_level": 28626.373815203555,
+        "move_from_current": -0.0003117196186680493
       },
       "hold_sell": {
-        "pe": 18.740310950739833,
-        "index_level": 31849.35735559196,
-        "move_from_current": 0.1049711645483391
+        "pe": 18.738528287562048,
+        "index_level": 31844.710924203293,
+        "move_from_current": 0.11207883012237674
       }
     },
     "nifty-it": {
       "slug": "nifty-it",
       "index_name": "NIFTY IT",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 87.00619200726595,
-      "index_level": 33293.75,
-      "pe": 20.32,
+      "composite_score": 90.05454769489539,
+      "index_level": 32547.25,
+      "pe": 19.86,
       "buy_hold": {
         "pe": 25.84,
-        "index_level": 42338.115157480315,
-        "move_from_current": 0.2716535433070866
+        "index_level": 42347.47935548842,
+        "move_from_current": 0.30110775427995984
       },
       "hold_sell": {
-        "pe": 32.00470482039023,
-        "index_level": 52438.811078438346,
-        "move_from_current": 0.5750346860428261
+        "pe": 32.005984099751814,
+        "index_level": 52452.50584041527,
+        "move_from_current": 0.6115802668555799
       }
     },
     "nifty-metal": {
       "slug": "nifty-metal",
       "index_name": "NIFTY Metal",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
       "composite_score": 76.15942028985506,
-      "index_level": 11915.35,
-      "pe": 14.1,
+      "index_level": 11896.55,
+      "pe": 14.07,
       "buy_hold": {
         "pe": 16.56142857142857,
-        "index_level": 13995.405526849037,
-        "move_from_current": 0.17456940222897654
+        "index_level": 14003.117489085183,
+        "move_from_current": 0.1770738146004669
       },
       "hold_sell": {
         "pe": 29.32142857142857,
-        "index_level": 24778.37474670719,
-        "move_from_current": 1.0795339412360687
+        "index_level": 24792.02850543202,
+        "move_from_current": 1.0839679155244184
       }
     },
     "nifty-pharma": {
       "slug": "nifty-pharma",
       "index_name": "NIFTY Pharma",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
       "composite_score": 7.521739130434781,
-      "index_level": 29603.55,
-      "pe": 47.62,
+      "index_level": 29612.6,
+      "pe": 47.63,
       "buy_hold": {
         "pe": 30.67257142857143,
-        "index_level": 19067.975680686388,
-        "move_from_current": -0.3558888822223555
+        "index_level": 19069.800308329086,
+        "move_from_current": -0.35602411445367554
       },
       "hold_sell": {
         "pe": 33.939142857142855,
-        "index_level": 21098.67938951221,
-        "move_from_current": -0.2872922541549169
+        "index_level": 21100.698336582584,
+        "move_from_current": -0.28744188836567597
       }
     },
     "nifty-private-bank": {
       "slug": "nifty-private-bank",
       "index_name": "NIFTY Private Bank",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 60.20721530064942,
-      "index_level": 31653.6,
-      "pe": 18.14,
+      "composite_score": 61.698748308004376,
+      "index_level": 31517.3,
+      "pe": 18.07,
       "buy_hold": {
         "pe": 17.44,
-        "index_level": 30432.127012127894,
-        "move_from_current": -0.03858875413450935
+        "index_level": 30418.46773657997,
+        "move_from_current": -0.034864416159380074
       },
       "hold_sell": {
-        "pe": 22.925036914331873,
-        "index_level": 40003.3047668961,
-        "move_from_current": 0.2637837328738628
+        "pe": 22.919461727043423,
+        "index_level": 39975.625406184045,
+        "move_from_current": 0.26837087587401354
       }
     },
     "nifty-realty": {
       "slug": "nifty-realty",
       "index_name": "NIFTY Realty",
-      "as_of": "2026-12-01",
-      "signal": "HOLD",
-      "composite_score": 67.3604911449751,
-      "index_level": 968.6,
-      "pe": 40.69,
+      "as_of": "2026-12-02",
+      "signal": "BUY",
+      "composite_score": 70.44651878106934,
+      "index_level": 958.7,
+      "pe": 40.27,
       "buy_hold": {
-        "pe": 40.53555330718818,
-        "index_level": 964.9234930779669,
-        "move_from_current": -0.0037956916395138762
+        "pe": 40.40009968858085,
+        "index_level": 961.7972577959389,
+        "move_from_current": 0.003230685090162666
       },
       "hold_sell": {
-        "pe": 55.71005669807255,
-        "index_level": 1326.143055240921,
-        "move_from_current": 0.3691338583945085
+        "pe": 55.70995104586714,
+        "index_level": 1326.2758894381134,
+        "move_from_current": 0.3834107535601474
       }
     },
     "nifty-alpha-50": {
       "slug": "nifty-alpha-50",
       "index_name": "NIFTY Alpha 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
       "composite_score": 79.62686567164178,
-      "index_level": 55541.8,
-      "pe": 25.24,
+      "index_level": 55483.0,
+      "pe": 25.21,
       "buy_hold": {
         "pe": 29.18142857142857,
-        "index_level": 64215.09783789903,
-        "move_from_current": 0.15615802580937288
+        "index_level": 64223.45106817022,
+        "move_from_current": 0.15753385844619472
       },
       "hold_sell": {
         "pe": 41.81,
-        "index_level": 92004.85966719495,
-        "move_from_current": 0.6564976228209194
+        "index_level": 92016.82784609283,
+        "move_from_current": 0.658468861562872
       }
     },
     "nifty-alpha-low-volatility-30": {
       "slug": "nifty-alpha-low-volatility-30",
       "index_name": "NIFTY Alpha Low-Volatility 30",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
       "composite_score": 79.20289855072463,
-      "index_level": 27127.9,
-      "pe": 24.64,
+      "index_level": 26925.75,
+      "pe": 24.45,
       "buy_hold": {
         "pe": 28.914285714285715,
-        "index_level": 31833.760204081635,
-        "move_from_current": 0.17346938775510212
+        "index_level": 31842.078878177035,
+        "move_from_current": 0.1825883727724218
       },
       "hold_sell": {
         "pe": 37.981428571428566,
-        "index_level": 41816.41218112244,
-        "move_from_current": 0.5414540816326527
+        "index_level": 41827.33948290972,
+        "move_from_current": 0.5534326614081213
       }
     },
     "nifty-alpha-quality-low-volatility-30": {
       "slug": "nifty-alpha-quality-low-volatility-30",
       "index_name": "NIFTY Alpha Quality Low-Volatility 30",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 77.17391304347827,
-      "index_level": 23290.65,
-      "pe": 29.7,
+      "composite_score": 78.18840579710144,
+      "index_level": 23124.2,
+      "pe": 29.49,
       "buy_hold": {
         "pe": 31.45428571428571,
-        "index_level": 24666.35554112554,
-        "move_from_current": 0.059066859066859045
+        "index_level": 24664.469098483747,
+        "move_from_current": 0.0666085355810686
       },
       "hold_sell": {
         "pe": 37.13857142857143,
-        "index_level": 29123.95517316018,
-        "move_from_current": 0.2504569504569507
+        "index_level": 29121.72782056872,
+        "move_from_current": 0.2593615269098486
       }
     },
     "nifty-alpha-quality-value-low-volatility-30": {
       "slug": "nifty-alpha-quality-value-low-volatility-30",
       "index_name": "NIFTY Alpha Quality Value Low-Volatility 30",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
       "composite_score": 91.3768115942029,
-      "index_level": 20264.85,
-      "pe": 16.02,
+      "index_level": 20075.15,
+      "pe": 15.87,
       "buy_hold": {
         "pe": 19.61857142857143,
-        "index_level": 24816.94177367576,
-        "move_from_current": 0.2246299268771179
+        "index_level": 24816.998375191288,
+        "move_from_current": 0.23620487892699615
       },
       "hold_sell": {
         "pe": 24.304285714285715,
-        "index_level": 30744.23872391653,
-        "move_from_current": 0.5171214553237025
+        "index_level": 30744.308844180396,
+        "move_from_current": 0.5314609775857413
       }
     },
     "nifty-commodities": {
       "slug": "nifty-commodities",
       "index_name": "NIFTY Commodities",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 74.35617127264068,
-      "index_level": 9456.75,
-      "pe": 13.71,
+      "composite_score": 75.34205746129628,
+      "index_level": 9375.65,
+      "pe": 13.6,
       "buy_hold": {
-        "pe": 14.001733885784038,
-        "index_level": 9657.979352617665,
-        "move_from_current": 0.021278912165137553
+        "pe": 14.00090020874784,
+        "index_level": 9652.025003099021,
+        "move_from_current": 0.0294779565255765
       },
       "hold_sell": {
-        "pe": 17.922235200837026,
-        "index_level": 12362.224488367288,
-        "move_from_current": 0.30723816198665377
+        "pe": 17.91223107640264,
+        "index_level": 12348.441859667237,
+        "move_from_current": 0.3170758144413708
       }
     },
     "nifty-cpse": {
       "slug": "nifty-cpse",
       "index_name": "NIFTY Cpse",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 62.08632810094555,
-      "index_level": 6360.85,
-      "pe": 11.24,
+      "composite_score": 62.60496459593618,
+      "index_level": 6295.15,
+      "pe": 11.12,
       "buy_hold": {
-        "pe": 8.56692436766574,
-        "index_level": 4848.124632034397,
-        "move_from_current": -0.23781811675571707
+        "pe": 8.572235417056653,
+        "index_level": 4852.833433964406,
+        "move_from_current": -0.22911552004886204
       },
       "hold_sell": {
-        "pe": 13.55939565817655,
-        "index_level": 7673.423654120313,
-        "move_from_current": 0.2063519268840348
+        "pe": 13.55961695190117,
+        "index_level": 7676.243044492864,
+        "move_from_current": 0.21939001366017719
       }
     },
     "nifty-dividend-opportunities-50": {
       "slug": "nifty-dividend-opportunities-50",
       "index_name": "NIFTY Dividend Opportunities 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 79.4587238508671,
-      "index_level": 5991.9,
-      "pe": 12.79,
+      "composite_score": 81.97332506223886,
+      "index_level": 5912.4,
+      "pe": 12.62,
       "buy_hold": {
-        "pe": 14.011741194461294,
-        "index_level": 6564.265212126085,
-        "move_from_current": 0.0955231582846987
+        "pe": 14.011110814857297,
+        "index_level": 6564.127700615078,
+        "move_from_current": 0.11023065093956408
       },
       "hold_sell": {
-        "pe": 16.562143513317384,
-        "index_level": 7759.085826227242,
-        "move_from_current": 0.2949291253571058
+        "pe": 16.558781488762726,
+        "index_level": 7757.697280044433,
+        "move_from_current": 0.31210629863413053
       }
     },
     "nifty-growth-sectors-15": {
       "slug": "nifty-growth-sectors-15",
       "index_name": "NIFTY Growth Sectors 15",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 89.01376476622946,
-      "index_level": 12131.7,
-      "pe": 27.44,
+      "composite_score": 88.98397015189163,
+      "index_level": 12002.45,
+      "pe": 27.15,
       "buy_hold": {
-        "pe": 31.262423756242626,
-        "index_level": 13821.65984998574,
-        "move_from_current": 0.13930115729747183
+        "pe": 31.260108289071226,
+        "index_level": 13819.443341958122,
+        "move_from_current": 0.15138520401735645
       },
       "hold_sell": {
-        "pe": 34.2609630819178,
-        "index_level": 15147.366101344833,
-        "move_from_current": 0.24857737179000727
+        "pe": 34.26038421512495,
+        "index_level": 15145.80289218514,
+        "move_from_current": 0.26189260460865404
       }
     },
     "nifty-high-beta-50": {
       "slug": "nifty-high-beta-50",
       "index_name": "NIFTY High Beta 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
-      "composite_score": 33.677207990091354,
-      "index_level": 4409.4,
-      "pe": 23.23,
+      "composite_score": 34.64874227287021,
+      "index_level": 4359.0,
+      "pe": 22.97,
       "buy_hold": {
-        "pe": 17.359135151161816,
-        "index_level": 3295.0224079006844,
-        "move_from_current": -0.25272771626509627
+        "pe": 17.351623555688462,
+        "index_level": 3292.804835840053,
+        "move_from_current": -0.24459627532919181
       },
       "hold_sell": {
-        "pe": 22.20882371732889,
-        "index_level": 4215.565531605252,
-        "move_from_current": -0.04395937506117564
+        "pe": 22.19171397208403,
+        "index_level": 4211.305233100317,
+        "move_from_current": -0.033882717802175444
       }
     },
     "nifty-india-consumption": {
       "slug": "nifty-india-consumption",
       "index_name": "NIFTY India Consumption",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 53.40337008494423,
-      "index_level": 12325.65,
-      "pe": 39.83,
+      "composite_score": 53.433267705988044,
+      "index_level": 12233.35,
+      "pe": 39.53,
       "buy_hold": {
-        "pe": 37.66652124372296,
-        "index_level": 11656.147566349333,
-        "move_from_current": -0.05431781964039761
+        "pe": 37.67494383067988,
+        "index_level": 11659.265725045478,
+        "move_from_current": -0.0469278059529501
       },
       "hold_sell": {
-        "pe": 41.18992065141066,
-        "index_level": 12746.48620329048,
-        "move_from_current": 0.034143124564666394
+        "pe": 41.191663255608645,
+        "index_level": 12747.584965545157,
+        "move_from_current": 0.04203549849756261
       }
     },
     "nifty-infrastructure": {
       "slug": "nifty-infrastructure",
       "index_name": "NIFTY Infrastructure",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
-      "composite_score": 29.840579710144922,
-      "index_level": 9563.3,
-      "pe": 22.09,
+      "composite_score": 32.8840579710145,
+      "index_level": 9448.7,
+      "pe": 21.82,
       "buy_hold": {
         "pe": 17.28657142857143,
-        "index_level": 7483.778566901637,
-        "move_from_current": -0.21744810192071384
+        "index_level": 7485.592459080793,
+        "move_from_current": -0.2077648291213826
       },
       "hold_sell": {
         "pe": 21.63885714285714,
-        "index_level": 9367.989249175449,
-        "move_from_current": -0.020422945094742406
+        "index_level": 9370.259829776089,
+        "move_from_current": -0.00830168914495244
       }
     },
     "nifty-low-volatility-50": {
       "slug": "nifty-low-volatility-50",
       "index_name": "NIFTY Low Volatility 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 96.95652173913044,
-      "index_level": 25388.35,
-      "pe": 23.84,
+      "composite_score": 97.46376811594202,
+      "index_level": 25136.75,
+      "pe": 23.6,
       "buy_hold": {
         "pe": 27.83,
-        "index_level": 29637.490792785233,
-        "move_from_current": 0.16736577181208045
+        "index_level": 29642.192902542367,
+        "move_from_current": 0.17923728813559303
       },
       "hold_sell": {
         "pe": 33.425714285714285,
-        "index_level": 35596.63310762224,
-        "move_from_current": 0.4020853307766059
+        "index_level": 35602.28065980629,
+        "move_from_current": 0.41634382566585937
       }
     },
     "nifty-mnc": {
       "slug": "nifty-mnc",
       "index_name": "NIFTY Mnc",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 71.14968396012232,
-      "index_level": 31395.6,
-      "pe": 35.28,
+      "composite_score": 72.1916075979216,
+      "index_level": 31194.15,
+      "pe": 35.05,
       "buy_hold": {
-        "pe": 35.81205647135914,
-        "index_level": 31869.075968032965,
-        "move_from_current": 0.01508096574147233
+        "pe": 35.812415740857965,
+        "index_level": 31872.6923960823,
+        "move_from_current": 0.02175223226413614
       },
       "hold_sell": {
-        "pe": 47.20677920540435,
-        "index_level": 42009.2164745236,
-        "move_from_current": 0.33806063507381934
+        "pe": 47.22809586233464,
+        "index_level": 42032.533710243835,
+        "move_from_current": 0.3474492400095477
       }
     },
     "nifty-pse": {
       "slug": "nifty-pse",
       "index_name": "NIFTY Pse",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 53.36910300215217,
-      "index_level": 9675.55,
-      "pe": 10.04,
+      "composite_score": 53.30153057310807,
+      "index_level": 9570.9,
+      "pe": 9.93,
       "buy_hold": {
-        "pe": 7.977297012439043,
-        "index_level": 7687.722719990496,
-        "move_from_current": -0.20544850473714704
+        "pe": 7.9635122369140445,
+        "index_level": 7675.526613119901,
+        "move_from_current": -0.19803502145880725
       },
       "hold_sell": {
-        "pe": 11.199356431533104,
-        "index_level": 10792.822024015948,
-        "move_from_current": 0.1154737481606678
+        "pe": 11.19607434212239,
+        "index_level": 10791.18911591331,
+        "move_from_current": 0.12749993374847834
       }
     },
     "nifty-quality-low-volatility-30": {
       "slug": "nifty-quality-low-volatility-30",
       "index_name": "NIFTY Quality Low-Volatility 30",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 61.579600625014095,
-      "index_level": 17454.8,
-      "pe": 27.98,
+      "composite_score": 64.10749433470222,
+      "index_level": 17303.85,
+      "pe": 27.74,
       "buy_hold": {
-        "pe": 27.436328675747806,
-        "index_level": 17115.64080662769,
-        "move_from_current": -0.019430712089070656
+        "pe": 27.43487068640085,
+        "index_level": 17113.514316037395,
+        "move_from_current": -0.01099961476565059
       },
       "hold_sell": {
-        "pe": 30.272246089701163,
-        "index_level": 18884.774876573116,
-        "move_from_current": 0.08192444923878339
+        "pe": 30.27143609561952,
+        "index_level": 18882.926801845202,
+        "move_from_current": 0.09125580734028582
       }
     },
     "nifty-services-sector": {
       "slug": "nifty-services-sector",
       "index_name": "NIFTY Services Sector",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
-      "composite_score": 27.811594202898554,
-      "index_level": 33561.0,
-      "pe": 22.37,
+      "composite_score": 29.840579710144922,
+      "index_level": 33151.1,
+      "pe": 22.1,
       "buy_hold": {
         "pe": 19.478285714285715,
-        "index_level": 29222.652966345235,
-        "move_from_current": -0.12926751388977575
+        "index_level": 29218.398078862312,
+        "move_from_current": -0.11862960568842928
       },
       "hold_sell": {
         "pe": 21.58,
-        "index_level": 32375.788109074652,
-        "move_from_current": -0.035315154224407674
+        "index_level": 32371.07411764705,
+        "move_from_current": -0.02352941176470602
       }
     },
     "nifty-shariah-25": {
       "slug": "nifty-shariah-25",
       "index_name": "NIFTY Shariah 25",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 51.61547754478419,
-      "index_level": 8238.5,
-      "pe": 26.42,
+      "composite_score": 54.68051437811462,
+      "index_level": 8127.35,
+      "pe": 26.06,
       "buy_hold": {
-        "pe": 24.516889953791985,
-        "index_level": 7645.056695091417,
-        "move_from_current": -0.07203293134776756
+        "pe": 24.51940306738171,
+        "index_level": 7646.88298233633,
+        "move_from_current": -0.059117303630786155
       },
       "hold_sell": {
-        "pe": 27.34567213515581,
-        "index_level": 8527.150639117377,
-        "move_from_current": 0.03503679542603355
+        "pe": 27.34609098742076,
+        "index_level": 8528.444074697396,
+        "move_from_current": 0.04935115070685958
       }
     },
     "nifty-sme-emerge": {
       "slug": "nifty-sme-emerge",
       "index_name": "NIFTY Sme Emerge",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 90.30847138827983,
-      "index_level": 14193.15,
-      "pe": 21.58,
+      "composite_score": 91.6790077214567,
+      "index_level": 14187.9,
+      "pe": 21.57,
       "buy_hold": {
-        "pe": 43.277454490988596,
-        "index_level": 28463.54973163924,
-        "move_from_current": 1.0054427474971548
+        "pe": 43.894816633263524,
+        "index_level": 28872.288776591544,
+        "move_from_current": 1.034993817026589
       },
       "hold_sell": {
-        "pe": 90.05952004902073,
-        "index_level": 59232.07956365888,
-        "move_from_current": 3.1732863785459102
+        "pe": 90.20694981434012,
+        "index_level": 59334.593568422635,
+        "move_from_current": 3.1820560878229083
       }
     },
     "nifty100-esg": {
       "slug": "nifty100-esg",
       "index_name": "Nifty100 ESG",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 85.58495042942302,
-      "index_level": 5232.75,
-      "pe": 21.24,
+      "composite_score": 85.57390681818909,
+      "index_level": 5196.55,
+      "pe": 21.1,
       "buy_hold": {
-        "pe": 23.06119911973024,
-        "index_level": 5681.426068444841,
-        "move_from_current": 0.08574383802873076
+        "pe": 23.060984558140554,
+        "index_level": 5679.50518036044,
+        "move_from_current": 0.09293765678391241
       },
       "hold_sell": {
-        "pe": 26.044056262587382,
-        "index_level": 6416.291685878255,
-        "move_from_current": 0.22617967337982026
+        "pe": 26.043841700997696,
+        "index_level": 6414.129174944055,
+        "move_from_current": 0.23430529388614652
       }
     },
     "nifty100-enhanced-esg": {
       "slug": "nifty100-enhanced-esg",
       "index_name": "Nifty100 Enhanced ESG",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 87.875768704882,
-      "index_level": 5267.95,
-      "pe": 21.22,
+      "composite_score": 87.85886299577784,
+      "index_level": 5231.5,
+      "pe": 21.08,
       "buy_hold": {
-        "pe": 23.362825784899485,
-        "index_level": 5799.9150845222075,
-        "move_from_current": 0.10098142247405684
+        "pe": 23.361511969791962,
+        "index_level": 5797.711094400695,
+        "move_from_current": 0.10823111811157315
       },
       "hold_sell": {
-        "pe": 27.009117165263305,
-        "index_level": 6705.121525482979,
-        "move_from_current": 0.27281419251947714
+        "pe": 27.00205540906036,
+        "index_level": 6701.197954103382,
+        "move_from_current": 0.2809324197846472
       }
     },
     "nifty100-equal-weight": {
       "slug": "nifty100-equal-weight",
       "index_name": "Nifty100 Equal Weight",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 87.93894549472458,
-      "index_level": 35445.05,
-      "pe": 19.59,
+      "composite_score": 88.93684758839501,
+      "index_level": 35166.75,
+      "pe": 19.44,
       "buy_hold": {
-        "pe": 22.19929352850921,
-        "index_level": 40166.15972856995,
-        "move_from_current": 0.1331951775655542
+        "pe": 22.195425534645928,
+        "index_level": 40151.285026775186,
+        "move_from_current": 0.14173999663816494
       },
       "hold_sell": {
-        "pe": 24.44521061248185,
-        "index_level": 44229.7964481853,
-        "move_from_current": 0.24784127679846102
+        "pe": 24.444082447605062,
+        "index_level": 44219.08109127136,
+        "move_from_current": 0.25741164853935494
       }
     },
     "nifty100-low-volatility-30": {
       "slug": "nifty100-low-volatility-30",
       "index_name": "Nifty100 Low Volatility 30",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 59.8256971468439,
-      "index_level": 20868.7,
-      "pe": 25.63,
+      "composite_score": 62.91167054595026,
+      "index_level": 20638.0,
+      "pe": 25.34,
       "buy_hold": {
-        "pe": 24.961743625285695,
-        "index_level": 20324.586000507206,
-        "move_from_current": -0.026073210094198274
+        "pe": 24.962156435199997,
+        "index_level": 20330.267739134077,
+        "move_from_current": -0.014910953622731093
       },
       "hold_sell": {
-        "pe": 28.94806636057122,
-        "index_level": 23570.367243810095,
-        "move_from_current": 0.1294602559723459
+        "pe": 28.953020079542824,
+        "index_level": 23580.60096296783,
+        "move_from_current": 0.14258169216822503
       }
     },
     "nifty100-quality-30": {
       "slug": "nifty100-quality-30",
       "index_name": "Nifty100 Quality 30",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 74.40437423979013,
-      "index_level": 5900.5,
-      "pe": 27.37,
+      "composite_score": 77.47336571838545,
+      "index_level": 5850.75,
+      "pe": 27.14,
       "buy_hold": {
-        "pe": 27.81978730337819,
-        "index_level": 5997.4663859548045,
-        "move_from_current": 0.016433587993357257
+        "pe": 27.821522202183544,
+        "index_level": 5997.67026619106,
+        "move_from_current": 0.025111356012658348
       },
       "hold_sell": {
-        "pe": 30.714224943822337,
-        "index_level": 6621.457226197431,
-        "move_from_current": 0.12218578530589452
+        "pe": 30.7147206291953,
+        "index_level": 6621.376260916153,
+        "move_from_current": 0.13171409834912673
       }
     },
     "nifty200-quality-30": {
       "slug": "nifty200-quality-30",
       "index_name": "Nifty200 Quality 30",
-      "as_of": "2026-12-01",
-      "signal": "HOLD",
-      "composite_score": 68.23300829564579,
-      "index_level": 20354.45,
-      "pe": 26.54,
+      "as_of": "2026-12-02",
+      "signal": "BUY",
+      "composite_score": 71.28378495209209,
+      "index_level": 20100.1,
+      "pe": 26.21,
       "buy_hold": {
-        "pe": 26.486313198598694,
-        "index_level": 20313.275722879323,
-        "move_from_current": -0.002022863654909779
+        "pe": 26.469152291895753,
+        "index_level": 20298.840441905144,
+        "move_from_current": 0.009887534982669033
       },
       "hold_sell": {
-        "pe": 29.557741770027263,
-        "index_level": 22668.86122723932,
-        "move_from_current": 0.11370541710728199
+        "pe": 29.557812668727156,
+        "index_level": 22667.492957752103,
+        "move_from_current": 0.12773035744857508
       }
     },
     "nifty50-equal-weight": {
       "slug": "nifty50-equal-weight",
       "index_name": "Nifty50 Equal Weight",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
-      "composite_score": 26.562390721397446,
-      "index_level": 34147.7,
-      "pe": 24.29,
+      "composite_score": 30.106853184514506,
+      "index_level": 33848.7,
+      "pe": 24.08,
       "buy_hold": {
-        "pe": 18.975005578374997,
-        "index_level": 26675.70185214804,
-        "move_from_current": -0.2188140972262249
+        "pe": 18.973545597105193,
+        "index_level": 26670.674952356087,
+        "move_from_current": -0.21206205992088056
       },
       "hold_sell": {
-        "pe": 22.95619419510714,
-        "index_level": 32272.590881690412,
-        "move_from_current": -0.054911725191142735
+        "pe": 22.955220874260608,
+        "index_level": 32267.62395376184,
+        "move_from_current": -0.046710096583861715
       }
     },
     "nifty50-shariah": {
       "slug": "nifty50-shariah",
       "index_name": "Nifty50 Shariah",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "SELL",
-      "composite_score": 19.188405797101446,
-      "index_level": 4487.3,
-      "pe": 28.15,
+      "composite_score": 22.739130434782602,
+      "index_level": 4429.05,
+      "pe": 27.78,
       "buy_hold": {
         "pe": 21.291142857142855,
-        "index_level": 3393.951877188531,
-        "move_from_current": -0.24365389495052014
+        "index_level": 3394.5117448318415,
+        "move_from_current": -0.233580170729199
       },
       "hold_sell": {
         "pe": 25.234571428571428,
-        "index_level": 4022.5610078660243,
-        "move_from_current": -0.10356762243085504
+        "index_level": 4023.2245711200244,
+        "move_from_current": -0.09162809832356278
       }
     },
     "nifty50-value-20": {
       "slug": "nifty50-value-20",
       "index_name": "Nifty50 Value 20",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "BUY",
-      "composite_score": 81.30598470379428,
-      "index_level": 12812.55,
-      "pe": 15.16,
+      "composite_score": 82.2969255221165,
+      "index_level": 12684.25,
+      "pe": 15.01,
       "buy_hold": {
-        "pe": 16.41442551391892,
-        "index_level": 13872.734011765293,
-        "move_from_current": 0.08274574630072018
+        "pe": 16.41122245071799,
+        "index_level": 13868.357652932687,
+        "move_from_current": 0.09335259498454285
       },
       "hold_sell": {
         "pe": 19.02,
-        "index_level": 16074.848350923481,
-        "move_from_current": 0.2546174142480211
+        "index_level": 16072.913724183876,
+        "move_from_current": 0.26715522984676876
       }
     },
     "nifty500-shariah": {
       "slug": "nifty500-shariah",
       "index_name": "Nifty500 Shariah",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 42.01449275362319,
-      "index_level": 7071.35,
-      "pe": 28.39,
+      "composite_score": 47.086956521739125,
+      "index_level": 7000.35,
+      "pe": 28.1,
       "buy_hold": {
         "pe": 24.108285714285714,
-        "index_level": 6004.865311226287,
-        "move_from_current": -0.15081769234639963
+        "index_level": 6005.923056939501,
+        "move_from_current": -0.142053889171327
       },
       "hold_sell": {
         "pe": 28.419428571428575,
-        "index_level": 7078.680036230062,
-        "move_from_current": 0.0010365822975897387
+        "index_level": 7079.926932384343,
+        "move_from_current": 0.011367564819522169
       }
     },
     "nifty500-value-50": {
       "slug": "nifty500-value-50",
       "index_name": "Nifty500 Value 50",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "signal": "HOLD",
-      "composite_score": 56.606114331457434,
-      "index_level": 15659.15,
-      "pe": 9.31,
+      "composite_score": 59.80311732386087,
+      "index_level": 15479.9,
+      "pe": 9.2,
       "buy_hold": {
-        "pe": 7.544267748730349,
-        "index_level": 12689.239561496332,
-        "move_from_current": -0.1896597477196188
+        "pe": 7.580060943282247,
+        "index_level": 12754.194064773354,
+        "move_from_current": -0.17608033225192965
       },
       "hold_sell": {
-        "pe": 10.386425577169344,
-        "index_level": 17469.666603300895,
-        "move_from_current": 0.11562036274643872
+        "pe": 10.39239110959466,
+        "index_level": 17486.214688849388,
+        "move_from_current": 0.1296077293037674
       }
     }
   }
