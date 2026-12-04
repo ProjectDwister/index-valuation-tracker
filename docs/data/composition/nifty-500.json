@@ -2,12 +2,12 @@
   "slug": "nifty-500",
   "index_name": "NIFTY 500",
   "as_of": null,
-  "retrieved_on": "2026-12-03",
+  "retrieved_on": "2026-12-04",
   "source": "NSE Indices — Index Constituent CSV",
   "source_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty500list.csv",
   "source_type": "official_nse_indices_constituent_csv",
   "completeness": "constituents",
-  "stock_count": 501,
+  "stock_count": 500,
   "weight_coverage": null,
   "top10_weight": null,
   "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
@@ -1227,12 +1227,6 @@
     {
       "name": "HEG Advanced Materials Ltd.",
       "symbol": "HEGAM",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "HEG Ltd.",
-      "symbol": "HEGRAPHITE",
       "sector": "Capital Goods",
       "weight": null
     },
@@ -3023,121 +3017,121 @@
     {
       "name": "Financial Services",
       "count": 98,
-      "stock_share": 19.5609,
+      "stock_share": 19.6,
       "weight": null
     },
     {
       "name": "Capital Goods",
-      "count": 70,
-      "stock_share": 13.9721,
+      "count": 69,
+      "stock_share": 13.8,
       "weight": null
     },
     {
       "name": "Healthcare",
       "count": 44,
-      "stock_share": 8.7824,
+      "stock_share": 8.8,
       "weight": null
     },
     {
       "name": "Automobile and Auto Components",
       "count": 40,
-      "stock_share": 7.984,
+      "stock_share": 8.0,
       "weight": null
     },
     {
       "name": "Fast Moving Consumer Goods",
       "count": 28,
-      "stock_share": 5.5888,
+      "stock_share": 5.6,
       "weight": null
     },
     {
       "name": "Chemicals",
       "count": 26,
-      "stock_share": 5.1896,
+      "stock_share": 5.2,
       "weight": null
     },
     {
       "name": "Information Technology",
       "count": 25,
-      "stock_share": 4.99,
+      "stock_share": 5.0,
       "weight": null
     },
     {
       "name": "Consumer Services",
       "count": 23,
-      "stock_share": 4.5908,
+      "stock_share": 4.6,
       "weight": null
     },
     {
       "name": "Metals & Mining",
       "count": 20,
-      "stock_share": 3.992,
+      "stock_share": 4.0,
       "weight": null
     },
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 19,
-      "stock_share": 3.7924,
+      "stock_share": 3.8,
       "weight": null
     },
     {
       "name": "Power",
       "count": 19,
-      "stock_share": 3.7924,
+      "stock_share": 3.8,
       "weight": null
     },
     {
       "name": "Consumer Durables",
       "count": 16,
-      "stock_share": 3.1936,
+      "stock_share": 3.2,
       "weight": null
     },
     {
       "name": "Realty",
       "count": 14,
-      "stock_share": 2.7944,
+      "stock_share": 2.8,
       "weight": null
     },
     {
       "name": "Services",
       "count": 14,
-      "stock_share": 2.7944,
+      "stock_share": 2.8,
       "weight": null
     },
     {
       "name": "Construction",
       "count": 13,
-      "stock_share": 2.5948,
+      "stock_share": 2.6,
       "weight": null
     },
     {
       "name": "Construction Materials",
       "count": 11,
-      "stock_share": 2.1956,
+      "stock_share": 2.2,
       "weight": null
     },
     {
       "name": "Telecommunication",
       "count": 11,
-      "stock_share": 2.1956,
+      "stock_share": 2.2,
       "weight": null
     },
     {
       "name": "Textiles",
       "count": 5,
-      "stock_share": 0.998,
+      "stock_share": 1.0,
       "weight": null
     },
     {
       "name": "Media Entertainment & Publication",
       "count": 4,
-      "stock_share": 0.7984,
+      "stock_share": 0.8,
       "weight": null
     },
     {
       "name": "Diversified",
       "count": 1,
-      "stock_share": 0.1996,
+      "stock_share": 0.2,
       "weight": null
     }
   ]

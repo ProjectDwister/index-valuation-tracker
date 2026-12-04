@@ -1,24 +1,24 @@
 {
   "model_version": "1.5",
-  "as_of": "2026-12-03",
-  "generated_at_utc": "2026-12-03T15:18:27+00:00",
+  "as_of": "2026-12-04",
+  "generated_at_utc": "2026-12-04T21:12:50+00:00",
   "signal": "HOLD",
-  "composite_score": 67.51,
-  "valuation_score": 76.09,
-  "growth_score": 47.5,
-  "nifty_close": 25648.5,
-  "pe": 20.89,
-  "earnings_yield": 0.04786979,
-  "pe_percentile": 0.23913043,
+  "composite_score": 65.54,
+  "valuation_score": 73.19,
+  "growth_score": 47.68,
+  "nifty_close": 25698.9,
+  "pe": 20.93,
+  "earnings_yield": 0.04777831,
+  "pe_percentile": 0.26811594,
   "valuation_quintile": "Q2",
   "era_median_pe": 22.0,
-  "implied_eps": 1227.79,
-  "yoy_eps_growth": 0.0687514,
+  "implied_eps": 1227.85,
+  "yoy_eps_growth": 0.06920282,
   "prior_year": {
-    "date": "2025-12-03",
-    "nifty_close": 25986.0,
-    "pe": 22.62,
-    "implied_eps": 1148.81
+    "date": "2025-12-04",
+    "nifty_close": 26033.75,
+    "pe": 22.67,
+    "implied_eps": 1148.38
   },
   "thresholds": {
     "buy": 70,
@@ -27,19 +27,19 @@
   "signal_boundaries": {
     "buy_hold": {
       "score_threshold": 70.0,
-      "valuation_score_required": 79.64261663,
-      "pe_percentile": 0.20357383,
+      "valuation_score_required": 79.56523057,
+      "pe_percentile": 0.20434769,
       "pe": 20.7,
-      "nifty_level": 25415.22020105,
-      "move_from_current": -0.00909526
+      "nifty_level": 25416.49450549,
+      "move_from_current": -0.01098901
     },
     "hold_sell": {
       "score_threshold": 40.0,
-      "valuation_score_required": 36.78547377,
-      "pe_percentile": 0.63214526,
-      "pe": 22.49858778,
-      "nifty_level": 27623.50544623,
-      "move_from_current": 0.07700277
+      "valuation_score_required": 36.70808772,
+      "pe_percentile": 0.63291912,
+      "pe": 22.5,
+      "nifty_level": 27626.62446249,
+      "move_from_current": 0.07501194
     },
     "assumption": "Current implied EPS and earnings-growth score held constant",
     "note": "Approximate because regime-relative P/E percentiles are based on a discrete historical distribution."
