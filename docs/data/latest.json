@@ -1,24 +1,24 @@
 {
   "model_version": "1.5",
-  "as_of": "2026-12-07",
-  "generated_at_utc": "2026-12-08T02:36:15+00:00",
+  "as_of": "2026-12-08",
+  "generated_at_utc": "2026-12-08T12:25:06+00:00",
   "signal": "HOLD",
-  "composite_score": 65.53,
+  "composite_score": 65.46,
   "valuation_score": 73.19,
-  "growth_score": 47.65,
-  "nifty_close": 25921.2,
-  "pe": 21.11,
-  "earnings_yield": 0.04737091,
+  "growth_score": 47.41,
+  "nifty_close": 25935.35,
+  "pe": 21.13,
+  "earnings_yield": 0.04732608,
   "pe_percentile": 0.26811594,
   "valuation_quintile": "Q2",
   "era_median_pe": 22.0,
-  "implied_eps": 1227.91,
-  "yoy_eps_growth": 0.06911664,
+  "implied_eps": 1227.42,
+  "yoy_eps_growth": 0.0685311,
   "prior_year": {
-    "date": "2025-12-05",
-    "nifty_close": 26186.45,
-    "pe": 22.8,
-    "implied_eps": 1148.53
+    "date": "2025-12-08",
+    "nifty_close": 25960.55,
+    "pe": 22.6,
+    "implied_eps": 1148.7
   },
   "thresholds": {
     "buy": 70,
@@ -27,19 +27,19 @@
   "signal_boundaries": {
     "buy_hold": {
       "score_threshold": 70.0,
-      "valuation_score_required": 79.58000421,
-      "pe_percentile": 0.20419996,
+      "valuation_score_required": 79.68038322,
+      "pe_percentile": 0.20319617,
       "pe": 20.7,
-      "nifty_level": 25417.7565135,
-      "move_from_current": -0.01942207
+      "nifty_level": 25407.56010412,
+      "move_from_current": -0.02035021
     },
     "hold_sell": {
       "score_threshold": 40.0,
-      "valuation_score_required": 36.72286135,
-      "pe_percentile": 0.63277139,
-      "pe": 22.5,
-      "nifty_level": 27627.99621033,
-      "move_from_current": 0.06584557
+      "valuation_score_required": 36.82324036,
+      "pe_percentile": 0.6317676,
+      "pe": 22.49601966,
+      "nifty_level": 27612.02760837,
+      "move_from_current": 0.06464835
     },
     "assumption": "Current implied EPS and earnings-growth score held constant",
     "note": "Approximate because regime-relative P/E percentiles are based on a discrete historical distribution."
