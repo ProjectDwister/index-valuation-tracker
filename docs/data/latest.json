@@ -1,24 +1,24 @@
 {
   "model_version": "1.5",
-  "as_of": "2026-12-10",
-  "generated_at_utc": "2026-12-10T16:00:29+00:00",
+  "as_of": "2026-12-11",
+  "generated_at_utc": "2026-12-11T17:12:24+00:00",
   "signal": "HOLD",
-  "composite_score": 65.52,
+  "composite_score": 65.53,
   "valuation_score": 73.19,
-  "growth_score": 47.62,
-  "nifty_close": 25719.45,
-  "pe": 20.95,
-  "earnings_yield": 0.0477327,
+  "growth_score": 47.67,
+  "nifty_close": 25921.8,
+  "pe": 21.11,
+  "earnings_yield": 0.04737091,
   "pe_percentile": 0.26811594,
   "valuation_quintile": "Q2",
   "era_median_pe": 22.0,
-  "implied_eps": 1227.66,
-  "yoy_eps_growth": 0.06904204,
+  "implied_eps": 1227.94,
+  "yoy_eps_growth": 0.06917309,
   "prior_year": {
-    "date": "2025-12-10",
-    "nifty_close": 25758.0,
-    "pe": 22.43,
-    "implied_eps": 1148.37
+    "date": "2025-12-11",
+    "nifty_close": 25898.55,
+    "pe": 22.55,
+    "implied_eps": 1148.49
   },
   "thresholds": {
     "buy": 70,
@@ -27,19 +27,19 @@
   "signal_boundaries": {
     "buy_hold": {
       "score_threshold": 70.0,
-      "valuation_score_required": 79.59279297,
-      "pe_percentile": 0.20407207,
+      "valuation_score_required": 79.57032772,
+      "pe_percentile": 0.20429672,
       "pe": 20.7,
-      "nifty_level": 25412.5353222,
-      "move_from_current": -0.01193317
+      "nifty_level": 25418.34486026,
+      "move_from_current": -0.01942207
     },
     "hold_sell": {
       "score_threshold": 40.0,
-      "valuation_score_required": 36.73565011,
-      "pe_percentile": 0.6326435,
+      "valuation_score_required": 36.71318486,
+      "pe_percentile": 0.63286815,
       "pe": 22.5,
-      "nifty_level": 27622.32100239,
-      "move_from_current": 0.07398568
+      "nifty_level": 27628.63571767,
+      "move_from_current": 0.06584557
     },
     "assumption": "Current implied EPS and earnings-growth score held constant",
     "note": "Approximate because regime-relative P/E percentiles are based on a discrete historical distribution."
