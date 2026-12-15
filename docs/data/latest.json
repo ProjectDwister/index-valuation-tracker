@@ -1,24 +1,24 @@
 {
   "model_version": "1.5",
-  "as_of": "2026-12-14",
-  "generated_at_utc": "2026-12-14T16:25:00+00:00",
+  "as_of": "2026-12-15",
+  "generated_at_utc": "2026-12-15T12:41:23+00:00",
   "signal": "HOLD",
-  "composite_score": 65.52,
+  "composite_score": 65.48,
   "valuation_score": 73.19,
-  "growth_score": 47.64,
-  "nifty_close": 25931.5,
-  "pe": 21.12,
-  "earnings_yield": 0.04734848,
+  "growth_score": 47.48,
+  "nifty_close": 25900.6,
+  "pe": 21.1,
+  "earnings_yield": 0.04739336,
   "pe_percentile": 0.26811594,
   "valuation_quintile": "Q2",
   "era_median_pe": 22.0,
-  "implied_eps": 1227.82,
-  "yoy_eps_growth": 0.06910386,
+  "implied_eps": 1227.52,
+  "yoy_eps_growth": 0.06870578,
   "prior_year": {
-    "date": "2025-12-12",
-    "nifty_close": 26046.95,
-    "pe": 22.68,
-    "implied_eps": 1148.45
+    "date": "2025-12-15",
+    "nifty_close": 26027.3,
+    "pe": 22.66,
+    "implied_eps": 1148.6
   },
   "thresholds": {
     "buy": 70,
@@ -27,19 +27,19 @@
   "signal_boundaries": {
     "buy_hold": {
       "score_threshold": 70.0,
-      "valuation_score_required": 79.58219477,
-      "pe_percentile": 0.20417805,
+      "valuation_score_required": 79.65043818,
+      "pe_percentile": 0.20349562,
       "pe": 20.7,
-      "nifty_level": 25415.81676136,
-      "move_from_current": -0.01988636
+      "nifty_level": 25409.59336493,
+      "move_from_current": -0.01895735
     },
     "hold_sell": {
       "score_threshold": 40.0,
-      "valuation_score_required": 36.72505191,
-      "pe_percentile": 0.63274948,
-      "pe": 22.5,
-      "nifty_level": 27625.88778409,
-      "move_from_current": 0.06534091
+      "valuation_score_required": 36.79329532,
+      "pe_percentile": 0.63206705,
+      "pe": 22.49805592,
+      "nifty_level": 27616.73682973,
+      "move_from_current": 0.06625857
     },
     "assumption": "Current implied EPS and earnings-growth score held constant",
     "note": "Approximate because regime-relative P/E percentiles are based on a discrete historical distribution."
