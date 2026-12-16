@@ -3,18 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#07111f" />
+  <meta name="theme-color" content="#0b1320" />
   <title>Index Valuation Tracker</title>
   <meta name="description" content="Multi-index valuation, earnings-growth and historical forward-return dashboard for NSE equity indices." />
-  <link rel="stylesheet" href="styles.css?v=20261216-navigation-v1" />
+  <link rel="stylesheet" href="styles.css?v=20261216-design-v3" />
 </head>
 <body>
-  <div id="ambientGlow" class="ambient-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#dashboardContent">Skip to dashboard</a>
 
   <div id="stickySummary" class="sticky-summary" aria-hidden="true">
     <div class="sticky-inner">
       <div class="sticky-brand-group">
-        <a class="sticky-home-button" href="https://projectdwister.github.io/index-valuation-tracker/" aria-label="Home" title="Home">⌂</a>
         <strong id="stickyTitle">Index Valuation Tracker</strong>
       </div>
       <div class="sticky-metrics">
@@ -29,21 +28,23 @@
     <header class="topbar">
       <div class="brand-block">
         <div class="brand-copy">
-          <h1><span id="desktopIndexTitle" class="desktop-title loading-title" data-loading-text="Index Valuation Tracker">Index Valuation Tracker</span><span class="mobile-title loading-title" data-loading-text="Index Tracker">Index Tracker</span></h1>
+          <div class="site-name"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 18V12M12 18V6M19 18V9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span><span id="desktopIndexTitle" class="desktop-title loading-title" data-loading-text="Index Valuation Tracker">Index Valuation Tracker</span><span class="mobile-title loading-title" data-loading-text="Index Tracker">Index Tracker</span></div>
+          <h1 id="selectedIndexTitle">NIFTY 50</h1>
           <div id="indexSummaryLine" class="index-summary-line">Multi-index valuation dashboard</div>
         </div>
         <div class="index-picker-wrap">
-          <label for="indexSelect">Index</label>
+          <label for="indexSelect">Explore an index</label>
           <select id="indexSelect" class="index-select" aria-label="Select NIFTY index"></select>
         </div>
       </div>
 
       <div class="top-actions">
+        <div class="header-data-date"><span>Valuations as of</span><strong id="headerAsOf">—</strong></div>
         <a class="icon-button home-button" href="https://projectdwister.github.io/index-valuation-tracker/" aria-label="Go to Index Valuation Tracker home" title="Home">
-          <span aria-hidden="true">⌂</span><span class="icon-button-text">Home</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="m3 10 9-7 9 7v10H6V10m3 10v-7h6v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="icon-button-text">Home</span>
         </a>
         <a id="indexExcelDownload" class="icon-button" href="downloads/indices/nifty-50.xlsx" aria-label="Download selected index Excel model" title="Download selected index Excel model">
-          <span aria-hidden="true">↓</span><span id="indexExcelText" class="icon-button-text">Excel</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M6 3h8l4 4v14H6V3Zm8 0v5h4M9 12l4 6m0-6-4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="indexExcelText" class="icon-button-text">Download Excel</span>
         </a>
       </div>
     </header>
@@ -57,39 +58,35 @@
       <button type="button" id="tab-history" class="tab-button" role="tab" data-tab="history" aria-controls="panel-history" aria-selected="false" tabindex="-1" title="Track changes in the selected index's score and signal">Score History</button>
       <button type="button" id="tab-composition" class="tab-button" role="tab" data-tab="composition" aria-controls="panel-composition" aria-selected="false" tabindex="-1" title="Explore constituent stocks, sector exposure and available weights">Stocks &amp; Sectors</button>
     </nav>
-    <div id="tabScrollHint" class="nav-scroll-hint" hidden>Swipe for more sections →</div>
+    <div id="tabScrollHint" class="nav-scroll-hint" hidden>Scroll tabs to explore more sections</div>
+    <div id="dashboardContent" tabindex="-1"></div>
 
     <section id="panel-overview" class="tab-panel active" data-panel="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
       <div id="availabilityBanner" class="availability-banner" hidden></div>
 
       <section id="hero" class="hero" aria-live="polite">
         <div class="dial-column">
+          <div class="score-heading"><span>Composite score</span><span id="heroSignal" class="badge">—</span></div>
           <div class="score-dial" aria-label="Composite valuation score">
             <svg viewBox="0 0 220 132" role="img" aria-hidden="true">
               <path class="dial-track" d="M30 110 A80 80 0 0 1 190 110"></path>
               <path class="dial-zone dial-sell" d="M30 110 A80 80 0 0 1 85.279 33.915"></path>
               <path class="dial-zone dial-hold" d="M85.279 33.915 A80 80 0 0 1 157.023 45.279"></path>
               <path class="dial-zone dial-buy" d="M157.023 45.279 A80 80 0 0 1 190 110"></path>
-              <circle id="dialMarkerHalo" class="dial-marker-halo" cx="30" cy="110" r="8"></circle>
               <circle id="dialMarker" class="dial-marker" cx="30" cy="110" r="4"></circle>
             </svg>
-            <div class="dial-callouts" aria-hidden="true">
-              <div id="calloutSell" class="dial-callout dial-callout-sell"><span class="callout-label">SELL</span><span class="callout-arrow">↘</span></div>
-              <div id="calloutHold" class="dial-callout dial-callout-hold"><span class="callout-label">HOLD</span><span class="callout-arrow">↓</span></div>
-              <div id="calloutBuy" class="dial-callout dial-callout-buy"><span class="callout-label">BUY</span><span class="callout-arrow">↙</span></div>
-            </div>
             <div class="dial-score-wrap">
-              <div class="hero-score"><span id="score" class="signal-score">—</span></div>
+              <div class="hero-score"><span id="score" class="signal-score">—</span><span class="score-denominator">/ 100</span></div>
             </div>
-            <div class="dial-scale"><span style="left:1%">0</span><span style="left:38%">40</span><span style="left:68%">70</span><span style="right:1%">100</span></div>
           </div>
+          <div class="score-legend"><span><i class="legend-sell"></i>Sell &lt;40</span><span><i class="legend-hold"></i>Hold 40–&lt;70</span><span><i class="legend-buy"></i>Buy ≥70</span></div>
         </div>
 
         <div class="hero-context">
           <div class="selected-index-context">
             <div>
-              <span class="context-label">Selected index</span>
-              <strong id="heroIndexName">—</strong>
+              <h2>Valuation snapshot</h2>
+              <span id="heroIndexName" class="sr-only">—</span>
             </div>
             <span id="heroIndexGroup" class="group-chip">—</span>
           </div>
@@ -118,7 +115,7 @@
               <div id="sparkPercentile" class="sparkline-host sparkline-lower" aria-hidden="true"></div>
             </div>
             <div class="hero-metric spark-card">
-              <span class="metric-label">YoY implied EPS growth</span>
+              <span class="metric-label">Implied EPS growth <small>YoY</small></span>
               <strong id="epsGrowth" class="hero-metric-value">—</strong>
               <div id="sparkEps" class="sparkline-host" aria-hidden="true"></div>
             </div>
@@ -129,14 +126,6 @@
             <div class="hero-insight-compact"><span>Next P/E boundary</span><strong id="nextBoundary">—</strong></div>
           </div>
 
-          <div class="hero-score-strip">
-            <div class="score-track" aria-label="Composite model score">
-              <div class="zones"><span></span><span></span><span></span></div>
-              <div id="scoreFill" class="score-fill"></div>
-              <div id="scoreMarker" class="score-marker"></div>
-            </div>
-            <div class="score-labels"><span>&lt;40</span><span>40–70</span><span>≥70</span></div>
-          </div>
         </div>
       </section>
 
@@ -206,30 +195,27 @@
             <h2>Stocks, sectors &amp; weights</h2>
             <div id="compositionMeta" class="subhead-note">Constituents and available weightage for the selected index.</div>
           </div>
-          <div class="composition-controls">
-            <div class="composition-toggle" role="tablist" aria-label="Composition view">
-              <button type="button" id="compositionStocksBtn" class="composition-toggle-button active" data-composition-view="holdings">Stocks</button>
-              <button type="button" id="compositionSectorsBtn" class="composition-toggle-button" data-composition-view="sectors">Sectors / industries</button>
-            </div>
-            <label class="sr-only" for="compositionSearch">Search composition</label>
-            <input id="compositionSearch" class="control-input composition-search" type="search" placeholder="Search stock / industry" />
-          </div>
         </div>
-
-        <div id="compositionNotice" class="composition-notice" hidden></div>
-
         <div class="composition-summary-grid">
-          <div class="composition-stat"><span id="compositionCountLabel">Constituents in source</span><strong id="compositionCount">—</strong></div>
+          <div class="composition-stat"><span id="compositionCountLabel">Constituents</span><strong id="compositionCount">—</strong></div>
           <div class="composition-stat"><span>Weight coverage</span><strong id="compositionCoverage">—</strong></div>
           <div class="composition-stat"><span>Top 10 weight</span><strong id="compositionTop10">—</strong></div>
-          <div class="composition-stat"><span>Data type</span><strong id="compositionSourceType">—</strong></div>
-          <div class="composition-stat"><span>Data date</span><strong id="compositionAsOf">—</strong></div>
-          <div class="composition-stat"><span>Source</span><a id="compositionSource" href="#" target="_blank" rel="noopener noreferrer">—</a></div>
         </div>
-
-        <div id="compositionChart" class="composition-chart" aria-live="polite"></div>
-
-        <div class="table-scroll-hint">Swipe table sideways to see all columns →</div>
+        <div class="composition-source-strip"><span>Weights as of <strong id="compositionAsOf">—</strong></span><span id="compositionSourceType">—</span><a id="compositionSource" href="#" target="_blank" rel="noopener noreferrer">—</a></div>
+        <div id="compositionNotice" class="composition-notice" hidden></div>
+        <div class="composition-visuals" aria-label="Stock concentration and sector allocation">
+          <div id="compositionChart" class="composition-chart" aria-live="polite"></div>
+          <div id="compositionSectorChart" class="composition-chart" aria-live="polite"></div>
+        </div>
+        <div class="composition-table-toolbar">
+          <div class="composition-toggle" role="group" aria-label="Composition table view">
+            <button type="button" id="compositionStocksBtn" class="composition-toggle-button active" data-composition-view="holdings" aria-pressed="true">Stocks</button>
+            <button type="button" id="compositionSectorsBtn" class="composition-toggle-button" data-composition-view="sectors" aria-pressed="false">Sectors / industries</button>
+          </div>
+          <label class="sr-only" for="compositionSearch">Search composition</label>
+          <input id="compositionSearch" class="control-input composition-search" type="search" placeholder="Search stock / industry" />
+        </div>
+        <div class="table-scroll-hint">Scroll sideways to see all columns</div>
         <div class="table-wrap">
           <table class="backtest-table composition-table">
             <thead><tr id="compositionHeadRow"><th>#</th><th>Name</th><th>Symbol / Count</th><th>Sector / industry</th><th>Weight</th></tr></thead>
@@ -273,7 +259,7 @@
         </div>
         <div id="returnSummary" class="return-summary" aria-live="polite">Loading historical returns…</div>
         <p class="return-caution">Historical comparison, not a forecast. Ranking requires five completed returns in the current P/E band. Price changes exclude dividends, and quarter-end observations overlap.</p>
-        <div class="table-scroll-hint">Swipe table sideways to see all columns →</div>
+        <div class="table-scroll-hint">Scroll sideways to see all columns</div>
         <div class="table-wrap return-wrap">
           <table class="return-table">
             <thead><tr><th>Rank</th><th>Index</th><th>Current P/E band</th><th>Current score</th><th>Median CAGR</th><th>Implied cumulative price return</th><th>Quarters</th></tr></thead>
@@ -311,7 +297,7 @@
     <section id="panel-heatmap" class="tab-panel" data-panel="heatmap" role="tabpanel" aria-labelledby="tab-heatmap" tabindex="0">
       <section class="card heatmap-card">
         <div class="section-head heatmap-head">
-          <div><h2>Compare index valuations</h2><div class="subhead-note">Compare each index against its own history. Click a row to open its dashboard. A dash in Top 10 means weights are unavailable.</div><div class="heatmap-trend-legend">Signal vs previous reading: ↑ moved toward BUY · ↓ moved toward SELL · → stayed in the same band · — no earlier signal</div></div>
+          <div><h2>Compare index valuations</h2><div class="subhead-note">Each index is valued against its own history. Select an index to explore its dashboard.</div></div>
           <div class="heatmap-controls">
             <input id="heatmapSearch" class="heatmap-search" type="search" placeholder="Search indices…" aria-label="Search indices" />
             <select id="heatmapGroup" class="heatmap-group" aria-label="Filter index group"><option value="All">All groups</option><option>Broad Market</option><option>Sectoral</option><option>Strategy / Thematic / Other</option></select>
@@ -325,7 +311,8 @@
             </select>
           </div>
         </div>
-        <div class="table-scroll-hint">Swipe table sideways to see all columns →</div>
+        <div class="heatmap-trend-legend"><span>Signal movement</span> ↑ toward Buy · ↓ toward Sell · → same band · — no previous signal</div>
+        <div class="table-scroll-hint">Scroll sideways to see all columns</div>
         <div class="table-wrap heatmap-wrap">
           <table class="heatmap-table">
             <thead><tr><th>Index</th><th>Group</th><th>P/E</th><th>Valuation %ile</th><th>EPS growth</th><th>Top 10</th><th>Score</th><th>Signal</th></tr></thead>
@@ -339,7 +326,7 @@
       <span id="lastUpdatedText">Last updated on —</span>
     </footer>
   </main>
-  <script src="app.js?v=20261216-composition-v2"></script>
+  <script src="app.js?v=20261216-design-v3"></script>
 </body>
 </html>
 

@@ -86,12 +86,7 @@ function csvParse(text){
 function setFreshness(asOf){
   const footer=$('lastUpdatedText');
   if(footer) footer.textContent=`Last updated on ${fmtDate(asOf)}`;
-}
-
-function setDialCallouts(signal){
-  const map={SELL:'calloutSell',HOLD:'calloutHold',BUY:'calloutBuy'};
-  ['calloutSell','calloutHold','calloutBuy'].forEach(id=>$(id)?.classList.remove('active'));
-  if(signal && map[signal]) $(map[signal])?.classList.add('active');
+  if($('headerAsOf')) $('headerAsOf').textContent=fmtDate(asOf);
 }
 
 function setSignalTone(signal){
@@ -104,21 +99,27 @@ function setSignalTone(signal){
     $('score').className='signal-score';
     $('stickyScore').className='sticky-score';
   }
-  setDialCallouts(signal);
+  if($('heroSignal')){
+    $('heroSignal').textContent=signal||'Unavailable';
+    $('heroSignal').className=`badge ${signal||''}`;
+  }
 }
 
 function animateNumber(el,target,duration=650,decimals=1){
-  if(!el || !Number.isFinite(Number(target))){ if(el) el.textContent='—'; return; }
+  if(!el || target==null || target==='' || !Number.isFinite(Number(target))){ if(el) el.textContent='—'; return; }
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=Number(target).toFixed(decimals);return;}
   const final=Number(target), start=performance.now(), ease=t=>1-Math.pow(1-t,3);
   const frame=now=>{const t=clamp((now-start)/duration,0,1);el.textContent=(final*ease(t)).toFixed(decimals);if(t<1)requestAnimationFrame(frame);};
   requestAnimationFrame(frame);
 }
 
 function setDial(score){
-  const s=Number.isFinite(Number(score))?clamp(Number(score),0,100):50;
+  const available=score!=null && score!=='' && Number.isFinite(Number(score));
+  const s=available?clamp(Number(score),0,100):50;
   const theta=Math.PI-(s/100)*Math.PI;
   const cx=110+80*Math.cos(theta), cy=110-80*Math.sin(theta);
-  ['dialMarker','dialMarkerHalo'].forEach(id=>{const el=$(id);if(el){el.setAttribute('cx',cx.toFixed(2));el.setAttribute('cy',cy.toFixed(2));el.style.opacity=Number.isFinite(Number(score))?'1':'.25';}});
+  ['dialMarker','dialMarkerHalo'].forEach(id=>{const el=$(id);if(el){el.setAttribute('cx',cx.toFixed(2));el.setAttribute('cy',cy.toFixed(2));el.style.opacity=available?'1':'0';}});
+  document.querySelector('.score-dial')?.setAttribute('aria-label',available?`Composite valuation score ${Number(score).toFixed(1)} out of 100`:'Composite valuation score unavailable');
 }
 
 function scoreBufferText(x){
@@ -197,7 +198,7 @@ function scoreHistoryChart(rows){
   const points=rows.map((r,i)=>{
     if(i%pointStep!==0&&i!==rows.length-1)return '';
     const score=Number(r.composite_score).toFixed(1),label=`${fmtDate(r.date)} · Score ${score}${r.signal?` · ${r.signal}`:''}`;
-    return `<button type="button" class="score-chart-point ${i===rows.length-1?'latest':''}" style="left:${x(i)}%;top:${y(Number(r.composite_score))}%" data-label="${label}" data-edge="${i===0?'start':i===rows.length-1?'end':''}" aria-label="${label}"></button>`;
+    return `<button type="button" class="score-chart-point ${i===rows.length-1?'latest':''}" style="left:${x(i)}%;top:${y(Number(r.composite_score))}%" data-label="${label}" data-edge="${i/(rows.length-1)<.35?'start':i/(rows.length-1)>.65?'end':''}" aria-label="${label}"></button>`;
   }).join('');
   const first=rows[0],latest=rows[rows.length-1];
   const change=Number(latest.composite_score)-Number(first.composite_score);
@@ -307,7 +308,9 @@ function setCompositionSummary(values={}){
   $('compositionSourceType').textContent=values.sourceType||'—';
   $('compositionAsOf').textContent=values.asOf||'—';
   const source=$('compositionSource');
-  source.textContent=values.source||'—';
+  source.textContent=values.source?'Official NSE source':'—';
+  source.title=values.source||'';
+  source.setAttribute('aria-label',values.source||'Composition source unavailable');
   const sourceUrl=values.sourceUrl;
   let safeUrl='';
   try{
@@ -328,6 +331,7 @@ function setCompositionNotice(message=''){
 function setCompositionHead(view){
   const head=$('compositionHeadRow');
   if(!head) return;
+  head.closest('table').dataset.view=view;
   head.innerHTML=view==='sectors'
     ? '<th>#</th><th>Sector</th><th>Constituents</th><th>Share of stocks</th><th>Weight</th>'
     : '<th>#</th><th>Name</th><th>Symbol</th><th>Sector / industry</th><th>Weight</th>';
@@ -337,8 +341,8 @@ function escapeCompositionText(value){
   return String(value??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
-function renderCompositionChartRows(rows, view, hasWeights){
-  const host=$('compositionChart');
+function renderCompositionChartRows(rows, view, hasWeights, hostId='compositionChart'){
+  const host=$(hostId);
   if(!host) return;
   if(view==='holdings' && !hasWeights){
     host.innerHTML='<div class="empty-history">Constituent weights are not published in this source. Browse the stock list below.</div>';
@@ -348,15 +352,32 @@ function renderCompositionChartRows(rows, view, hasWeights){
     host.innerHTML='<div class="empty-history">No matching rows for the current selection.</div>';
     return;
   }
-  const topRows=rows.slice(0,10);
+  let topRows=rows.slice(0,10);
+  if(view==='sectors' && rows.length>9){
+    const others=rows.slice(8);
+    topRows=[...rows.slice(0,8),{
+      name:'Other sectors',
+      count:others.every(row=>row.count!=null)?others.reduce((sum,row)=>sum+row.count,0):null,
+      weight:hasWeights?sumCompositionWeights(others):null,
+      stock_share:others.reduce((sum,row)=>sum+(Number(row.stock_share)||0),0)
+    }];
+  }
   const value=row=>Number(hasWeights?row.weight:row.stock_share)||0;
   const max=Math.max(...topRows.map(value),0.01);
-  host.innerHTML=`<div class="composition-chart-head"><span>${hasWeights?`Top ${Math.min(10,rows.length)} by weight`:'Industries by stock count'}</span><small>${view==='sectors'?'Sector / industry mix':'Constituent mix'}</small></div><div class="composition-bars">${topRows.map((row,idx)=>{
+  host.innerHTML=`<div class="composition-chart-head"><h3>${view==='sectors'?'Sector allocation':`Top ${Math.min(10,rows.length)} stocks`}</h3><small>${hasWeights?'Published weight':'Share of stock count'} · bar scale 0–${max.toFixed(1)}%</small></div><div class="composition-bars">${topRows.map(row=>{
     const amount=value(row);
     const label=escapeCompositionText(view==='sectors' ? row.name : (row.name||row.symbol||'—'));
     const sublabel=view==='sectors' ? (row.count==null?'Official sector weight':`${row.count} stocks`) : (row.symbol||'—');
-    return `<div class="composition-bar-row"><div class="composition-bar-copy"><strong>${idx+1}. ${label}</strong><span>${escapeCompositionText(sublabel)}</span></div><div class="composition-bar-track"><div class="composition-bar-fill" style="width:${clamp(amount/max*100,0,100)}%"></div></div><div class="composition-bar-value">${amount.toFixed(2)}%</div></div>`;
+    return `<div class="composition-bar-row" title="${label} · ${escapeCompositionText(sublabel)} · ${amount.toFixed(2)}%"><div class="composition-bar-copy"><strong>${label}</strong><span class="sr-only">${escapeCompositionText(sublabel)}</span></div><div class="composition-bar-value">${amount.toFixed(2)}%</div><div class="composition-bar-track"><div class="composition-bar-fill" style="width:${clamp(amount/max*100,0,100)}%"></div></div></div>`;
   }).join('')}</div>`;
+}
+
+function renderCompositionCharts(data){
+  const hasWeights=compositionCoverageValue(data)!=null;
+  const holdings=[...(data.holdings||[])].sort((a,b)=>(Number(b.weight)||0)-(Number(a.weight)||0));
+  const sectors=[...(data.sectors||[])].sort((a,b)=>hasWeights?(Number(b.weight)||0)-(Number(a.weight)||0):(b.count||0)-(a.count||0));
+  renderCompositionChartRows(holdings,'holdings',hasWeights,'compositionChart');
+  renderCompositionChartRows(sectors,'sectors',hasWeights,'compositionSectorChart');
 }
 
 function renderCompositionTableRows(data){
@@ -371,11 +392,9 @@ function renderCompositionTableRows(data){
       .filter(row=>!q || `${row.name||''} ${row.count||''}`.toLowerCase().includes(q));
     setCompositionHead('sectors');
     if(!sectors.length){
-      const host=$('compositionChart'); if(host) host.innerHTML='<div class="empty-history">Sector classification is not included in the official constituent file for this index.</div>';
       body.innerHTML='<tr><td colspan="5">Sector / industry split unavailable from the current source file.</td></tr>';
       return;
     }
-    renderCompositionChartRows(rows,'sectors',hasWeights);
     body.innerHTML=rows.length ? rows.map((row,idx)=>`<tr><td>${idx+1}</td><td><strong>${escapeCompositionText(row.name)}</strong></td><td>${row.count ?? '—'}</td><td>${row.count==null?'—':pct(row.count/(data.stock_count||data.holdings?.length||1),1)}</td><td>${row.weight==null?'—':Number(row.weight).toFixed(2)+'%'}</td></tr>`).join('') : '<tr><td colspan="5">No sectors match the current search.</td></tr>';
     return;
   }
@@ -383,7 +402,6 @@ function renderCompositionTableRows(data){
   const rows=[...(data?.holdings||[])].sort((a,b)=>hasWeights?(Number(b.weight)||0)-(Number(a.weight)||0):String(a.name).localeCompare(String(b.name)))
     .filter(row=>!q || `${row.name||''} ${row.symbol||''} ${row.sector||''}`.toLowerCase().includes(q));
   setCompositionHead('holdings');
-  renderCompositionChartRows(rows,'holdings',hasWeights);
   body.innerHTML=rows.length ? rows.map((row,idx)=>`<tr><td>${idx+1}</td><td><strong>${escapeCompositionText(row.name)}</strong></td><td>${escapeCompositionText(row.symbol)}</td><td>${escapeCompositionText(row.sector)}</td><td>${row.weight==null?'—':Number(row.weight).toFixed(2)+'%'}</td></tr>`).join('') : '<tr><td colspan="5">No constituents match the current search.</td></tr>';
 }
 
@@ -392,7 +410,7 @@ function renderCompositionUnavailable(message,meta='Composition data is not yet 
   setCompositionNotice(message||'');
   setCompositionSummary();
   setCompositionHead(compositionView);
-  const chart=$('compositionChart'); if(chart) chart.innerHTML='<div class="empty-history">Composition dataset unavailable.</div>';
+  ['compositionChart','compositionSectorChart'].forEach(id=>{if($(id))$(id).innerHTML='<div class="empty-history">Composition dataset unavailable.</div>';});
   const body=$('compositionBody'); if(body) body.innerHTML='<tr><td colspan="5">Composition dataset unavailable for the selected index.</td></tr>';
 }
 
@@ -405,7 +423,7 @@ async function renderComposition(slug){
 
   $('compositionMeta').textContent='Loading composition…';
   setCompositionNotice('');
-  const chart=$('compositionChart'); if(chart) chart.innerHTML='<div class="empty-history">Loading composition…</div>';
+  ['compositionChart','compositionSectorChart'].forEach(id=>{if($(id))$(id).innerHTML='<div class="empty-history">Loading composition…</div>';});
   const body=$('compositionBody'); if(body) body.innerHTML='<tr><td colspan="5">Loading composition…</td></tr>';
 
   const data=await getCompositionData(slug);
@@ -415,25 +433,24 @@ async function renderComposition(slug){
     return;
   }
 
-  const loadedRows=compositionView==='sectors' ? (data.sectors?.length||0) : (data.holdings?.length||0);
   const totalCount=data.stock_count || data.holdings?.length || 0;
   const coverage=compositionCoverageValue(data);
   const top10=compositionTop10Value(data);
   setCompositionSummary({
-    countLabel: compositionView==='sectors'?'Sector categories':'Constituents in source',
-    count: compositionView==='sectors'
-      ? `${loadedRows} sectors${totalCount?` · ${totalCount} stocks`:''}`
-      : `${loadedRows}${totalCount?` / ${totalCount}`:''}`,
+    countLabel: 'Constituents',
+    count: `${data.holdings?.length||0}${totalCount?` / ${totalCount}`:''}`,
     coverage: coverage==null?'—':`${coverage.toFixed(1)}%`,
     top10: top10==null?'—':`${top10.toFixed(1)}%`,
-    sourceType: coverage==null?'Constituents':(data.completeness||'Weighted').replace(/^(.)/,m=>m.toUpperCase()),
+    sourceType: coverage==null?'Members only':data.completeness==='full'?'Full weights':'Partial weights',
     asOf: data.as_of?fmtDate(data.as_of):(data.retrieved_on?`Retrieved ${fmtDate(data.retrieved_on)}`:'—'),
     source: data.source || entry.label || '—',
     sourceUrl: data.source_url
   });
 
-  $('compositionMeta').textContent=`${data.index_name || latestBundle?.indices?.[slug]?.index_name || 'Selected index'} · ${compositionView==='sectors'?'Sector / industry mix':'Constituent mix'} · ${loadedRows} ${compositionView==='sectors'?'sectors':'stocks'}`;
+  $('compositionMeta').textContent=`${data.index_name || latestBundle?.indices?.[slug]?.index_name || 'Selected index'} · Official index composition`;
   setCompositionNotice([data.coverage_note,data.refresh_note].filter(Boolean).join(' ') || (data.source_type==='sample' ? 'Sample data file loaded for UI demonstration.' : ''));
+  $('compositionNotice').classList.toggle('is-warning',!!data.retained_previous_snapshot || coverage==null || data.completeness!=='full');
+  renderCompositionCharts(data);
   renderCompositionTableRows(data);
 }
 
@@ -441,7 +458,7 @@ function installCompositionControls(){
   $('compositionSearch')?.addEventListener('input',()=>{ if(selectedSlug) renderComposition(selectedSlug); });
   document.querySelectorAll('[data-composition-view]').forEach(btn=>btn.addEventListener('click',()=>{
     compositionView=btn.dataset.compositionView||'holdings';
-    document.querySelectorAll('[data-composition-view]').forEach(node=>node.classList.toggle('active',node===btn));
+    document.querySelectorAll('[data-composition-view]').forEach(node=>{node.classList.toggle('active',node===btn);node.setAttribute('aria-pressed',String(node===btn));});
     if(selectedSlug) renderComposition(selectedSlug);
   }));
 }
@@ -475,15 +492,16 @@ function renderSelected(slug){
   if(slug==='nifty-50') u.searchParams.delete('index');
   else u.searchParams.set('index',slug);
   history.replaceState(null,'',u);
-  $('desktopIndexTitle').textContent='Index Valuation Tracker'; $('stickyTitle').textContent='Index Valuation Tracker';
+  $('desktopIndexTitle').textContent='Index Valuation Tracker'; $('stickyTitle').textContent=x.index_name;
+  $('selectedIndexTitle').textContent=x.index_name;
+  $('stickyTitle').title=x.index_name;
   if($('heroIndexName')) $('heroIndexName').textContent=x.index_name;
   if($('heroIndexGroup')) $('heroIndexGroup').textContent=x.group||'NSE Equity Index';
-  if($('indexSummaryLine')) $('indexSummaryLine').textContent=`${x.index_name} · ${x.group||'NSE Equity Index'} · ${x.composite_score==null?'Score unavailable':`Score ${Number(x.composite_score).toFixed(1)}`} · ${x.pe?`${Number(x.pe).toFixed(2)}× P/E`:'P/E unavailable'}`;
+  if($('indexSummaryLine')) $('indexSummaryLine').textContent=x.group||'NSE Equity Index';
   document.title=`${x.index_name} | Index Valuation Tracker`;
   updateExcelDownload(x,slug);
   setFreshness(x.as_of);setSignalTone(x.signal);renderAvailability(x);
-  animateNumber($('score'),x.composite_score,650,1);setDial(x.composite_score);
-  const sc=Number.isFinite(Number(x.composite_score))?clamp(Number(x.composite_score),0,100):0;$('scoreFill').style.width=`${sc}%`;$('scoreMarker').style.left=`${sc}%`;
+  animateNumber($('score'),x.composite_score,220,1);setDial(x.composite_score);
   $('scoreBuffer').textContent=scoreBufferText(x);$('nextBoundary').textContent=nextBoundaryText(x);
   $('nifty').textContent=num(x.nifty_close,2);$('pe').textContent=x.pe?`${Number(x.pe).toFixed(2)}×`:'—';$('percentile').textContent=pct(x.pe_percentile,1);$('quintile').textContent=displayQuintile(x.valuation_quintile);$('epsGrowth').textContent=pct(x.yoy_eps_growth,1);
   $('peVsMedian').textContent=x.era_median_pe?`vs median ${Number(x.era_median_pe).toFixed(2)}×`:'—';
@@ -505,6 +523,7 @@ function renderSelected(slug){
     setStrip({wrap:'boundaryStrip',buyHoldTick:'buyHoldTick',holdSellTick:'holdSellTick',currentTick:'currentPeTick',min:'boundaryMin',max:'boundaryMax'},null,null,null);
   }
   renderSparklines(slug,x);renderBacktest(slug,x);renderReturnExpectations();renderHistory(slug,x);renderComposition(slug);
+  if(document.querySelector('#tab-heatmap[aria-selected="true"]'))renderHeatmap();
   $('coverageStats').innerHTML=`<div><span>Monthly P/E observations</span><strong>${x.live_pe_history_months||0}</strong></div><div><span>Quarter-end P/E observations</span><strong>${x.backtest_valid_pe_quarters||0}</strong></div>`;
 }
 
@@ -526,6 +545,10 @@ function heatmapTrend(x, previous){
     ? `Signal stayed ${x.signal} since ${fmtDate(previous.date)}`
     : `Signal ${direction==='up'?'improved':'weakened'} from ${previous.signal} to ${x.signal} since ${fmtDate(previous.date)}`;
   return `<span class="signal-trend ${direction}" role="img" aria-label="${escapeCompositionText(label)}" title="${escapeCompositionText(label)}">${arrow}</span>`;
+}
+
+function displayGroup(group){
+  return ({'Broad Market':'Broad market','Sectoral':'Sector','Strategy / Thematic / Other':'Strategy / thematic'})[group]||group||'—';
 }
 
 function renderReturnExpectations(){
@@ -585,12 +608,12 @@ function renderHeatmap(){
   $('heatmapBody').innerHTML=rows.map(x=>{
     const pp=n(x.pe_percentile), width=pp==null?0:clamp(pp*100,0,100);
     const top10=n(x.composition?.top10_weight);
-    return `<tr data-slug="${x.slug}"><td><strong>${x.name}</strong></td><td class="muted-cell">${x.group}</td><td>${x.pe?Number(x.pe).toFixed(2)+'×':'—'}</td><td><div class="heatmap-percentile"><span>${pct(x.pe_percentile,1)}</span><i><b style="width:${width}%"></b></i></div></td><td>${pct(x.yoy_eps_growth,1)}</td><td>${top10==null?'<span title="Constituent weights unavailable">—</span>':top10.toFixed(1)+'%'}</td><td class="score-cell ${x.signal||''}">${x.composite_score==null?'—':Number(x.composite_score).toFixed(1)}</td><td>${x.signal?`<span class="signal-with-trend"><span class="badge ${x.signal}">${x.signal}</span>${heatmapTrend(x,previousBySlug.get(x.slug))}</span>`:'—'}</td></tr>`;
+    return `<tr data-slug="${escapeCompositionText(x.slug)}" class="${x.slug===selectedSlug?'selected':''}"><td><button type="button" class="index-table-link" aria-label="Open ${escapeCompositionText(x.name)} dashboard">${escapeCompositionText(x.name)}</button></td><td class="muted-cell"><span title="${escapeCompositionText(x.group)}">${escapeCompositionText(displayGroup(x.group))}</span></td><td>${x.pe?Number(x.pe).toFixed(2)+'×':'—'}</td><td><div class="heatmap-percentile"><span>${pct(x.pe_percentile,1)}</span><i><b style="width:${width}%"></b></i></div></td><td>${pct(x.yoy_eps_growth,1)}</td><td>${top10==null?'<span title="Constituent weights unavailable">—</span>':top10.toFixed(1)+'%'}</td><td class="score-cell ${x.signal||''}">${x.composite_score==null?'—':Number(x.composite_score).toFixed(1)}</td><td>${x.signal?`<span class="signal-with-trend"><span class="badge ${x.signal}">${x.signal}</span>${heatmapTrend(x,previousBySlug.get(x.slug))}</span>`:'—'}</td></tr>`;
   }).join('');
   $('heatmapBody').querySelectorAll('tr[data-slug]').forEach(tr=>tr.addEventListener('click',()=>{renderSelected(tr.dataset.slug);activateTab('overview');window.scrollTo({top:0,behavior:'smooth'});}));
 }
 
-function activateTab(name){
+function activateTab(name,scrollToTop=false){
   const buttons=[...document.querySelectorAll('.tab-button')];
   const active=buttons.find(button=>button.dataset.tab===name)||buttons[0];
   if(!active)return;
@@ -612,6 +635,7 @@ function activateTab(name){
     else if(activeRect.right>navRect.right)nav.scrollLeft+=activeRect.right-navRect.right;
   }
   updateTabScrollHint();
+  if(scrollToTop)window.scrollTo({top:0,behavior:'auto'});
 }
 function updateTabScrollHint(){
   const nav=document.querySelector('.tab-nav'), hint=$('tabScrollHint');
@@ -620,7 +644,7 @@ function updateTabScrollHint(){
 }
 function initTabs(){
   const nav=document.querySelector('.tab-nav');
-  document.querySelectorAll('.tab-button').forEach(b=>b.addEventListener('click',()=>activateTab(b.dataset.tab)));
+  document.querySelectorAll('.tab-button').forEach(b=>b.addEventListener('click',()=>activateTab(b.dataset.tab,true)));
   nav?.addEventListener('keydown',event=>{
     const buttons=[...nav.querySelectorAll('.tab-button')], current=buttons.indexOf(document.activeElement);
     if(current<0)return;
@@ -631,7 +655,7 @@ function initTabs(){
     else if(event.key==='End')next=buttons.length-1;
     else return;
     event.preventDefault();
-    activateTab(buttons[next].dataset.tab);
+    activateTab(buttons[next].dataset.tab,true);
     buttons[next].focus({preventScroll:true});
   });
   nav?.addEventListener('scroll',updateTabScrollHint,{passive:true});
