@@ -8,8 +8,9 @@ The public report is exposed as a ZIP whose filename follows the pattern
 ``indices_data{Mon}{YYYY}.zip``. The archive can contain PDF/CSV/XLS/XLSX
 files. This script is deliberately format-tolerant and parses whichever
 representation NSE publishes for that month. For indices absent from the
-monthly report, the official index pages link to constituent CSVs. Those CSVs
-are used for membership only when they do not publish weights.
+monthly report, the official sector drill-down data supplies dated constituent
+and sector weights. The index page's constituent CSV supplies company names.
+CSV membership and factsheet top stocks remain fallbacks if weights fail validation.
 
 Outputs
 -------
@@ -28,6 +29,7 @@ import calendar
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import io
 import json
+import math
 import os
 import re
 import sys
@@ -38,7 +40,7 @@ from datetime import date, datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 
 import pandas as pd
 import requests
@@ -66,6 +68,7 @@ INDEX_CATEGORIES = (
 )
 INDEX_BASE = "https://www.niftyindices.com/indices/equity/"
 CONSTITUENT_BASE = "https://www.niftyindices.com"
+SECTOR_DATA_BASE = "https://liveindexsa.niftyindices.com/jsonfiles/Sector/"
 # The Auto index page displays an empty download link; this CSV is still
 # published on the official host. Validate its content just like linked files.
 CONSTITUENT_URL_FALLBACKS = {
@@ -190,10 +193,14 @@ class LinkParser(HTMLParser):
         self.links = []
         self.href = None
         self.label = []
+        self.index_name = None
 
     def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "input" and attributes.get("id") == "hdnSet":
+            self.index_name = norm_space(attributes.get("value"))
         if tag == "a":
-            self.href = dict(attrs).get("href")
+            self.href = attributes.get("href")
             self.label = []
 
     def handle_data(self, data):
@@ -403,25 +410,166 @@ def parse_factsheet_pdf(content: bytes, item: dict, url: str) -> dict:
     }
 
 
+def strip_trailing_commas(text: str) -> str:
+    """Accept the official JSONP's trailing commas without evaluating JavaScript."""
+    out = []
+    quoted = escaped = False
+    for pos, char in enumerate(text):
+        if quoted:
+            if escaped:
+                escaped = False
+            elif char == "\\":
+                escaped = True
+            elif char == '"':
+                quoted = False
+        elif char == '"':
+            quoted = True
+        elif char == "," and text[pos + 1:].lstrip().startswith(("]", "}")):
+            continue
+        out.append(char)
+    return "".join(out)
+
+
+def parse_sector_chart(content: bytes, item: dict, index_name: str, page_url: str,
+                       data_url: str, fetched_on: str, members: Optional[dict] = None) -> dict:
+    """Parse the dated stock weights used by NSE Indices' sector drill-down.
+
+    Both arguments of the known JSONP wrapper are checked. Only JSON is parsed;
+    downloaded JavaScript is never executed. Published rounded weights are kept.
+    """
+    if compact(index_name) != compact(item["name"]):
+        raise ValueError("Sector chart index page does not match the requested index")
+    text = content.decode("utf-8-sig").strip()
+    prefix = re.match(r"modelDataAvailable\s*\(\s*", text)
+    if not prefix:
+        raise ValueError("Unrecognized sector chart wrapper")
+    text = strip_trailing_commas(text[prefix.end():])
+    payload, end = json.JSONDecoder().raw_decode(text)
+    metadata = re.fullmatch(
+        r'\s*,\s*\{\s*label\s*:\s*"([^"\\]*)"\s*,\s*file\s*:\s*"([^"\\]*)"\s*\}\s*\)\s*;?\s*',
+        text[end:],
+    )
+    if not metadata or compact(metadata.group(1)) != compact(index_name):
+        raise ValueError("Sector chart metadata does not match the requested index")
+    groups = payload.get("groups") if isinstance(payload, dict) else None
+    if not isinstance(groups, list) or not groups:
+        raise ValueError("Sector chart has no sectors")
+
+    def label_and_weight(node):
+        if not isinstance(node, dict):
+            raise ValueError("Invalid sector chart row")
+        label = re.fullmatch(r"(.+?)\s+(\d+(?:\.\d+)?)%", norm_space(node.get("label")))
+        value = node.get("weight")
+        if (not label or isinstance(value, bool) or not isinstance(value, (int, float))
+                or not math.isfinite(value) or not 0 <= value <= 100
+                or abs(float(label.group(2)) - value) > 0.000001):
+            raise ValueError("Sector chart weight is invalid or disagrees with its label")
+        return label.group(1), float(value)
+
+    known = {h["symbol"].upper(): h for h in (members or {}).get("holdings", []) if h.get("symbol")}
+    holdings, sectors, dates, seen = [], [], set(), set()
+    sector_names = set()
+    for group in groups:
+        sector, sector_weight = label_and_weight(group)
+        if sector in sector_names:
+            raise ValueError("Duplicate sector in sector chart")
+        sector_names.add(sector)
+        children = group.get("groups")
+        if not isinstance(children, list) or not children:
+            raise ValueError("Sector chart contains a sector without stocks")
+        total = 0.0
+        for row in children:
+            symbol, weight = label_and_weight(row)
+            if (not re.fullmatch(r"[A-Z0-9&.\-]+", symbol) or symbol in seen or row.get("groups")):
+                raise ValueError("Duplicate or invalid stock symbol in sector chart")
+            seen.add(symbol)
+            dates.add(datetime.strptime(row.get("date", ""), "%d-%m-%Y").date())
+            holdings.append({"name": known.get(symbol, {}).get("name") or symbol,
+                             "symbol": symbol, "sector": sector, "weight": weight})
+            total += weight
+        if abs(total - sector_weight) > len(children) * 0.005 + 0.015:
+            raise ValueError(f"Sector total does not reconcile for {sector}")
+        sectors.append({"name": sector, "count": len(children), "weight": sector_weight})
+    if len(dates) != 1 or len(holdings) < 3:
+        raise ValueError("Sector chart has mixed dates or too few constituents")
+    as_of = next(iter(dates))
+    age = (date.fromisoformat(fetched_on) - as_of).days
+    if age < 0 or age > 75:
+        raise ValueError("Sector chart date is in the future or more than 75 days old")
+    coverage = sum(h["weight"] for h in holdings)
+    tolerance = min(1.0, len(holdings) * 0.005 + 0.02)
+    if abs(coverage - 100) > tolerance or abs(sum(s["weight"] for s in sectors) - 100) > 0.1:
+        raise ValueError("Sector chart does not cover approximately 100% of the index")
+    # The current CSV can differ from a month-end snapshot after index changes.
+    # Reject large differences; retain the snapshot's own stocks, date and weights.
+    if known and len(set(known) & seen) / max(len(known), len(seen)) < 0.9:
+        raise ValueError("Sector chart stocks disagree with the official constituent list")
+    holdings.sort(key=lambda h: (-h["weight"], h["symbol"]))
+    sectors.sort(key=lambda s: (-s["weight"], s["name"]))
+    result = {
+        "slug": item["slug"], "index_name": item["name"],
+        "as_of": as_of.isoformat(), "retrieved_on": fetched_on,
+        "source": "NSE Indices — Constituent & sector weights",
+        "source_url": page_url, "data_url": data_url,
+        "source_type": "official_nse_indices_sector_chart", "completeness": "full",
+        "stock_count": len(holdings), "weight_coverage": round(coverage, 4),
+        "top10_weight": round(sum(h["weight"] for h in holdings[:10]), 4),
+        "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
+        "holdings": holdings, "sectors": sectors,
+    }
+    if members:
+        result["membership_source_url"] = members.get("source_url")
+        result["membership_retrieved_on"] = members.get("retrieved_on")
+    if known and set(known) != seen:
+        result["membership_difference"] = {
+            "only_in_weight_snapshot": sorted(seen - set(known)),
+            "only_in_current_list": sorted(set(known) - seen),
+        }
+        result["coverage_note"] += " The dated weight snapshot differs from the latest constituent list; the snapshot's own membership is shown."
+    return result
+
+
 def fetch_constituent_file(item: dict, page_url: str, fetched_on: str) -> dict:
     parser = LinkParser()
     parser.feed(official_get(page_url).decode("utf-8", errors="replace"))
     factsheet = None
+    constituent_url = None
     for label, href in parser.links:
         if compact(label) == "INDEXCONSTITUENT":
             url = official_url(href, "/IndexConstituent/")
             if url and urlparse(url).path.lower().endswith(".csv"):
-                return parse_constituent_csv(official_get(url), item, url, fetched_on)
+                constituent_url = url
         elif compact(label) == "FACTSHEET":
             url = official_url(href, "/Factsheet/")
             if url and urlparse(url).path.lower().endswith(".pdf"):
                 factsheet = url
-    fallback = CONSTITUENT_URL_FALLBACKS.get(item["slug"])
-    if fallback:
-        return parse_constituent_csv(official_get(fallback), item, fallback, fetched_on)
+    constituent_url = constituent_url or CONSTITUENT_URL_FALLBACKS.get(item["slug"])
+    members = None
+    source_errors = []
+    if constituent_url:
+        try:
+            members = parse_constituent_csv(official_get(constituent_url), item, constituent_url, fetched_on)
+            if members.get("completeness") == "full":
+                return members
+        except Exception as error:
+            source_errors.append(f"Constituent CSV: {error}")
+    if parser.index_name:
+        data_url = SECTOR_DATA_BASE + "SectorialIndexData" + quote(parser.index_name.upper(), safe="") + "_Sector.js"
+        try:
+            return parse_sector_chart(official_get(data_url), item, parser.index_name,
+                                      page_url, data_url, fetched_on, members)
+        except Exception as error:
+            source_errors.append(f"Constituent weights: {error}")
+    if members:
+        if source_errors:
+            members["weight_source_error"] = "; ".join(source_errors)
+        return members
     if factsheet:
-        return parse_factsheet_pdf(official_get(factsheet), item, factsheet)
-    raise ValueError("No official Index Constituent CSV link on index page")
+        result = parse_factsheet_pdf(official_get(factsheet), item, factsheet)
+        if source_errors:
+            result["weight_source_error"] = "; ".join(source_errors)
+        return result
+    raise ValueError("; ".join(source_errors) or "No official composition source on index page")
 
 
 def fetch_missing_constituents(catalog: dict, already_weighted: dict) -> Tuple[dict, dict]:
@@ -444,6 +592,22 @@ def fetch_missing_constituents(catalog: dict, already_weighted: dict) -> Tuple[d
     for item in missing:
         if item["slug"] not in pages:
             errors[item["slug"]] = "Index page not found in official categories"
+    # Some official pages publish chart symbols but no constituent CSV. Reuse
+    # company names only from official files and only on an exact symbol match.
+    known = {}
+    for source in [*already_weighted.values(), *results.values()]:
+        if not isinstance(source, dict):
+            continue
+        for holding in source.get("holdings", []):
+            symbol, name = holding.get("symbol"), holding.get("name")
+            if symbol and name and name != symbol:
+                known[symbol] = name
+    for result in results.values():
+        for holding in result.get("holdings", []):
+            if holding.get("name") == holding.get("symbol"):
+                holding["name"] = known.get(holding["symbol"], holding["symbol"])
+        if result.get("weight_source_error"):
+            errors[result["slug"]] = result["weight_source_error"]
     return results, errors
 
 
@@ -1061,18 +1225,32 @@ def purge_demo_files(comp_dir: Path):
             p.unlink(missing_ok=True)
 
 
+def choose_composition_snapshot(new: Optional[dict], old: Optional[dict]) -> Optional[dict]:
+    """Do not replace validated full weights with a failed or older refresh."""
+    if not old or not str(old.get("source_type", "")).startswith("official"):
+        return new
+    retain = (not new or
+              (old.get("completeness") == "full" and new.get("completeness") != "full") or
+              (old.get("completeness") == new.get("completeness") == "full"
+               and (old.get("as_of") or "") > (new.get("as_of") or "")))
+    if retain:
+        retained = dict(old)
+        retained["retained_previous_snapshot"] = True
+        retained["refresh_note"] = "The latest weight refresh was unavailable or older. Showing the last validated snapshot."
+        return retained
+    return new
+
+
 def build_manifest(catalog: dict, comp_dir: Path, parsed: Dict[str, dict], source_url: Optional[str], report_label: Optional[str], keep_existing: bool) -> dict:
     entries = {}
     for item in catalog.get("items", []):
         slug = item["slug"]
         path = comp_dir / f"{slug}.json"
         data = parsed.get(slug)
+        old = safe_json(path) if keep_existing and path.exists() else None
+        data = choose_composition_snapshot(data, old)
         if data:
             atomic_json(path, data)
-        elif keep_existing and path.exists():
-            old = safe_json(path)
-            if old and str(old.get("source_type", "")).startswith("official"):
-                data = old
         if data:
             entries[slug] = {
                 "file": f"{slug}.json",
@@ -1093,7 +1271,7 @@ def build_manifest(catalog: dict, comp_dir: Path, parsed: Dict[str, dict], sourc
                 "reason": "An official constituent list could not be retrieved for this index.",
             }
     return {
-        "version": 3,
+        "version": 4,
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "report_month": report_label,
         "source_url": source_url,
@@ -1159,6 +1337,11 @@ def update_workbook_composition(book_path: Path, data: Optional[dict]):
         ws[c].font = muted
     for c in ("B2", "E2", "E3"):
         ws[c].font = green
+    ws["A4"] = "Notes"
+    ws.merge_cells("B4:E4")
+    ws["B4"] = " ".join(filter(None, [data.get("coverage_note"), data.get("refresh_note")]))
+    ws["B4"].alignment = Alignment(wrap_text=True, vertical="top")
+    ws.row_dimensions[4].height = 42
 
     headers = ["Rank", "Company", "Symbol", "Sector / Industry", "Weight"]
     for i, h in enumerate(headers, 1):
@@ -1270,10 +1453,15 @@ def main() -> int:
         data.get("source_type") == "official_nse_indices_factsheet"
         for data in constituents.values()
     )
+    diagnostics["sector_chart_indices"] = sum(
+        data.get("source_type") == "official_nse_indices_sector_chart"
+        for data in constituents.values()
+    )
     diagnostics["constituent_source_errors"] = csv_errors
     if diagnostics["status"] == "refresh_failed" and constituents:
         diagnostics["status"] = "partial"
-    print(f"Composition: fetched {len(constituents)} official constituent CSVs")
+    print(f"Composition: fetched {len(constituents)} official compositions "
+          f"({diagnostics['sector_chart_indices']} complete sector-chart snapshots)")
 
     manifest = build_manifest(
         catalog,
@@ -1289,6 +1477,7 @@ def main() -> int:
         "generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "available_indices": sum(1 for x in manifest["indices"].values() if x.get("available")),
         "tracked_indices": len(catalog.get("items", [])),
+        "full_weight_indices": sum(x.get("completeness") == "full" for x in manifest["indices"].values()),
     }
     atomic_json(comp_dir / "status.json", status)
 
@@ -1302,3 +1491,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

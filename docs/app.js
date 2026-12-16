@@ -433,7 +433,7 @@ async function renderComposition(slug){
   });
 
   $('compositionMeta').textContent=`${data.index_name || latestBundle?.indices?.[slug]?.index_name || 'Selected index'} · ${compositionView==='sectors'?'Sector / industry mix':'Constituent mix'} · ${loadedRows} ${compositionView==='sectors'?'sectors':'stocks'}`;
-  setCompositionNotice(data.coverage_note || (data.source_type==='sample' ? 'Sample data file loaded for UI demonstration.' : ''));
+  setCompositionNotice([data.coverage_note,data.refresh_note].filter(Boolean).join(' ') || (data.source_type==='sample' ? 'Sample data file loaded for UI demonstration.' : ''));
   renderCompositionTableRows(data);
 }
 
@@ -731,3 +731,4 @@ async function boot(){
   }
 }
 boot();
+
