@@ -1,264 +1,256 @@
 {
   "slug": "nifty-infrastructure",
   "index_name": "NIFTY Infrastructure",
-  "as_of": null,
-  "retrieved_on": "2026-12-15",
-  "source": "NSE Indices — Index Constituent CSV",
-  "source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyinfralist.csv",
-  "source_type": "official_nse_indices_constituent_csv",
-  "completeness": "constituents",
+  "as_of": "2026-11-30",
+  "retrieved_on": "2026-12-16",
+  "source": "NSE Indices — Constituent & sector weights",
+  "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-infrastructure",
+  "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20INFRASTRUCTURE_Sector.js",
+  "source_type": "official_nse_indices_sector_chart",
+  "completeness": "full",
   "stock_count": 30,
-  "weight_coverage": null,
-  "top10_weight": null,
-  "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
+  "weight_coverage": 100.0,
+  "top10_weight": 71.62,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
-      "name": "Adani Green Energy Ltd.",
-      "symbol": "ADANIGREEN",
-      "sector": "Power",
-      "weight": null
-    },
-    {
-      "name": "Adani Ports and Special Economic Zone Ltd.",
-      "symbol": "ADANIPORTS",
-      "sector": "Services",
-      "weight": null
-    },
-    {
-      "name": "Adani Power Ltd.",
-      "symbol": "ADANIPOWER",
-      "sector": "Power",
-      "weight": null
-    },
-    {
-      "name": "Apollo Hospitals Enterprise Ltd.",
-      "symbol": "APOLLOHOSP",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Ashok Leyland Ltd.",
-      "symbol": "ASHOKLEY",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Bharat Forge Ltd.",
-      "symbol": "BHARATFORG",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Bharat Petroleum Corporation Ltd.",
-      "symbol": "BPCL",
+      "name": "Reliance Industries Ltd.",
+      "symbol": "RELIANCE",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
+      "weight": 20.9
     },
     {
       "name": "Bharti Airtel Ltd.",
       "symbol": "BHARTIARTL",
       "sector": "Telecommunication",
-      "weight": null
-    },
-    {
-      "name": "CG Power and Industrial Solutions Ltd.",
-      "symbol": "CGPOWER",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Cummins India Ltd.",
-      "symbol": "CUMMINSIND",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "DLF Ltd.",
-      "symbol": "DLF",
-      "sector": "Realty",
-      "weight": null
-    },
-    {
-      "name": "Fortis Healthcare Ltd.",
-      "symbol": "FORTIS",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "GAIL (India) Ltd.",
-      "symbol": "GAIL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "GE Vernova T&D India Ltd.",
-      "symbol": "GVT&D",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Grasim Industries Ltd.",
-      "symbol": "GRASIM",
-      "sector": "Construction Materials",
-      "weight": null
-    },
-    {
-      "name": "Hindustan Petroleum Corporation Ltd.",
-      "symbol": "HINDPETRO",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "Indian Hotels Co. Ltd.",
-      "symbol": "INDHOTEL",
-      "sector": "Consumer Services",
-      "weight": null
-    },
-    {
-      "name": "Indian Oil Corporation Ltd.",
-      "symbol": "IOC",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "Indus Towers Ltd.",
-      "symbol": "INDUSTOWER",
-      "sector": "Telecommunication",
-      "weight": null
-    },
-    {
-      "name": "InterGlobe Aviation Ltd.",
-      "symbol": "INDIGO",
-      "sector": "Services",
-      "weight": null
+      "weight": 15.99
     },
     {
       "name": "Larsen & Toubro Ltd.",
       "symbol": "LT",
       "sector": "Construction",
-      "weight": null
-    },
-    {
-      "name": "Max Healthcare Institute Ltd.",
-      "symbol": "MAXHEALTH",
-      "sector": "Healthcare",
-      "weight": null
+      "weight": 12.04
     },
     {
       "name": "NTPC Ltd.",
       "symbol": "NTPC",
       "sector": "Power",
-      "weight": null
-    },
-    {
-      "name": "Oil & Natural Gas Corporation Ltd.",
-      "symbol": "ONGC",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "Power Grid Corporation of India Ltd.",
-      "symbol": "POWERGRID",
-      "sector": "Power",
-      "weight": null
-    },
-    {
-      "name": "Reliance Industries Ltd.",
-      "symbol": "RELIANCE",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "Samvardhana Motherson International Ltd.",
-      "symbol": "MOTHERSON",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Suzlon Energy Ltd.",
-      "symbol": "SUZLON",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Tata Power Co. Ltd.",
-      "symbol": "TATAPOWER",
-      "sector": "Power",
-      "weight": null
+      "weight": 3.9
     },
     {
       "name": "UltraTech Cement Ltd.",
       "symbol": "ULTRACEMCO",
       "sector": "Construction Materials",
-      "weight": null
+      "weight": 3.72
+    },
+    {
+      "name": "Adani Ports and Special Economic Zone Ltd.",
+      "symbol": "ADANIPORTS",
+      "sector": "Services",
+      "weight": 3.56
+    },
+    {
+      "name": "InterGlobe Aviation Ltd.",
+      "symbol": "INDIGO",
+      "sector": "Services",
+      "weight": 3.13
+    },
+    {
+      "name": "Power Grid Corporation of India Ltd.",
+      "symbol": "POWERGRID",
+      "sector": "Power",
+      "weight": 3.1
+    },
+    {
+      "name": "Grasim Industries Ltd.",
+      "symbol": "GRASIM",
+      "sector": "Construction Materials",
+      "weight": 2.99
+    },
+    {
+      "name": "Apollo Hospitals Enterprise Ltd.",
+      "symbol": "APOLLOHOSP",
+      "sector": "Healthcare",
+      "weight": 2.29
+    },
+    {
+      "name": "Oil & Natural Gas Corporation Ltd.",
+      "symbol": "ONGC",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 2.13
+    },
+    {
+      "name": "Adani Power Ltd.",
+      "symbol": "ADANIPOWER",
+      "sector": "Power",
+      "weight": 2.05
+    },
+    {
+      "name": "Max Healthcare Institute Ltd.",
+      "symbol": "MAXHEALTH",
+      "sector": "Healthcare",
+      "weight": 1.93
+    },
+    {
+      "name": "Indian Hotels Co. Ltd.",
+      "symbol": "INDHOTEL",
+      "sector": "Consumer Services",
+      "weight": 1.92
+    },
+    {
+      "name": "Samvardhana Motherson International Ltd.",
+      "symbol": "MOTHERSON",
+      "sector": "Automobile and Auto Components",
+      "weight": 1.87
+    },
+    {
+      "name": "Bharat Petroleum Corporation Ltd.",
+      "symbol": "BPCL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.53
+    },
+    {
+      "name": "Cummins India Ltd.",
+      "symbol": "CUMMINSIND",
+      "sector": "Capital Goods",
+      "weight": 1.42
+    },
+    {
+      "name": "CG Power and Industrial Solutions Ltd.",
+      "symbol": "CGPOWER",
+      "sector": "Capital Goods",
+      "weight": 1.37
+    },
+    {
+      "name": "GE Vernova T&D India Ltd.",
+      "symbol": "GVT&D",
+      "sector": "Capital Goods",
+      "weight": 1.35
+    },
+    {
+      "name": "Tata Power Co. Ltd.",
+      "symbol": "TATAPOWER",
+      "sector": "Power",
+      "weight": 1.33
+    },
+    {
+      "name": "Indian Oil Corporation Ltd.",
+      "symbol": "IOC",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.31
+    },
+    {
+      "name": "DLF Ltd.",
+      "symbol": "DLF",
+      "sector": "Realty",
+      "weight": 1.27
+    },
+    {
+      "name": "GAIL (India) Ltd.",
+      "symbol": "GAIL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.26
+    },
+    {
+      "name": "Bharat Forge Ltd.",
+      "symbol": "BHARATFORG",
+      "sector": "Automobile and Auto Components",
+      "weight": 1.25
+    },
+    {
+      "name": "Indus Towers Ltd.",
+      "symbol": "INDUSTOWER",
+      "sector": "Telecommunication",
+      "weight": 1.2
+    },
+    {
+      "name": "Suzlon Energy Ltd.",
+      "symbol": "SUZLON",
+      "sector": "Capital Goods",
+      "weight": 1.09
+    },
+    {
+      "name": "Ashok Leyland Ltd.",
+      "symbol": "ASHOKLEY",
+      "sector": "Capital Goods",
+      "weight": 1.07
+    },
+    {
+      "name": "Fortis Healthcare Ltd.",
+      "symbol": "FORTIS",
+      "sector": "Healthcare",
+      "weight": 1.07
+    },
+    {
+      "name": "Adani Green Energy Ltd.",
+      "symbol": "ADANIGREEN",
+      "sector": "Power",
+      "weight": 1.05
+    },
+    {
+      "name": "Hindustan Petroleum Corporation Ltd.",
+      "symbol": "HINDPETRO",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 0.91
     }
   ],
   "sectors": [
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 6,
-      "stock_share": 20.0,
-      "weight": null
-    },
-    {
-      "name": "Capital Goods",
-      "count": 5,
-      "stock_share": 16.6667,
-      "weight": null
-    },
-    {
-      "name": "Power",
-      "count": 5,
-      "stock_share": 16.6667,
-      "weight": null
-    },
-    {
-      "name": "Healthcare",
-      "count": 3,
-      "stock_share": 10.0,
-      "weight": null
-    },
-    {
-      "name": "Automobile and Auto Components",
-      "count": 2,
-      "stock_share": 6.6667,
-      "weight": null
-    },
-    {
-      "name": "Construction Materials",
-      "count": 2,
-      "stock_share": 6.6667,
-      "weight": null
-    },
-    {
-      "name": "Services",
-      "count": 2,
-      "stock_share": 6.6667,
-      "weight": null
+      "weight": 28.03
     },
     {
       "name": "Telecommunication",
       "count": 2,
-      "stock_share": 6.6667,
-      "weight": null
+      "weight": 17.19
     },
     {
       "name": "Construction",
       "count": 1,
-      "stock_share": 3.3333,
-      "weight": null
+      "weight": 12.04
+    },
+    {
+      "name": "Power",
+      "count": 5,
+      "weight": 11.43
+    },
+    {
+      "name": "Construction Materials",
+      "count": 2,
+      "weight": 6.71
+    },
+    {
+      "name": "Services",
+      "count": 2,
+      "weight": 6.69
+    },
+    {
+      "name": "Capital Goods",
+      "count": 5,
+      "weight": 6.29
+    },
+    {
+      "name": "Healthcare",
+      "count": 3,
+      "weight": 5.3
+    },
+    {
+      "name": "Automobile and Auto Components",
+      "count": 2,
+      "weight": 3.12
     },
     {
       "name": "Consumer Services",
       "count": 1,
-      "stock_share": 3.3333,
-      "weight": null
+      "weight": 1.92
     },
     {
       "name": "Realty",
       "count": 1,
-      "stock_share": 3.3333,
-      "weight": null
+      "weight": 1.27
     }
-  ]
+  ],
+  "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyinfralist.csv",
+  "membership_retrieved_on": "2026-12-16"
 }

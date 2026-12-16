@@ -1,384 +1,376 @@
 {
   "slug": "nifty-smallcap-50",
   "index_name": "NIFTY Smallcap 50",
-  "as_of": null,
-  "retrieved_on": "2026-12-15",
-  "source": "NSE Indices — Index Constituent CSV",
-  "source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap50list.csv",
-  "source_type": "official_nse_indices_constituent_csv",
-  "completeness": "constituents",
+  "as_of": "2026-11-30",
+  "retrieved_on": "2026-12-16",
+  "source": "NSE Indices — Constituent & sector weights",
+  "source_url": "https://www.niftyindices.com/indices/equity/broad-based-indices/niftysmallcap50",
+  "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20SMALLCAP%2050_Sector.js",
+  "source_type": "official_nse_indices_sector_chart",
+  "completeness": "full",
   "stock_count": 50,
-  "weight_coverage": null,
-  "top10_weight": null,
-  "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
+  "weight_coverage": 99.99,
+  "top10_weight": 35.19,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
-      "name": "Acutaas Chemicals Ltd.",
-      "symbol": "ACUTAAS",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Aegis Logistics Ltd.",
-      "symbol": "AEGISLOG",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "Affle 3i Ltd.",
-      "symbol": "AFFLE",
-      "sector": "Information Technology",
-      "weight": null
-    },
-    {
-      "name": "Amara Raja Energy & Mobility Ltd.",
-      "symbol": "ARE&M",
+      "name": "Sona BLW Precision Forgings Ltd.",
+      "symbol": "SONACOMS",
       "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Amber Enterprises India Ltd.",
-      "symbol": "AMBER",
-      "sector": "Consumer Durables",
-      "weight": null
-    },
-    {
-      "name": "Anand Rathi Wealth Ltd.",
-      "symbol": "ANANDRATHI",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Angel One Ltd.",
-      "symbol": "ANGELONE",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Apollo Tyres Ltd.",
-      "symbol": "APOLLOTYRE",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Ather Energy Ltd.",
-      "symbol": "ATHERENERG",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Bandhan Bank Ltd.",
-      "symbol": "BANDHANBNK",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Central Depository Services (India) Ltd.",
-      "symbol": "CDSL",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "City Union Bank Ltd.",
-      "symbol": "CUB",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Computer Age Management Services Ltd.",
-      "symbol": "CAMS",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Crompton Greaves Consumer Electricals Ltd.",
-      "symbol": "CROMPTON",
-      "sector": "Consumer Durables",
-      "weight": null
-    },
-    {
-      "name": "Delhivery Ltd.",
-      "symbol": "DELHIVERY",
-      "sector": "Services",
-      "weight": null
-    },
-    {
-      "name": "Dr. Lal Path Labs Ltd.",
-      "symbol": "LALPATHLAB",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Gland Pharma Ltd.",
-      "symbol": "GLAND",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Great Eastern Shipping Co. Ltd.",
-      "symbol": "GESHIP",
-      "sector": "Services",
-      "weight": null
-    },
-    {
-      "name": "HFCL Ltd.",
-      "symbol": "HFCL",
-      "sector": "Telecommunication",
-      "weight": null
-    },
-    {
-      "name": "Himadri Speciality Chemical Ltd.",
-      "symbol": "HSCL",
-      "sector": "Chemicals",
-      "weight": null
-    },
-    {
-      "name": "IIFL Finance Ltd.",
-      "symbol": "IIFL",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Indraprastha Gas Ltd.",
-      "symbol": "IGL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "Inox Wind Ltd.",
-      "symbol": "INOXWIND",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Karur Vysya Bank Ltd.",
-      "symbol": "KARURVYSYA",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Kaynes Technology India Ltd.",
-      "symbol": "KAYNES",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Kfin Technologies Ltd.",
-      "symbol": "KFINTECH",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Kirloskar Oil Eng Ltd.",
-      "symbol": "KIRLOSENG",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "KPIT Technologies Ltd.",
-      "symbol": "KPITTECH",
-      "sector": "Information Technology",
-      "weight": null
-    },
-    {
-      "name": "Manappuram Finance Ltd.",
-      "symbol": "MANAPPURAM",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "MTAR Technologies Ltd.",
-      "symbol": "MTARTECH",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "NATCO Pharma Ltd.",
-      "symbol": "NATCOPHARM",
-      "sector": "Healthcare",
-      "weight": null
+      "weight": 4.64
     },
     {
       "name": "Navin Fluorine International Ltd.",
       "symbol": "NAVINFLUOR",
       "sector": "Chemicals",
-      "weight": null
+      "weight": 4.29
     },
     {
-      "name": "NBCC (India) Ltd.",
-      "symbol": "NBCC",
-      "sector": "Construction",
-      "weight": null
-    },
-    {
-      "name": "Neuland Laboratories Ltd.",
-      "symbol": "NEULANDLAB",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Onesource Specialty Pharma Ltd.",
-      "symbol": "ONESOURCE",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "PG Electroplast Ltd.",
-      "symbol": "PGEL",
-      "sector": "Consumer Durables",
-      "weight": null
-    },
-    {
-      "name": "Piramal Pharma Ltd.",
-      "symbol": "PPLPHARMA",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "PNB Housing Finance Ltd.",
-      "symbol": "PNBHOUSING",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Poonawalla Fincorp Ltd.",
-      "symbol": "POONAWALLA",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "RBL Bank Ltd.",
-      "symbol": "RBLBANK",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Redington Ltd.",
-      "symbol": "REDINGTON",
-      "sector": "Services",
-      "weight": null
-    },
-    {
-      "name": "Sai Life Sciences Ltd.",
-      "symbol": "SAILIFE",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Sona BLW Precision Forgings Ltd.",
-      "symbol": "SONACOMS",
+      "name": "Ather Energy Ltd.",
+      "symbol": "ATHERENERG",
       "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 4.27
     },
     {
-      "name": "Syngene International Ltd.",
-      "symbol": "SYNGENE",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Tata Chemicals Ltd.",
-      "symbol": "TATACHEM",
-      "sector": "Chemicals",
-      "weight": null
-    },
-    {
-      "name": "Tata Elxsi Ltd.",
-      "symbol": "TATAELXSI",
-      "sector": "Information Technology",
-      "weight": null
-    },
-    {
-      "name": "Tata Technologies Ltd.",
-      "symbol": "TATATECH",
-      "sector": "Information Technology",
-      "weight": null
-    },
-    {
-      "name": "TD Power Systems Ltd.",
-      "symbol": "TDPOWERSYS",
-      "sector": "Capital Goods",
-      "weight": null
+      "name": "Karur Vysya Bank Ltd.",
+      "symbol": "KARURVYSYA",
+      "sector": "Financial Services",
+      "weight": 3.73
     },
     {
       "name": "Welspun Corp Ltd.",
       "symbol": "WELCORP",
       "sector": "Capital Goods",
-      "weight": null
+      "weight": 3.41
+    },
+    {
+      "name": "Delhivery Ltd.",
+      "symbol": "DELHIVERY",
+      "sector": "Services",
+      "weight": 3.14
+    },
+    {
+      "name": "Gland Pharma Ltd.",
+      "symbol": "GLAND",
+      "sector": "Healthcare",
+      "weight": 3.1
+    },
+    {
+      "name": "Central Depository Services (India) Ltd.",
+      "symbol": "CDSL",
+      "sector": "Financial Services",
+      "weight": 2.95
+    },
+    {
+      "name": "Sai Life Sciences Ltd.",
+      "symbol": "SAILIFE",
+      "sector": "Healthcare",
+      "weight": 2.84
+    },
+    {
+      "name": "Angel One Ltd.",
+      "symbol": "ANGELONE",
+      "sector": "Financial Services",
+      "weight": 2.82
+    },
+    {
+      "name": "RBL Bank Ltd.",
+      "symbol": "RBLBANK",
+      "sector": "Financial Services",
+      "weight": 2.74
+    },
+    {
+      "name": "Anand Rathi Wealth Ltd.",
+      "symbol": "ANANDRATHI",
+      "sector": "Financial Services",
+      "weight": 2.5
+    },
+    {
+      "name": "City Union Bank Ltd.",
+      "symbol": "CUB",
+      "sector": "Financial Services",
+      "weight": 2.48
+    },
+    {
+      "name": "PNB Housing Finance Ltd.",
+      "symbol": "PNBHOUSING",
+      "sector": "Financial Services",
+      "weight": 2.46
+    },
+    {
+      "name": "Acutaas Chemicals Ltd.",
+      "symbol": "ACUTAAS",
+      "sector": "Healthcare",
+      "weight": 2.38
+    },
+    {
+      "name": "Aegis Logistics Ltd.",
+      "symbol": "AEGISLOG",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 2.23
+    },
+    {
+      "name": "Redington Ltd.",
+      "symbol": "REDINGTON",
+      "sector": "Services",
+      "weight": 2.18
     },
     {
       "name": "Wockhardt Ltd.",
       "symbol": "WOCKPHARMA",
       "sector": "Healthcare",
-      "weight": null
+      "weight": 2.14
+    },
+    {
+      "name": "HFCL Ltd.",
+      "symbol": "HFCL",
+      "sector": "Telecommunication",
+      "weight": 2.08
+    },
+    {
+      "name": "Neuland Laboratories Ltd.",
+      "symbol": "NEULANDLAB",
+      "sector": "Healthcare",
+      "weight": 2.06
+    },
+    {
+      "name": "Poonawalla Fincorp Ltd.",
+      "symbol": "POONAWALLA",
+      "sector": "Financial Services",
+      "weight": 2.01
+    },
+    {
+      "name": "Computer Age Management Services Ltd.",
+      "symbol": "CAMS",
+      "sector": "Financial Services",
+      "weight": 1.99
+    },
+    {
+      "name": "Bandhan Bank Ltd.",
+      "symbol": "BANDHANBNK",
+      "sector": "Financial Services",
+      "weight": 1.87
+    },
+    {
+      "name": "Dr. Lal Path Labs Ltd.",
+      "symbol": "LALPATHLAB",
+      "sector": "Healthcare",
+      "weight": 1.76
+    },
+    {
+      "name": "Great Eastern Shipping Co. Ltd.",
+      "symbol": "GESHIP",
+      "sector": "Services",
+      "weight": 1.73
+    },
+    {
+      "name": "Amber Enterprises India Ltd.",
+      "symbol": "AMBER",
+      "sector": "Consumer Durables",
+      "weight": 1.67
+    },
+    {
+      "name": "Piramal Pharma Ltd.",
+      "symbol": "PPLPHARMA",
+      "sector": "Healthcare",
+      "weight": 1.67
+    },
+    {
+      "name": "TD Power Systems Ltd.",
+      "symbol": "TDPOWERSYS",
+      "sector": "Capital Goods",
+      "weight": 1.67
+    },
+    {
+      "name": "Manappuram Finance Ltd.",
+      "symbol": "MANAPPURAM",
+      "sector": "Financial Services",
+      "weight": 1.63
+    },
+    {
+      "name": "Kirloskar Oil Eng Ltd.",
+      "symbol": "KIRLOSENG",
+      "sector": "Capital Goods",
+      "weight": 1.61
+    },
+    {
+      "name": "Apollo Tyres Ltd.",
+      "symbol": "APOLLOTYRE",
+      "sector": "Automobile and Auto Components",
+      "weight": 1.54
+    },
+    {
+      "name": "Crompton Greaves Consumer Electricals Ltd.",
+      "symbol": "CROMPTON",
+      "sector": "Consumer Durables",
+      "weight": 1.51
+    },
+    {
+      "name": "IIFL Finance Ltd.",
+      "symbol": "IIFL",
+      "sector": "Financial Services",
+      "weight": 1.51
+    },
+    {
+      "name": "Tata Elxsi Ltd.",
+      "symbol": "TATAELXSI",
+      "sector": "Information Technology",
+      "weight": 1.51
+    },
+    {
+      "name": "Kfin Technologies Ltd.",
+      "symbol": "KFINTECH",
+      "sector": "Financial Services",
+      "weight": 1.47
+    },
+    {
+      "name": "Himadri Speciality Chemical Ltd.",
+      "symbol": "HSCL",
+      "sector": "Chemicals",
+      "weight": 1.44
+    },
+    {
+      "name": "MTAR Technologies Ltd.",
+      "symbol": "MTARTECH",
+      "sector": "Capital Goods",
+      "weight": 1.44
+    },
+    {
+      "name": "Tata Technologies Ltd.",
+      "symbol": "TATATECH",
+      "sector": "Information Technology",
+      "weight": 1.36
+    },
+    {
+      "name": "Onesource Specialty Pharma Ltd.",
+      "symbol": "ONESOURCE",
+      "sector": "Healthcare",
+      "weight": 1.35
+    },
+    {
+      "name": "Tata Chemicals Ltd.",
+      "symbol": "TATACHEM",
+      "sector": "Chemicals",
+      "weight": 1.18
+    },
+    {
+      "name": "Affle 3i Ltd.",
+      "symbol": "AFFLE",
+      "sector": "Information Technology",
+      "weight": 1.17
+    },
+    {
+      "name": "Indraprastha Gas Ltd.",
+      "symbol": "IGL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.16
+    },
+    {
+      "name": "PG Electroplast Ltd.",
+      "symbol": "PGEL",
+      "sector": "Consumer Durables",
+      "weight": 1.03
+    },
+    {
+      "name": "Amara Raja Energy & Mobility Ltd.",
+      "symbol": "ARE&M",
+      "sector": "Automobile and Auto Components",
+      "weight": 1.0
+    },
+    {
+      "name": "KPIT Technologies Ltd.",
+      "symbol": "KPITTECH",
+      "sector": "Information Technology",
+      "weight": 0.99
+    },
+    {
+      "name": "Kaynes Technology India Ltd.",
+      "symbol": "KAYNES",
+      "sector": "Capital Goods",
+      "weight": 0.96
+    },
+    {
+      "name": "Syngene International Ltd.",
+      "symbol": "SYNGENE",
+      "sector": "Healthcare",
+      "weight": 0.96
+    },
+    {
+      "name": "NATCO Pharma Ltd.",
+      "symbol": "NATCOPHARM",
+      "sector": "Healthcare",
+      "weight": 0.89
+    },
+    {
+      "name": "NBCC (India) Ltd.",
+      "symbol": "NBCC",
+      "sector": "Construction",
+      "weight": 0.89
+    },
+    {
+      "name": "Inox Wind Ltd.",
+      "symbol": "INOXWIND",
+      "sector": "Capital Goods",
+      "weight": 0.58
     }
   ],
   "sectors": [
     {
       "name": "Financial Services",
       "count": 13,
-      "stock_share": 26.0,
-      "weight": null
+      "weight": 30.18
     },
     {
       "name": "Healthcare",
       "count": 10,
-      "stock_share": 20.0,
-      "weight": null
-    },
-    {
-      "name": "Capital Goods",
-      "count": 6,
-      "stock_share": 12.0,
-      "weight": null
+      "weight": 19.15
     },
     {
       "name": "Automobile and Auto Components",
       "count": 4,
-      "stock_share": 8.0,
-      "weight": null
+      "weight": 11.44
     },
     {
-      "name": "Information Technology",
-      "count": 4,
-      "stock_share": 8.0,
-      "weight": null
-    },
-    {
-      "name": "Chemicals",
-      "count": 3,
-      "stock_share": 6.0,
-      "weight": null
-    },
-    {
-      "name": "Consumer Durables",
-      "count": 3,
-      "stock_share": 6.0,
-      "weight": null
+      "name": "Capital Goods",
+      "count": 6,
+      "weight": 9.67
     },
     {
       "name": "Services",
       "count": 3,
-      "stock_share": 6.0,
-      "weight": null
+      "weight": 7.05
+    },
+    {
+      "name": "Chemicals",
+      "count": 3,
+      "weight": 6.91
+    },
+    {
+      "name": "Information Technology",
+      "count": 4,
+      "weight": 5.04
+    },
+    {
+      "name": "Consumer Durables",
+      "count": 3,
+      "weight": 4.21
     },
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 2,
-      "stock_share": 4.0,
-      "weight": null
-    },
-    {
-      "name": "Construction",
-      "count": 1,
-      "stock_share": 2.0,
-      "weight": null
+      "weight": 3.39
     },
     {
       "name": "Telecommunication",
       "count": 1,
-      "stock_share": 2.0,
-      "weight": null
+      "weight": 2.08
+    },
+    {
+      "name": "Construction",
+      "count": 1,
+      "weight": 0.89
     }
-  ]
+  ],
+  "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap50list.csv",
+  "membership_retrieved_on": "2026-12-16"
 }

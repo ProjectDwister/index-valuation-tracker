@@ -1,138 +1,136 @@
 {
   "slug": "nifty-growth-sectors-15",
   "index_name": "NIFTY Growth Sectors 15",
-  "as_of": null,
-  "retrieved_on": "2026-12-15",
-  "source": "NSE Indices — Index Constituent CSV",
-  "source_url": "https://www.niftyindices.com/IndexConstituent/ind_NiftyGrowth_Sectors15_Index.csv",
-  "source_type": "official_nse_indices_constituent_csv",
-  "completeness": "constituents",
+  "as_of": "2026-11-30",
+  "retrieved_on": "2026-12-16",
+  "source": "NSE Indices — Constituent & sector weights",
+  "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty-growth-sectors-15",
+  "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20GROWTH%20SECTORS%2015_Sector.js",
+  "source_type": "official_nse_indices_sector_chart",
+  "completeness": "full",
   "stock_count": 15,
-  "weight_coverage": null,
-  "top10_weight": null,
-  "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
+  "weight_coverage": 99.99,
+  "top10_weight": 81.76,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
-    {
-      "name": "Apollo Hospitals Enterprise Ltd.",
-      "symbol": "APOLLOHOSP",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Cipla Ltd.",
-      "symbol": "CIPLA",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Divi's Laboratories Ltd.",
-      "symbol": "DIVISLAB",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Eicher Motors Ltd.",
-      "symbol": "EICHERMOT",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "HCL Technologies Ltd.",
-      "symbol": "HCLTECH",
-      "sector": "Information Technology",
-      "weight": null
-    },
-    {
-      "name": "Hindustan Unilever Ltd.",
-      "symbol": "HINDUNILVR",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": null
-    },
     {
       "name": "Infosys Ltd.",
       "symbol": "INFY",
       "sector": "Information Technology",
-      "weight": null
+      "weight": 15.56
     },
     {
       "name": "Mahindra & Mahindra Ltd.",
       "symbol": "M&M",
       "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Maruti Suzuki India Ltd.",
-      "symbol": "MARUTI",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Nestle India Ltd.",
-      "symbol": "NESTLEIND",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": null
-    },
-    {
-      "name": "Sun Pharmaceutical Industries Ltd.",
-      "symbol": "SUNPHARMA",
-      "sector": "Healthcare",
-      "weight": null
+      "weight": 11.64
     },
     {
       "name": "Tata Consultancy Services Ltd.",
       "symbol": "TCS",
       "sector": "Information Technology",
-      "weight": null
+      "weight": 9.88
     },
     {
-      "name": "Tech Mahindra Ltd.",
-      "symbol": "TECHM",
-      "sector": "Information Technology",
-      "weight": null
+      "name": "Sun Pharmaceutical Industries Ltd.",
+      "symbol": "SUNPHARMA",
+      "sector": "Healthcare",
+      "weight": 7.76
     },
     {
       "name": "Titan Company Ltd.",
       "symbol": "TITAN",
       "sector": "Consumer Durables",
-      "weight": null
+      "weight": 7.25
+    },
+    {
+      "name": "Hindustan Unilever Ltd.",
+      "symbol": "HINDUNILVR",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 7.09
+    },
+    {
+      "name": "Maruti Suzuki India Ltd.",
+      "symbol": "MARUTI",
+      "sector": "Automobile and Auto Components",
+      "weight": 6.72
+    },
+    {
+      "name": "Divi's Laboratories Ltd.",
+      "symbol": "DIVISLAB",
+      "sector": "Healthcare",
+      "weight": 5.75
+    },
+    {
+      "name": "HCL Technologies Ltd.",
+      "symbol": "HCLTECH",
+      "sector": "Information Technology",
+      "weight": 5.62
+    },
+    {
+      "name": "Tech Mahindra Ltd.",
+      "symbol": "TECHM",
+      "sector": "Information Technology",
+      "weight": 4.49
+    },
+    {
+      "name": "Eicher Motors Ltd.",
+      "symbol": "EICHERMOT",
+      "sector": "Automobile and Auto Components",
+      "weight": 4.14
     },
     {
       "name": "TVS Motor Company Ltd.",
       "symbol": "TVSMOTOR",
       "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 4.03
+    },
+    {
+      "name": "Nestle India Ltd.",
+      "symbol": "NESTLEIND",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 3.53
+    },
+    {
+      "name": "Apollo Hospitals Enterprise Ltd.",
+      "symbol": "APOLLOHOSP",
+      "sector": "Healthcare",
+      "weight": 3.48
+    },
+    {
+      "name": "Cipla Ltd.",
+      "symbol": "CIPLA",
+      "sector": "Healthcare",
+      "weight": 3.05
     }
   ],
   "sectors": [
     {
+      "name": "Information Technology",
+      "count": 4,
+      "weight": 35.56
+    },
+    {
       "name": "Automobile and Auto Components",
       "count": 4,
-      "stock_share": 26.6667,
-      "weight": null
+      "weight": 26.53
     },
     {
       "name": "Healthcare",
       "count": 4,
-      "stock_share": 26.6667,
-      "weight": null
-    },
-    {
-      "name": "Information Technology",
-      "count": 4,
-      "stock_share": 26.6667,
-      "weight": null
+      "weight": 20.04
     },
     {
       "name": "Fast Moving Consumer Goods",
       "count": 2,
-      "stock_share": 13.3333,
-      "weight": null
+      "weight": 10.62
     },
     {
       "name": "Consumer Durables",
       "count": 1,
-      "stock_share": 6.6667,
-      "weight": null
+      "weight": 7.25
     }
-  ]
+  ],
+  "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_NiftyGrowth_Sectors15_Index.csv",
+  "membership_retrieved_on": "2026-12-16"
 }

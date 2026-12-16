@@ -1,120 +1,121 @@
 {
   "slug": "nifty-auto",
   "index_name": "NIFTY Auto",
-  "as_of": null,
-  "retrieved_on": "2026-12-15",
-  "source": "NSE Indices — Index Constituent CSV",
-  "source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyautolist.csv",
-  "source_type": "official_nse_indices_constituent_csv",
-  "completeness": "constituents",
+  "as_of": "2026-11-30",
+  "retrieved_on": "2026-12-16",
+  "source": "NSE Indices — Constituent & sector weights",
+  "source_url": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-auto",
+  "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20AUTO_Sector.js",
+  "source_type": "official_nse_indices_sector_chart",
+  "completeness": "full",
   "stock_count": 15,
-  "weight_coverage": null,
-  "top10_weight": null,
-  "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
+  "weight_coverage": 100.01,
+  "top10_weight": 87.37,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
-    {
-      "name": "Ashok Leyland Ltd.",
-      "symbol": "ASHOKLEY",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Bajaj Auto Ltd.",
-      "symbol": "BAJAJ-AUTO",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Bharat Forge Ltd.",
-      "symbol": "BHARATFORG",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Bosch Ltd.",
-      "symbol": "BOSCHLTD",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Eicher Motors Ltd.",
-      "symbol": "EICHERMOT",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Hero MotoCorp Ltd.",
-      "symbol": "HEROMOTOCO",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Hyundai Motor India Ltd.",
-      "symbol": "HYUNDAI",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
     {
       "name": "Mahindra & Mahindra Ltd.",
       "symbol": "M&M",
       "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 24.17
     },
     {
       "name": "Maruti Suzuki India Ltd.",
       "symbol": "MARUTI",
       "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 13.95
     },
     {
-      "name": "Samvardhana Motherson International Ltd.",
-      "symbol": "MOTHERSON",
+      "name": "Bajaj Auto Ltd.",
+      "symbol": "BAJAJ-AUTO",
       "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 8.9
     },
     {
-      "name": "Sona BLW Precision Forgings Ltd.",
-      "symbol": "SONACOMS",
+      "name": "Eicher Motors Ltd.",
+      "symbol": "EICHERMOT",
       "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Tata Motors Passenger Vehicles Ltd.",
-      "symbol": "TMPV",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Tube Investments of India Ltd.",
-      "symbol": "TIINDIA",
-      "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 8.6
     },
     {
       "name": "TVS Motor Company Ltd.",
       "symbol": "TVSMOTOR",
       "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 8.38
+    },
+    {
+      "name": "Samvardhana Motherson International Ltd.",
+      "symbol": "MOTHERSON",
+      "sector": "Automobile and Auto Components",
+      "weight": 5.9
+    },
+    {
+      "name": "Hero MotoCorp Ltd.",
+      "symbol": "HEROMOTOCO",
+      "sector": "Automobile and Auto Components",
+      "weight": 5.75
+    },
+    {
+      "name": "Tata Motors Passenger Vehicles Ltd.",
+      "symbol": "TMPV",
+      "sector": "Automobile and Auto Components",
+      "weight": 4.22
+    },
+    {
+      "name": "Bharat Forge Ltd.",
+      "symbol": "BHARATFORG",
+      "sector": "Automobile and Auto Components",
+      "weight": 3.94
+    },
+    {
+      "name": "Bosch Ltd.",
+      "symbol": "BOSCHLTD",
+      "sector": "Automobile and Auto Components",
+      "weight": 3.56
+    },
+    {
+      "name": "Ashok Leyland Ltd.",
+      "symbol": "ASHOKLEY",
+      "sector": "Capital Goods",
+      "weight": 3.37
+    },
+    {
+      "name": "Sona BLW Precision Forgings Ltd.",
+      "symbol": "SONACOMS",
+      "sector": "Automobile and Auto Components",
+      "weight": 3.19
+    },
+    {
+      "name": "Hyundai Motor India Ltd.",
+      "symbol": "HYUNDAI",
+      "sector": "Automobile and Auto Components",
+      "weight": 2.18
     },
     {
       "name": "UNO Minda Ltd.",
       "symbol": "UNOMINDA",
       "sector": "Automobile and Auto Components",
-      "weight": null
+      "weight": 1.96
+    },
+    {
+      "name": "Tube Investments of India Ltd.",
+      "symbol": "TIINDIA",
+      "sector": "Automobile and Auto Components",
+      "weight": 1.94
     }
   ],
   "sectors": [
     {
       "name": "Automobile and Auto Components",
       "count": 14,
-      "stock_share": 93.3333,
-      "weight": null
+      "weight": 96.63
     },
     {
       "name": "Capital Goods",
       "count": 1,
-      "stock_share": 6.6667,
-      "weight": null
+      "weight": 3.37
     }
-  ]
+  ],
+  "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyautolist.csv",
+  "membership_retrieved_on": "2026-12-16"
 }

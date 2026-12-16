@@ -70,10 +70,12 @@
     "nifty500-value-50"
   ],
   "status": "ok",
-  "constituent_csv_indices": 42,
-  "factsheet_partial_indices": 5,
+  "constituent_csv_indices": 0,
+  "factsheet_partial_indices": 0,
+  "sector_chart_indices": 47,
   "constituent_source_errors": {},
-  "generated_at": "2026-12-15T12:41:56Z",
+  "generated_at": "2026-12-16T04:12:37Z",
   "available_indices": 52,
-  "tracked_indices": 52
+  "tracked_indices": 52,
+  "full_weight_indices": 52
 }

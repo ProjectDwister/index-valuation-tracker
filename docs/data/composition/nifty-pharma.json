@@ -1,144 +1,146 @@
 {
   "slug": "nifty-pharma",
   "index_name": "NIFTY Pharma",
-  "as_of": null,
-  "retrieved_on": "2026-12-15",
-  "source": "NSE Indices — Index Constituent CSV",
-  "source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftypharmalist.csv",
-  "source_type": "official_nse_indices_constituent_csv",
-  "completeness": "constituents",
+  "as_of": "2026-11-30",
+  "retrieved_on": "2026-12-16",
+  "source": "NSE Indices — Constituent & sector weights",
+  "source_url": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-pharma",
+  "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20PHARMA_Sector.js",
+  "source_type": "official_nse_indices_sector_chart",
+  "completeness": "full",
   "stock_count": 20,
-  "weight_coverage": null,
-  "top10_weight": null,
-  "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
+  "weight_coverage": 100.02,
+  "top10_weight": 79.55,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
-      "name": "Abbott India Ltd.",
-      "symbol": "ABBOTINDIA",
+      "name": "Sun Pharmaceutical Industries Ltd.",
+      "symbol": "SUNPHARMA",
       "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Ajanta Pharmaceuticals Ltd.",
-      "symbol": "AJANTPHARM",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Alkem Laboratories Ltd.",
-      "symbol": "ALKEM",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Aurobindo Pharma Ltd.",
-      "symbol": "AUROPHARMA",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Biocon Ltd.",
-      "symbol": "BIOCON",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Cipla Ltd.",
-      "symbol": "CIPLA",
-      "sector": "Healthcare",
-      "weight": null
+      "weight": 18.83
     },
     {
       "name": "Divi's Laboratories Ltd.",
       "symbol": "DIVISLAB",
       "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Dr. Reddy's Laboratories Ltd.",
-      "symbol": "DRREDDY",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Gland Pharma Ltd.",
-      "symbol": "GLAND",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Glenmark Pharmaceuticals Ltd.",
-      "symbol": "GLENMARK",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Ipca Laboratories Ltd.",
-      "symbol": "IPCALAB",
-      "sector": "Healthcare",
-      "weight": null
+      "weight": 13.95
     },
     {
       "name": "Laurus Labs Ltd.",
       "symbol": "LAURUSLABS",
       "sector": "Healthcare",
-      "weight": null
+      "weight": 9.05
     },
     {
-      "name": "Lupin Ltd.",
-      "symbol": "LUPIN",
+      "name": "Dr. Reddy's Laboratories Ltd.",
+      "symbol": "DRREDDY",
       "sector": "Healthcare",
-      "weight": null
+      "weight": 7.52
     },
     {
-      "name": "Mankind Pharma Ltd.",
-      "symbol": "MANKIND",
+      "name": "Cipla Ltd.",
+      "symbol": "CIPLA",
       "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Piramal Pharma Ltd.",
-      "symbol": "PPLPHARMA",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Sai Life Sciences Ltd.",
-      "symbol": "SAILIFE",
-      "sector": "Healthcare",
-      "weight": null
-    },
-    {
-      "name": "Sun Pharmaceutical Industries Ltd.",
-      "symbol": "SUNPHARMA",
-      "sector": "Healthcare",
-      "weight": null
+      "weight": 7.39
     },
     {
       "name": "Torrent Pharmaceuticals Ltd.",
       "symbol": "TORNTPHARM",
       "sector": "Healthcare",
-      "weight": null
+      "weight": 6.88
     },
     {
-      "name": "Wockhardt Ltd.",
-      "symbol": "WOCKPHARMA",
+      "name": "Aurobindo Pharma Ltd.",
+      "symbol": "AUROPHARMA",
       "sector": "Healthcare",
-      "weight": null
+      "weight": 4.63
+    },
+    {
+      "name": "Lupin Ltd.",
+      "symbol": "LUPIN",
+      "sector": "Healthcare",
+      "weight": 4.63
+    },
+    {
+      "name": "Glenmark Pharmaceuticals Ltd.",
+      "symbol": "GLENMARK",
+      "sector": "Healthcare",
+      "weight": 3.78
+    },
+    {
+      "name": "Alkem Laboratories Ltd.",
+      "symbol": "ALKEM",
+      "sector": "Healthcare",
+      "weight": 2.89
+    },
+    {
+      "name": "Mankind Pharma Ltd.",
+      "symbol": "MANKIND",
+      "sector": "Healthcare",
+      "weight": 2.79
     },
     {
       "name": "Zydus Lifesciences Ltd.",
       "symbol": "ZYDUSLIFE",
       "sector": "Healthcare",
-      "weight": null
+      "weight": 2.63
+    },
+    {
+      "name": "Gland Pharma Ltd.",
+      "symbol": "GLAND",
+      "sector": "Healthcare",
+      "weight": 2.5
+    },
+    {
+      "name": "Biocon Ltd.",
+      "symbol": "BIOCON",
+      "sector": "Healthcare",
+      "weight": 2.3
+    },
+    {
+      "name": "Sai Life Sciences Ltd.",
+      "symbol": "SAILIFE",
+      "sector": "Healthcare",
+      "weight": 2.28
+    },
+    {
+      "name": "Ipca Laboratories Ltd.",
+      "symbol": "IPCALAB",
+      "sector": "Healthcare",
+      "weight": 2.2
+    },
+    {
+      "name": "Wockhardt Ltd.",
+      "symbol": "WOCKPHARMA",
+      "sector": "Healthcare",
+      "weight": 1.72
+    },
+    {
+      "name": "Ajanta Pharmaceuticals Ltd.",
+      "symbol": "AJANTPHARM",
+      "sector": "Healthcare",
+      "weight": 1.39
+    },
+    {
+      "name": "Piramal Pharma Ltd.",
+      "symbol": "PPLPHARMA",
+      "sector": "Healthcare",
+      "weight": 1.35
+    },
+    {
+      "name": "Abbott India Ltd.",
+      "symbol": "ABBOTINDIA",
+      "sector": "Healthcare",
+      "weight": 1.31
     }
   ],
   "sectors": [
     {
       "name": "Healthcare",
       "count": 20,
-      "stock_share": 100.0,
-      "weight": null
+      "weight": 100.0
     }
-  ]
+  ],
+  "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftypharmalist.csv",
+  "membership_retrieved_on": "2026-12-16"
 }

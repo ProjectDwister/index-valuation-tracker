@@ -1,258 +1,251 @@
 {
   "slug": "nifty200-quality-30",
   "index_name": "Nifty200 Quality 30",
-  "as_of": null,
-  "retrieved_on": "2026-12-15",
-  "source": "NSE Indices — Index Constituent CSV",
-  "source_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty200Quality30_list.csv",
-  "source_type": "official_nse_indices_constituent_csv",
-  "completeness": "constituents",
+  "as_of": "2026-11-30",
+  "retrieved_on": "2026-12-16",
+  "source": "NSE Indices — Constituent & sector weights",
+  "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty200-quality-30",
+  "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY200%20QUALITY%2030_Sector.js",
+  "source_type": "official_nse_indices_sector_chart",
+  "completeness": "full",
   "stock_count": 30,
-  "weight_coverage": null,
-  "top10_weight": null,
-  "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
+  "weight_coverage": 99.99,
+  "top10_weight": 47.95,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
-      "name": "Asian Paints Ltd.",
-      "symbol": "ASIANPAINT",
-      "sector": "Consumer Durables",
-      "weight": null
-    },
-    {
-      "name": "Bajaj Auto Ltd.",
-      "symbol": "BAJAJ-AUTO",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Bharat Electronics Ltd.",
-      "symbol": "BEL",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Britannia Industries Ltd.",
-      "symbol": "BRITANNIA",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": null
-    },
-    {
-      "name": "Coal India Ltd.",
-      "symbol": "COALINDIA",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": null
-    },
-    {
-      "name": "Colgate Palmolive (India) Ltd.",
-      "symbol": "COLPAL",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": null
-    },
-    {
-      "name": "Cummins India Ltd.",
-      "symbol": "CUMMINSIND",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Dixon Technologies (India) Ltd.",
-      "symbol": "DIXON",
-      "sector": "Consumer Durables",
-      "weight": null
-    },
-    {
-      "name": "Havells India Ltd.",
-      "symbol": "HAVELLS",
-      "sector": "Consumer Durables",
-      "weight": null
-    },
-    {
-      "name": "HCL Technologies Ltd.",
-      "symbol": "HCLTECH",
+      "name": "Tata Consultancy Services Ltd.",
+      "symbol": "TCS",
       "sector": "Information Technology",
-      "weight": null
-    },
-    {
-      "name": "HDFC Asset Management Company Ltd.",
-      "symbol": "HDFCAMC",
-      "sector": "Financial Services",
-      "weight": null
-    },
-    {
-      "name": "Hero MotoCorp Ltd.",
-      "symbol": "HEROMOTOCO",
-      "sector": "Automobile and Auto Components",
-      "weight": null
-    },
-    {
-      "name": "Hindustan Aeronautics Ltd.",
-      "symbol": "HAL",
-      "sector": "Capital Goods",
-      "weight": null
-    },
-    {
-      "name": "Hindustan Unilever Ltd.",
-      "symbol": "HINDUNILVR",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": null
-    },
-    {
-      "name": "Hindustan Zinc Ltd.",
-      "symbol": "HINDZINC",
-      "sector": "Metals & Mining",
-      "weight": null
+      "weight": 6.02
     },
     {
       "name": "Infosys Ltd.",
       "symbol": "INFY",
       "sector": "Information Technology",
-      "weight": null
+      "weight": 5.48
     },
     {
       "name": "ITC Ltd.",
       "symbol": "ITC",
       "sector": "Fast Moving Consumer Goods",
-      "weight": null
+      "weight": 5.23
     },
     {
-      "name": "KPIT Technologies Ltd.",
-      "symbol": "KPITTECH",
+      "name": "HCL Technologies Ltd.",
+      "symbol": "HCLTECH",
       "sector": "Information Technology",
-      "weight": null
+      "weight": 5.08
     },
     {
-      "name": "LTM Ltd.",
-      "symbol": "LTM",
-      "sector": "Information Technology",
-      "weight": null
-    },
-    {
-      "name": "Marico Ltd.",
-      "symbol": "MARICO",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": null
-    },
-    {
-      "name": "Mazagoan Dock Shipbuilders Ltd.",
-      "symbol": "MAZDOCK",
+      "name": "Bharat Electronics Ltd.",
+      "symbol": "BEL",
       "sector": "Capital Goods",
-      "weight": null
+      "weight": 4.84
+    },
+    {
+      "name": "Hindustan Unilever Ltd.",
+      "symbol": "HINDUNILVR",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 4.77
     },
     {
       "name": "Nestle India Ltd.",
       "symbol": "NESTLEIND",
       "sector": "Fast Moving Consumer Goods",
-      "weight": null
+      "weight": 4.68
     },
     {
-      "name": "Oracle Financial Services Software Ltd.",
-      "symbol": "OFSS",
-      "sector": "Information Technology",
-      "weight": null
+      "name": "Hindustan Aeronautics Ltd.",
+      "symbol": "HAL",
+      "sector": "Capital Goods",
+      "weight": 3.97
     },
     {
-      "name": "Page Industries Ltd.",
-      "symbol": "PAGEIND",
-      "sector": "Textiles",
-      "weight": null
+      "name": "Bajaj Auto Ltd.",
+      "symbol": "BAJAJ-AUTO",
+      "sector": "Automobile and Auto Components",
+      "weight": 3.96
+    },
+    {
+      "name": "Britannia Industries Ltd.",
+      "symbol": "BRITANNIA",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 3.92
+    },
+    {
+      "name": "Dixon Technologies (India) Ltd.",
+      "symbol": "DIXON",
+      "sector": "Consumer Durables",
+      "weight": 3.76
+    },
+    {
+      "name": "Coal India Ltd.",
+      "symbol": "COALINDIA",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 3.63
+    },
+    {
+      "name": "Colgate Palmolive (India) Ltd.",
+      "symbol": "COLPAL",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 3.47
+    },
+    {
+      "name": "Hero MotoCorp Ltd.",
+      "symbol": "HEROMOTOCO",
+      "sector": "Automobile and Auto Components",
+      "weight": 3.47
+    },
+    {
+      "name": "Asian Paints Ltd.",
+      "symbol": "ASIANPAINT",
+      "sector": "Consumer Durables",
+      "weight": 3.45
     },
     {
       "name": "Persistent Systems Ltd.",
       "symbol": "PERSISTENT",
       "sector": "Information Technology",
-      "weight": null
+      "weight": 3.4
     },
     {
-      "name": "Pidilite Industries Ltd.",
-      "symbol": "PIDILITIND",
-      "sector": "Chemicals",
-      "weight": null
+      "name": "Marico Ltd.",
+      "symbol": "MARICO",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 3.36
     },
     {
-      "name": "Polycab India Ltd.",
-      "symbol": "POLYCAB",
-      "sector": "Capital Goods",
-      "weight": null
+      "name": "HDFC Asset Management Company Ltd.",
+      "symbol": "HDFCAMC",
+      "sector": "Financial Services",
+      "weight": 3.07
     },
     {
       "name": "Solar Industries India Ltd.",
       "symbol": "SOLARINDS",
       "sector": "Chemicals",
-      "weight": null
+      "weight": 3.0
     },
     {
-      "name": "Tata Consultancy Services Ltd.",
-      "symbol": "TCS",
+      "name": "Hindustan Zinc Ltd.",
+      "symbol": "HINDZINC",
+      "sector": "Metals & Mining",
+      "weight": 2.84
+    },
+    {
+      "name": "Cummins India Ltd.",
+      "symbol": "CUMMINSIND",
+      "sector": "Capital Goods",
+      "weight": 2.52
+    },
+    {
+      "name": "Pidilite Industries Ltd.",
+      "symbol": "PIDILITIND",
+      "sector": "Chemicals",
+      "weight": 2.5
+    },
+    {
+      "name": "LTM Ltd.",
+      "symbol": "LTM",
       "sector": "Information Technology",
-      "weight": null
+      "weight": 2.31
+    },
+    {
+      "name": "Polycab India Ltd.",
+      "symbol": "POLYCAB",
+      "sector": "Capital Goods",
+      "weight": 2.04
+    },
+    {
+      "name": "Page Industries Ltd.",
+      "symbol": "PAGEIND",
+      "sector": "Textiles",
+      "weight": 1.95
+    },
+    {
+      "name": "Oracle Financial Services Software Ltd.",
+      "symbol": "OFSS",
+      "sector": "Information Technology",
+      "weight": 1.85
+    },
+    {
+      "name": "Havells India Ltd.",
+      "symbol": "HAVELLS",
+      "sector": "Consumer Durables",
+      "weight": 1.68
     },
     {
       "name": "Tata Elxsi Ltd.",
       "symbol": "TATAELXSI",
       "sector": "Information Technology",
-      "weight": null
+      "weight": 1.43
+    },
+    {
+      "name": "Mazagoan Dock Shipbuilders Ltd.",
+      "symbol": "MAZDOCK",
+      "sector": "Capital Goods",
+      "weight": 1.36
+    },
+    {
+      "name": "KPIT Technologies Ltd.",
+      "symbol": "KPITTECH",
+      "sector": "Information Technology",
+      "weight": 0.95
     }
   ],
   "sectors": [
     {
       "name": "Information Technology",
       "count": 8,
-      "stock_share": 26.6667,
-      "weight": null
+      "weight": 26.52
     },
     {
       "name": "Fast Moving Consumer Goods",
       "count": 6,
-      "stock_share": 20.0,
-      "weight": null
+      "weight": 25.43
     },
     {
       "name": "Capital Goods",
       "count": 5,
-      "stock_share": 16.6667,
-      "weight": null
+      "weight": 14.73
     },
     {
       "name": "Consumer Durables",
       "count": 3,
-      "stock_share": 10.0,
-      "weight": null
+      "weight": 8.89
     },
     {
       "name": "Automobile and Auto Components",
       "count": 2,
-      "stock_share": 6.6667,
-      "weight": null
+      "weight": 7.44
     },
     {
       "name": "Chemicals",
       "count": 2,
-      "stock_share": 6.6667,
-      "weight": null
-    },
-    {
-      "name": "Financial Services",
-      "count": 1,
-      "stock_share": 3.3333,
-      "weight": null
-    },
-    {
-      "name": "Metals & Mining",
-      "count": 1,
-      "stock_share": 3.3333,
-      "weight": null
+      "weight": 5.51
     },
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 1,
-      "stock_share": 3.3333,
-      "weight": null
+      "weight": 3.63
+    },
+    {
+      "name": "Financial Services",
+      "count": 1,
+      "weight": 3.07
+    },
+    {
+      "name": "Metals & Mining",
+      "count": 1,
+      "weight": 2.84
     },
     {
       "name": "Textiles",
       "count": 1,
-      "stock_share": 3.3333,
-      "weight": null
+      "weight": 1.95
     }
-  ]
+  ],
+  "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty200Quality30_list.csv",
+  "membership_retrieved_on": "2026-12-16"
 }

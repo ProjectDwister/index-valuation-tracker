@@ -1,84 +1,86 @@
 {
   "slug": "nifty-realty",
   "index_name": "NIFTY Realty",
-  "as_of": null,
-  "retrieved_on": "2026-12-15",
-  "source": "NSE Indices — Index Constituent CSV",
-  "source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv",
-  "source_type": "official_nse_indices_constituent_csv",
-  "completeness": "constituents",
+  "as_of": "2026-11-30",
+  "retrieved_on": "2026-12-16",
+  "source": "NSE Indices — Constituent & sector weights",
+  "source_url": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-realty",
+  "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20REALTY_Sector.js",
+  "source_type": "official_nse_indices_sector_chart",
+  "completeness": "full",
   "stock_count": 10,
-  "weight_coverage": null,
-  "top10_weight": null,
-  "coverage_note": "The official constituent file lists members but does not publish usable stock weights.",
+  "weight_coverage": 99.99,
+  "top10_weight": 99.99,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
-    {
-      "name": "Aditya Birla Real Estate Ltd.",
-      "symbol": "ABREL",
-      "sector": "Realty",
-      "weight": null
-    },
-    {
-      "name": "Anant Raj Ltd.",
-      "symbol": "ANANTRAJ",
-      "sector": "Realty",
-      "weight": null
-    },
-    {
-      "name": "Brigade Enterprises Ltd.",
-      "symbol": "BRIGADE",
-      "sector": "Realty",
-      "weight": null
-    },
     {
       "name": "DLF Ltd.",
       "symbol": "DLF",
       "sector": "Realty",
-      "weight": null
-    },
-    {
-      "name": "Godrej Properties Ltd.",
-      "symbol": "GODREJPROP",
-      "sector": "Realty",
-      "weight": null
-    },
-    {
-      "name": "Lodha Developers Ltd.",
-      "symbol": "LODHA",
-      "sector": "Realty",
-      "weight": null
-    },
-    {
-      "name": "Oberoi Realty Ltd.",
-      "symbol": "OBEROIRLTY",
-      "sector": "Realty",
-      "weight": null
+      "weight": 21.06
     },
     {
       "name": "Phoenix Mills Ltd.",
       "symbol": "PHOENIXLTD",
       "sector": "Realty",
-      "weight": null
+      "weight": 17.67
+    },
+    {
+      "name": "Lodha Developers Ltd.",
+      "symbol": "LODHA",
+      "sector": "Realty",
+      "weight": 15.57
     },
     {
       "name": "Prestige Estates Projects Ltd.",
       "symbol": "PRESTIGE",
       "sector": "Realty",
-      "weight": null
+      "weight": 12.94
+    },
+    {
+      "name": "Godrej Properties Ltd.",
+      "symbol": "GODREJPROP",
+      "sector": "Realty",
+      "weight": 10.58
+    },
+    {
+      "name": "Oberoi Realty Ltd.",
+      "symbol": "OBEROIRLTY",
+      "sector": "Realty",
+      "weight": 9.48
+    },
+    {
+      "name": "Brigade Enterprises Ltd.",
+      "symbol": "BRIGADE",
+      "sector": "Realty",
+      "weight": 4.71
+    },
+    {
+      "name": "Anant Raj Ltd.",
+      "symbol": "ANANTRAJ",
+      "sector": "Realty",
+      "weight": 2.77
+    },
+    {
+      "name": "Aditya Birla Real Estate Ltd.",
+      "symbol": "ABREL",
+      "sector": "Realty",
+      "weight": 2.76
     },
     {
       "name": "Sobha Ltd.",
       "symbol": "SOBHA",
       "sector": "Realty",
-      "weight": null
+      "weight": 2.45
     }
   ],
   "sectors": [
     {
       "name": "Realty",
       "count": 10,
-      "stock_share": 100.0,
-      "weight": null
+      "weight": 100.0
     }
-  ]
+  ],
+  "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyrealtylist.csv",
+  "membership_retrieved_on": "2026-12-16"
 }
