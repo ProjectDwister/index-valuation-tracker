@@ -544,7 +544,7 @@ function renderReturnExpectations(){
   const unranked=rows.filter(row=>row.rate==null).sort((a,b)=>a.item.name.localeCompare(b.item.name));
   const scoreText=x=>x==null||!Number.isFinite(Number(x))?'—':Number(x).toFixed(1);
   const staleCount=rows.filter(row=>row.stale).length;
-  $('returnSummary').textContent=`${ranked.length} of ${rows.length} indices ranked for ${years} ${years===1?'year':'years'} · Data as of ${fmtDate(latestBundle.as_of)} · Same median price returns as the Backtest tab${staleCount?` · ${staleCount} awaiting matching backtest data`:''}`;
+  $('returnSummary').textContent=`${ranked.length} of ${rows.length} indices ranked for ${years} ${years===1?'year':'years'} · Data as of ${fmtDate(latestBundle.as_of)} · Same median price returns as the Historical Returns tab${staleCount?` · ${staleCount} awaiting matching backtest data`:''}`;
   $('returnBody').innerHTML=ranked.map(({item,current,rate,n},i)=>{
     const total=Math.pow(1+rate,years)-1;
     const name=escapeCompositionText(item.name);
@@ -590,7 +590,29 @@ function renderHeatmap(){
   $('heatmapBody').querySelectorAll('tr[data-slug]').forEach(tr=>tr.addEventListener('click',()=>{renderSelected(tr.dataset.slug);activateTab('overview');window.scrollTo({top:0,behavior:'smooth'});}));
 }
 
-function activateTab(name){document.querySelectorAll('.tab-button').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));document.querySelectorAll('.tab-panel').forEach(p=>p.classList.toggle('active',p.dataset.panel===name));try{localStorage.setItem('niftyActiveTab',name);}catch(_e){} if(name==='heatmap' && catalog && latestBundle?.indices)renderHeatmap();if(name==='returns' && catalog && latestBundle?.indices)renderReturnExpectations();}
+function activateTab(name){
+  const buttons=[...document.querySelectorAll('.tab-button')];
+  const active=buttons.find(button=>button.dataset.tab===name)||buttons[0];
+  if(!active)return;
+  name=active.dataset.tab;
+  buttons.forEach(button=>{
+    const selected=button===active;
+    button.classList.toggle('active',selected);
+    button.setAttribute('aria-selected',String(selected));
+    button.tabIndex=selected?0:-1;
+  });
+  document.querySelectorAll('.tab-panel').forEach(panel=>panel.classList.toggle('active',panel.dataset.panel===name));
+  try{localStorage.setItem('niftyActiveTab',name);}catch(_e){}
+  if(name==='heatmap' && catalog && latestBundle?.indices)renderHeatmap();
+  if(name==='returns' && catalog && latestBundle?.indices)renderReturnExpectations();
+  const nav=active.closest('.tab-nav');
+  if(nav && nav.scrollWidth>nav.clientWidth){
+    const navRect=nav.getBoundingClientRect(), activeRect=active.getBoundingClientRect();
+    if(activeRect.left<navRect.left)nav.scrollLeft-=navRect.left-activeRect.left;
+    else if(activeRect.right>navRect.right)nav.scrollLeft+=activeRect.right-navRect.right;
+  }
+  updateTabScrollHint();
+}
 function updateTabScrollHint(){
   const nav=document.querySelector('.tab-nav'), hint=$('tabScrollHint');
   if(!nav || !hint) return;
@@ -599,6 +621,19 @@ function updateTabScrollHint(){
 function initTabs(){
   const nav=document.querySelector('.tab-nav');
   document.querySelectorAll('.tab-button').forEach(b=>b.addEventListener('click',()=>activateTab(b.dataset.tab)));
+  nav?.addEventListener('keydown',event=>{
+    const buttons=[...nav.querySelectorAll('.tab-button')], current=buttons.indexOf(document.activeElement);
+    if(current<0)return;
+    let next;
+    if(event.key==='ArrowRight')next=(current+1)%buttons.length;
+    else if(event.key==='ArrowLeft')next=(current-1+buttons.length)%buttons.length;
+    else if(event.key==='Home')next=0;
+    else if(event.key==='End')next=buttons.length-1;
+    else return;
+    event.preventDefault();
+    activateTab(buttons[next].dataset.tab);
+    buttons[next].focus({preventScroll:true});
+  });
   nav?.addEventListener('scroll',updateTabScrollHint,{passive:true});
   addEventListener('resize',updateTabScrollHint,{passive:true});
   let name='overview';try{name=localStorage.getItem('niftyActiveTab')||'overview';}catch(_e){}activateTab(name);
