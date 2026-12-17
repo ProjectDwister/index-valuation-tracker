@@ -2,7 +2,7 @@
   "slug": "nifty100-low-volatility-30",
   "index_name": "Nifty100 Low Volatility 30",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-16",
+  "retrieved_on": "2026-12-17",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty-100-low-volatility",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY100%20LOW%20VOLATILITY%2030_Sector.js",
@@ -257,5 +257,5 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_Nifty100LowVolatility30list.csv",
-  "membership_retrieved_on": "2026-12-16"
+  "membership_retrieved_on": "2026-12-17"
 }

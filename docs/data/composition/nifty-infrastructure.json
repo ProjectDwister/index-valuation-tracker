@@ -2,7 +2,7 @@
   "slug": "nifty-infrastructure",
   "index_name": "NIFTY Infrastructure",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-16",
+  "retrieved_on": "2026-12-17",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-infrastructure",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20INFRASTRUCTURE_Sector.js",
@@ -252,5 +252,5 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyinfralist.csv",
-  "membership_retrieved_on": "2026-12-16"
+  "membership_retrieved_on": "2026-12-17"
 }
