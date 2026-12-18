@@ -2,7 +2,7 @@
   "slug": "nifty-smallcap-250",
   "index_name": "NIFTY Smallcap 250",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-17",
+  "retrieved_on": "2026-12-18",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/broad-based-indices/niftysmallcap250",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20SMALLCAP%20250_Sector.js",
@@ -1618,7 +1618,7 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap250list.csv",
-  "membership_retrieved_on": "2026-12-17",
+  "membership_retrieved_on": "2026-12-18",
   "membership_difference": {
     "only_in_weight_snapshot": [
       "HEGRAPHITE"

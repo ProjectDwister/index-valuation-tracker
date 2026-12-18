@@ -2,7 +2,7 @@
   "slug": "nifty-fmcg",
   "index_name": "NIFTY FMCG",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-17",
+  "retrieved_on": "2026-12-18",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-fmcg",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20FMCG_Sector.js",
@@ -112,5 +112,5 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyfmcglist.csv",
-  "membership_retrieved_on": "2026-12-17"
+  "membership_retrieved_on": "2026-12-18"
 }
