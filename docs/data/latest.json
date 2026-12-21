@@ -1,24 +1,24 @@
 {
   "model_version": "1.5",
-  "as_of": "2026-12-18",
-  "generated_at_utc": "2026-12-18T17:53:49+00:00",
+  "as_of": "2026-12-21",
+  "generated_at_utc": "2026-12-21T21:18:08+00:00",
   "signal": "HOLD",
-  "composite_score": 65.5,
-  "valuation_score": 73.19,
-  "growth_score": 47.56,
-  "nifty_close": 25728.55,
-  "pe": 20.96,
-  "earnings_yield": 0.04770992,
-  "pe_percentile": 0.26811594,
+  "composite_score": 67.55,
+  "valuation_score": 76.09,
+  "growth_score": 47.63,
+  "nifty_close": 25562.55,
+  "pe": 20.82,
+  "earnings_yield": 0.04803074,
+  "pe_percentile": 0.23913043,
   "valuation_quintile": "Q2",
   "era_median_pe": 22.0,
-  "implied_eps": 1227.51,
-  "yoy_eps_growth": 0.06890463,
+  "implied_eps": 1227.79,
+  "yoy_eps_growth": 0.06908508,
   "prior_year": {
-    "date": "2025-12-18",
-    "nifty_close": 25815.55,
-    "pe": 22.48,
-    "implied_eps": 1148.38
+    "date": "2025-12-19",
+    "nifty_close": 25966.4,
+    "pe": 22.61,
+    "implied_eps": 1148.45
   },
   "thresholds": {
     "buy": 70,
@@ -27,19 +27,19 @@
   "signal_boundaries": {
     "buy_hold": {
       "score_threshold": 70.0,
-      "valuation_score_required": 79.61634943,
-      "pe_percentile": 0.20383651,
+      "valuation_score_required": 79.58541467,
+      "pe_percentile": 0.20414585,
       "pe": 20.7,
-      "nifty_level": 25409.39813931,
-      "move_from_current": -0.01240458
+      "nifty_level": 25415.21541787,
+      "move_from_current": -0.00576369
     },
     "hold_sell": {
       "score_threshold": 40.0,
-      "valuation_score_required": 36.75920657,
-      "pe_percentile": 0.63240793,
+      "valuation_score_required": 36.72827181,
+      "pe_percentile": 0.63271728,
       "pe": 22.5,
-      "nifty_level": 27618.91102099,
-      "move_from_current": 0.07347328
+      "nifty_level": 27625.23414986,
+      "move_from_current": 0.08069164
     },
     "assumption": "Current implied EPS and earnings-growth score held constant",
     "note": "Approximate because regime-relative P/E percentiles are based on a discrete historical distribution."
