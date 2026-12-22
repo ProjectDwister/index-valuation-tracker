@@ -2,7 +2,7 @@
   "slug": "nifty-midsmallcap-400",
   "index_name": "NIFTY Midsmallcap 400",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-22",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-midsmallcap-400",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20MIDSMALLCAP%20400_Sector.js",
@@ -2523,7 +2523,7 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftymidsmallcap400list.csv",
-  "membership_retrieved_on": "2026-12-21",
+  "membership_retrieved_on": "2026-12-22",
   "membership_difference": {
     "only_in_weight_snapshot": [
       "HEGRAPHITE"

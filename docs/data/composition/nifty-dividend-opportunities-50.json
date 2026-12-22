@@ -2,7 +2,7 @@
   "slug": "nifty-dividend-opportunities-50",
   "index_name": "NIFTY Dividend Opportunities 50",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-22",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty-dividend-opportunities-50",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20DIVIDEND%20OPPORTUNITIES%2050_Sector.js",
@@ -367,5 +367,5 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftydivopp50list.csv",
-  "membership_retrieved_on": "2026-12-21"
+  "membership_retrieved_on": "2026-12-22"
 }
