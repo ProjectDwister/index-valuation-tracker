@@ -1,24 +1,24 @@
 {
   "model_version": "1.5",
-  "as_of": "2026-12-23",
-  "generated_at_utc": "2026-12-23T19:18:45+00:00",
-  "signal": "HOLD",
-  "composite_score": 67.53,
-  "valuation_score": 76.09,
-  "growth_score": 47.57,
-  "nifty_close": 25526.0,
-  "pe": 20.79,
-  "earnings_yield": 0.04810005,
-  "pe_percentile": 0.23913043,
-  "valuation_quintile": "Q2",
+  "as_of": "2026-12-24",
+  "generated_at_utc": "2026-12-24T19:15:19+00:00",
+  "signal": "BUY",
+  "composite_score": 72.61,
+  "valuation_score": 83.33,
+  "growth_score": 47.58,
+  "nifty_close": 25280.4,
+  "pe": 20.59,
+  "earnings_yield": 0.04856727,
+  "pe_percentile": 0.16666667,
+  "valuation_quintile": "Q1 Cheapest",
   "era_median_pe": 22.0,
   "implied_eps": 1227.8,
-  "yoy_eps_growth": 0.0689324,
+  "yoy_eps_growth": 0.0689549,
   "prior_year": {
-    "date": "2025-12-23",
-    "nifty_close": 26177.15,
-    "pe": 22.79,
-    "implied_eps": 1148.62
+    "date": "2025-12-24",
+    "nifty_close": 26142.1,
+    "pe": 22.76,
+    "implied_eps": 1148.6
   },
   "thresholds": {
     "buy": 70,
@@ -27,19 +27,19 @@
   "signal_boundaries": {
     "buy_hold": {
       "score_threshold": 70.0,
-      "valuation_score_required": 79.61158935,
-      "pe_percentile": 0.20388411,
-      "pe": 20.7,
-      "nifty_level": 25415.4978355,
-      "move_from_current": -0.004329
+      "valuation_score_required": 79.6077321,
+      "pe_percentile": 0.20392268,
+      "pe": 20.68667422,
+      "nifty_level": 25399.09659466,
+      "move_from_current": 0.0046952
     },
     "hold_sell": {
       "score_threshold": 40.0,
-      "valuation_score_required": 36.75444649,
-      "pe_percentile": 0.63245554,
+      "valuation_score_required": 36.75058924,
+      "pe_percentile": 0.63249411,
       "pe": 22.5,
-      "nifty_level": 27625.54112554,
-      "move_from_current": 0.08225108
+      "nifty_level": 27625.49781447,
+      "move_from_current": 0.09276348
     },
     "assumption": "Current implied EPS and earnings-growth score held constant",
     "note": "Approximate because regime-relative P/E percentiles are based on a discrete historical distribution."

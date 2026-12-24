@@ -2,7 +2,7 @@
   "slug": "nifty50-equal-weight",
   "index_name": "Nifty50 Equal Weight",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-23",
+  "retrieved_on": "2026-12-24",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty50-equal-weight",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY50%20EQUAL%20WEIGHT_Sector.js",
@@ -392,5 +392,5 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_Nifty50EqualWeight.csv",
-  "membership_retrieved_on": "2026-12-23"
+  "membership_retrieved_on": "2026-12-24"
 }
