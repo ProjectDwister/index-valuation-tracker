@@ -2,7 +2,7 @@
   "slug": "nifty-sme-emerge",
   "index_name": "NIFTY Sme Emerge",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-29",
+  "retrieved_on": "2026-12-30",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-sme-emerge",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20SME%20EMERGE_Sector.js",
@@ -1262,7 +1262,7 @@
       "weight": 0.13
     },
     {
-      "name": "Rex Pipes and Cables Industries Ltd.",
+      "name": "REXPIPES",
       "symbol": "REXPIPES",
       "sector": "Capital Goods",
       "weight": 0.13
@@ -1412,7 +1412,7 @@
       "weight": 0.11
     },
     {
-      "name": "Ascom Leasing & Investments Ltd.",
+      "name": "ASCOM",
       "symbol": "ASCOM",
       "sector": "Financial Services",
       "weight": 0.11
@@ -2870,7 +2870,7 @@
       "weight": 0.02
     },
     {
-      "name": "Madhya Pradesh Today Media Ltd.",
+      "name": "MPTODAY",
       "symbol": "MPTODAY",
       "sector": "Media Entertainment & Publication",
       "weight": 0.02
@@ -2900,7 +2900,7 @@
       "weight": 0.02
     },
     {
-      "name": "PARAMPARA DAIRY DELIGHTS LTD.",
+      "name": "PARAMPARA",
       "symbol": "PARAMPARA",
       "sector": "Capital Goods",
       "weight": 0.02
@@ -3032,7 +3032,7 @@
       "weight": 0.01
     },
     {
-      "name": "Dhanuka Infra Realty Ltd.",
+      "name": "DIRL",
       "symbol": "DIRL",
       "sector": "Realty",
       "weight": 0.01
@@ -3320,14 +3320,51 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftysmelist.csv",
-  "membership_retrieved_on": "2026-12-29",
+  "membership_retrieved_on": "2026-12-30",
   "membership_difference": {
     "only_in_weight_snapshot": [
+      "ASCOM",
+      "DIRL",
+      "MPTODAY",
+      "PARAMPARA",
+      "REXPIPES",
       "SHERA",
       "SURANI"
     ],
     "only_in_current_list": [
-      "SINGLON"
+      "ABH",
+      "ANAWIL",
+      "ASHUTOSH",
+      "AXIOMGAS",
+      "BMISL",
+      "COREIN",
+      "CREDENT",
+      "EVENTIONS",
+      "FASCINATE",
+      "GREENASIA",
+      "HGSINDIALT",
+      "HIMALAYAN",
+      "KHERIAAUTO",
+      "LOANFRONT",
+      "MADHURKNIT",
+      "MAXENGS",
+      "METALIC",
+      "OPTIMYSTIX",
+      "PAPADMALJI",
+      "POOJALOGIS",
+      "PRAMODINI",
+      "PROPSHOP",
+      "QUALIANCE",
+      "RAVITA",
+      "RKFAL",
+      "SHANTIINOR",
+      "SINGLON",
+      "SKYTECH",
+      "SPECTRAA",
+      "SUMAX",
+      "VINOD",
+      "VISAMAN",
+      "VPFL"
     ]
   }
 }

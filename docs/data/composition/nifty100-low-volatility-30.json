@@ -2,7 +2,7 @@
   "slug": "nifty100-low-volatility-30",
   "index_name": "Nifty100 Low Volatility 30",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-29",
+  "retrieved_on": "2026-12-30",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty-100-low-volatility",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY100%20LOW%20VOLATILITY%2030_Sector.js",
@@ -11,7 +11,7 @@
   "stock_count": 30,
   "weight_coverage": 100.0,
   "top10_weight": 37.98,
-  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled. The dated weight snapshot differs from the latest constituent list; the snapshot's own membership is shown.",
   "holdings": [
     {
       "name": "ICICI Bank Ltd.",
@@ -257,5 +257,13 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_Nifty100LowVolatility30list.csv",
-  "membership_retrieved_on": "2026-12-29"
+  "membership_retrieved_on": "2026-12-30",
+  "membership_difference": {
+    "only_in_weight_snapshot": [
+      "TCS"
+    ],
+    "only_in_current_list": [
+      "GRASIM"
+    ]
+  }
 }

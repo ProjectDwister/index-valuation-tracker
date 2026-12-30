@@ -2,7 +2,7 @@
   "slug": "nifty-low-volatility-50",
   "index_name": "NIFTY Low Volatility 50",
   "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-29",
+  "retrieved_on": "2026-12-30",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty-low-volatility50",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20LOW%20VOLATILITY%2050_Sector.js",
@@ -11,7 +11,7 @@
   "stock_count": 50,
   "weight_coverage": 100.0,
   "top10_weight": 24.37,
-  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled. The dated weight snapshot differs from the latest constituent list; the snapshot's own membership is shown.",
   "holdings": [
     {
       "name": "ICICI Bank Ltd.",
@@ -392,5 +392,13 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/nifty_low_Volatility50_Index.csv",
-  "membership_retrieved_on": "2026-12-29"
+  "membership_retrieved_on": "2026-12-30",
+  "membership_difference": {
+    "only_in_weight_snapshot": [
+      "SBICARD"
+    ],
+    "only_in_current_list": [
+      "NHPC"
+    ]
+  }
 }

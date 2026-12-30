@@ -367,5 +367,7 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty_Alpha_Index.csv",
-  "membership_retrieved_on": "2026-12-29"
+  "membership_retrieved_on": "2026-12-29",
+  "retained_previous_snapshot": true,
+  "refresh_note": "The latest weight refresh was unavailable or older. Showing the last validated snapshot."
 }
