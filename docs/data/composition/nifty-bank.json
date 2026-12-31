@@ -1,106 +1,106 @@
 {
   "slug": "nifty-bank",
   "index_name": "NIFTY Bank",
-  "as_of": "2026-11-30",
-  "report_month": "Nov 2026",
+  "as_of": "2026-12-31",
+  "report_month": "Dec 2026",
   "source": "NSE Indices — Indices Market Capitalisation & Weightage",
-  "source_url": "https://www.niftyindices.com/Indices_-_Market_Capitalisation_and_Weightage/indices_dataNov2026.zip",
+  "source_url": "https://www.niftyindices.com/Indices_-_Market_Capitalisation_and_Weightage/indices_dataDec2026.zip",
   "source_type": "official_nse_indices_monthly_report",
   "completeness": "full",
   "stock_count": 14,
-  "weight_coverage": 100.0,
-  "top10_weight": 87.98,
+  "weight_coverage": 100.01,
+  "top10_weight": 87.38,
   "coverage_note": "Official NSE Indices monthly constituent-weight report.",
   "holdings": [
     {
       "name": "HDFC Bank Ltd.",
       "symbol": "HDFCBANK",
       "sector": "Financial Services",
-      "weight": 19.36
+      "weight": 18.9
     },
     {
       "name": "ICICI Bank Ltd.",
       "symbol": "ICICIBANK",
       "sector": "Financial Services",
-      "weight": 15.25
-    },
-    {
-      "name": "Kotak Mahindra Bank Ltd.",
-      "symbol": "KOTAKBANK",
-      "sector": "Financial Services",
-      "weight": 10.55
-    },
-    {
-      "name": "State Bank of India",
-      "symbol": "SBIN",
-      "sector": "Financial Services",
-      "weight": 10.16
+      "weight": 13.9
     },
     {
       "name": "Axis Bank Ltd.",
       "symbol": "AXISBANK",
       "sector": "Financial Services",
-      "weight": 9.62
+      "weight": 10.06
+    },
+    {
+      "name": "Kotak Mahindra Bank Ltd.",
+      "symbol": "KOTAKBANK",
+      "sector": "Financial Services",
+      "weight": 10.04
+    },
+    {
+      "name": "State Bank of India",
+      "symbol": "SBIN",
+      "sector": "Financial Services",
+      "weight": 9.89
     },
     {
       "name": "Federal Bank Ltd.",
       "symbol": "FEDERALBNK",
       "sector": "Financial Services",
-      "weight": 6.58
+      "weight": 6.49
     },
     {
       "name": "IndusInd Bank Ltd.",
       "symbol": "INDUSINDBK",
       "sector": "Financial Services",
-      "weight": 4.42
-    },
-    {
-      "name": "IDFC First Bank Ltd.",
-      "symbol": "IDFCFIRSTB",
-      "sector": "Financial Services",
-      "weight": 4.18
+      "weight": 5.11
     },
     {
       "name": "AU Small Finance Bank Ltd.",
       "symbol": "AUBANK",
       "sector": "Financial Services",
-      "weight": 4.14
+      "weight": 4.77
     },
     {
       "name": "Bank of Baroda",
       "symbol": "BANKBARODA",
       "sector": "Financial Services",
-      "weight": 3.72
+      "weight": 4.11
+    },
+    {
+      "name": "IDFC First Bank Ltd.",
+      "symbol": "IDFCFIRSTB",
+      "sector": "Financial Services",
+      "weight": 4.11
     },
     {
       "name": "Punjab National Bank",
       "symbol": "PNB",
       "sector": "Financial Services",
-      "weight": 3.65
+      "weight": 3.78
     },
     {
       "name": "Canara Bank",
       "symbol": "CANBK",
       "sector": "Financial Services",
-      "weight": 3.18
+      "weight": 3.1
     },
     {
       "name": "Union Bank of India",
       "symbol": "UNIONBANK",
       "sector": "Financial Services",
-      "weight": 3.02
+      "weight": 2.92
     },
     {
       "name": "Yes Bank Ltd.",
       "symbol": "YESBANK",
       "sector": "Financial Services",
-      "weight": 2.17
+      "weight": 2.83
     }
   ],
   "sectors": [
     {
       "name": "Financial Services",
-      "weight": 100.0,
+      "weight": 100.01,
       "count": 14
     }
   ]

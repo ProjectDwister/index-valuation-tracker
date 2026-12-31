@@ -1,130 +1,136 @@
 {
   "slug": "nifty-sme-emerge",
   "index_name": "NIFTY Sme Emerge",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-sme-emerge",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20SME%20EMERGE_Sector.js",
   "source_type": "official_nse_indices_sector_chart",
   "completeness": "full",
-  "stock_count": 533,
-  "weight_coverage": 100.07,
-  "top10_weight": 19.98,
+  "stock_count": 559,
+  "weight_coverage": 100.09,
+  "top10_weight": 19.32,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled. The dated weight snapshot differs from the latest constituent list; the snapshot's own membership is shown.",
   "holdings": [
-    {
-      "name": "V Marc India Ltd.",
-      "symbol": "VMARCIND",
-      "sector": "Capital Goods",
-      "weight": 3.37
-    },
     {
       "name": "Vinyas Innovative Technologies Ltd.",
       "symbol": "VINYAS",
       "sector": "Capital Goods",
-      "weight": 2.85
+      "weight": 2.89
     },
     {
       "name": "Aimtron Electronics Ltd.",
       "symbol": "AIMTRON",
       "sector": "Capital Goods",
-      "weight": 2.78
+      "weight": 2.85
+    },
+    {
+      "name": "V Marc India Ltd.",
+      "symbol": "VMARCIND",
+      "sector": "Capital Goods",
+      "weight": 2.5
     },
     {
       "name": "Monolithisch India Ltd.",
       "symbol": "MONOLITH",
       "sector": "Capital Goods",
-      "weight": 2.17
-    },
-    {
-      "name": "Oriana Power Ltd.",
-      "symbol": "ORIANA",
-      "sector": "Capital Goods",
-      "weight": 1.99
+      "weight": 1.97
     },
     {
       "name": "KODY TECHNOLAB Ltd.",
       "symbol": "KODYTECH",
       "sector": "Information Technology",
-      "weight": 1.51
+      "weight": 1.77
     },
     {
-      "name": "Accent Microcell Ltd.",
-      "symbol": "ACCENTMIC",
-      "sector": "Chemicals",
-      "weight": 1.44
-    },
-    {
-      "name": "Divine Power Energy Ltd.",
-      "symbol": "DPEL",
+      "name": "Oriana Power Ltd.",
+      "symbol": "ORIANA",
       "sector": "Capital Goods",
-      "weight": 1.44
-    },
-    {
-      "name": "Prizor Viztech Ltd.",
-      "symbol": "PRIZOR",
-      "sector": "Capital Goods",
-      "weight": 1.23
+      "weight": 1.7
     },
     {
       "name": "Anondita Medicare Ltd.",
       "symbol": "ANONDITA",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 1.2
+      "weight": 1.58
+    },
+    {
+      "name": "Accent Microcell Ltd.",
+      "symbol": "ACCENTMIC",
+      "sector": "Chemicals",
+      "weight": 1.48
+    },
+    {
+      "name": "FlySBS Aviation Ltd.",
+      "symbol": "FLYSBS",
+      "sector": "Services",
+      "weight": 1.39
     },
     {
       "name": "OBSC Perfection Ltd.",
       "symbol": "OBSCP",
       "sector": "Automobile and Auto Components",
-      "weight": 1.16
-    },
-    {
-      "name": "Danish Power Ltd.",
-      "symbol": "DANISH",
-      "sector": "Capital Goods",
-      "weight": 1.13
+      "weight": 1.19
     },
     {
       "name": "Alpex Solar Ltd.",
       "symbol": "ALPEXSOLAR",
       "sector": "Capital Goods",
-      "weight": 1.12
+      "weight": 1.18
     },
     {
-      "name": "Utssav CZ Gold Jewels Ltd.",
-      "symbol": "UTSSAV",
-      "sector": "Consumer Durables",
-      "weight": 0.96
+      "name": "Divine Power Energy Ltd.",
+      "symbol": "DPEL",
+      "sector": "Capital Goods",
+      "weight": 1.15
+    },
+    {
+      "name": "Prizor Viztech Ltd.",
+      "symbol": "PRIZOR",
+      "sector": "Capital Goods",
+      "weight": 1.15
+    },
+    {
+      "name": "Danish Power Ltd.",
+      "symbol": "DANISH",
+      "sector": "Capital Goods",
+      "weight": 1.05
     },
     {
       "name": "Sahana System Ltd.",
       "symbol": "SAHANA",
       "sector": "Information Technology",
-      "weight": 0.93
+      "weight": 0.96
     },
     {
-      "name": "Freshara Agro Exports Ltd.",
-      "symbol": "FRESHARA",
+      "name": "Utssav CZ Gold Jewels Ltd.",
+      "symbol": "UTSSAV",
+      "sector": "Consumer Durables",
+      "weight": 0.89
+    },
+    {
+      "name": "Shri Ahimsa Naturals Ltd.",
+      "symbol": "SHRIAHIMSA",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 0.79
+      "weight": 0.82
     },
     {
-      "name": "Vinsys IT Services India Ltd.",
-      "symbol": "VINSYS",
-      "sector": "Consumer Services",
+      "name": "Sathlokhar Synergys E&C Global Ltd.",
+      "symbol": "SSEGL",
+      "sector": "Construction",
+      "weight": 0.78
+    },
+    {
+      "name": "M.V.K. Agro Food Product Ltd.",
+      "symbol": "MVKAGRO",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.75
     },
     {
       "name": "Unihealth Hospitals Ltd.",
       "symbol": "UNIHEALTH",
       "sector": "Healthcare",
-      "weight": 0.73
-    },
-    {
-      "name": "Sathlokhar Synergys E&C Global Ltd.",
-      "symbol": "SSEGL",
-      "sector": "Construction",
       "weight": 0.72
     },
     {
@@ -134,76 +140,34 @@
       "weight": 0.71
     },
     {
-      "name": "Anlon Technology Solutions Ltd.",
-      "symbol": "ANLON",
-      "sector": "Services",
+      "name": "Vinsys IT Services India Ltd.",
+      "symbol": "VINSYS",
+      "sector": "Consumer Services",
       "weight": 0.7
-    },
-    {
-      "name": "Vasa Denticity Ltd.",
-      "symbol": "DENTALKART",
-      "sector": "Healthcare",
-      "weight": 0.69
-    },
-    {
-      "name": "FlySBS Aviation Ltd.",
-      "symbol": "FLYSBS",
-      "sector": "Services",
-      "weight": 0.69
-    },
-    {
-      "name": "Z-Tech (India) Ltd.",
-      "symbol": "ZTECH",
-      "sector": "Utilities",
-      "weight": 0.68
-    },
-    {
-      "name": "S J Logistics (India) Ltd.",
-      "symbol": "SJLOGISTIC",
-      "sector": "Services",
-      "weight": 0.67
     },
     {
       "name": "TAC INFOSEC Ltd.",
       "symbol": "TAC",
       "sector": "Information Technology",
+      "weight": 0.68
+    },
+    {
+      "name": "Cellecor Gadgets Ltd.",
+      "symbol": "CELLECOR",
+      "sector": "Consumer Durables",
+      "weight": 0.67
+    },
+    {
+      "name": "Freshara Agro Exports Ltd.",
+      "symbol": "FRESHARA",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.66
     },
     {
-      "name": "Karnika Industries Ltd.",
-      "symbol": "KARNIKA",
-      "sector": "Textiles",
-      "weight": 0.63
-    },
-    {
-      "name": "RNFI Services Ltd.",
-      "symbol": "RNFI",
-      "sector": "Financial Services",
-      "weight": 0.63
-    },
-    {
-      "name": "Supreme Power Equipment Ltd.",
-      "symbol": "SUPREMEPWR",
-      "sector": "Capital Goods",
-      "weight": 0.63
-    },
-    {
-      "name": "Remus Pharmaceuticals Ltd.",
-      "symbol": "REMUS",
+      "name": "Vasa Denticity Ltd.",
+      "symbol": "DENTALKART",
       "sector": "Healthcare",
-      "weight": 0.62
-    },
-    {
-      "name": "Sahasra Electronic Solutions Ltd.",
-      "symbol": "SAHASRA",
-      "sector": "Capital Goods",
-      "weight": 0.62
-    },
-    {
-      "name": "Shri Ahimsa Naturals Ltd.",
-      "symbol": "SHRIAHIMSA",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.61
+      "weight": 0.63
     },
     {
       "name": "Sacheerome Ltd.",
@@ -212,165 +176,219 @@
       "weight": 0.6
     },
     {
-      "name": "Petro Carbon and Chemicals Ltd.",
-      "symbol": "PCCL",
-      "sector": "Metals & Mining",
+      "name": "Karnika Industries Ltd.",
+      "symbol": "KARNIKA",
+      "sector": "Textiles",
       "weight": 0.59
     },
     {
-      "name": "Cellecor Gadgets Ltd.",
-      "symbol": "CELLECOR",
-      "sector": "Consumer Durables",
+      "name": "Supreme Power Equipment Ltd.",
+      "symbol": "SUPREMEPWR",
+      "sector": "Capital Goods",
       "weight": 0.58
-    },
-    {
-      "name": "Tejas Cargo India Ltd.",
-      "symbol": "TEJASCARGO",
-      "sector": "Services",
-      "weight": 0.58
-    },
-    {
-      "name": "Innomet Advanced Materials Ltd.",
-      "symbol": "INNOMET",
-      "sector": "Metals & Mining",
-      "weight": 0.57
-    },
-    {
-      "name": "Proventus Agrocom Ltd.",
-      "symbol": "PROV",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.57
-    },
-    {
-      "name": "Safe Enterprises Retail Fixtures Ltd.",
-      "symbol": "SAFEENTP",
-      "sector": "Consumer Durables",
-      "weight": 0.57
-    },
-    {
-      "name": "Vision Infra Equipment Solutions Ltd.",
-      "symbol": "VIESL",
-      "sector": "Services",
-      "weight": 0.57
-    },
-    {
-      "name": "ABS Marine Services Ltd.",
-      "symbol": "ABSMARINE",
-      "sector": "Services",
-      "weight": 0.56
-    },
-    {
-      "name": "Maxvolt Energy Industries Ltd.",
-      "symbol": "MAXVOLT",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.55
-    },
-    {
-      "name": "HP Telecom India Ltd.",
-      "symbol": "HPTL",
-      "sector": "Services",
-      "weight": 0.54
-    },
-    {
-      "name": "Tankup Engineers Ltd.",
-      "symbol": "TANKUP",
-      "sector": "Capital Goods",
-      "weight": 0.54
-    },
-    {
-      "name": "Chandan Healthcare Ltd.",
-      "symbol": "CHANDAN",
-      "sector": "Healthcare",
-      "weight": 0.53
-    },
-    {
-      "name": "Vilas Transcore Ltd.",
-      "symbol": "VILAS",
-      "sector": "Capital Goods",
-      "weight": 0.52
-    },
-    {
-      "name": "Taurian MPS Ltd.",
-      "symbol": "TAURIAN",
-      "sector": "Capital Goods",
-      "weight": 0.5
     },
     {
       "name": "Parth Electricals & Engineering Ltd.",
       "symbol": "PARTH",
       "sector": "Capital Goods",
-      "weight": 0.47
+      "weight": 0.57
     },
     {
-      "name": "Effwa Infra & Research Ltd.",
-      "symbol": "EFFWA",
+      "name": "Anawil Wire and Engineering Ltd.",
+      "symbol": "ANAWIL",
+      "sector": "Capital Goods",
+      "weight": 0.56
+    },
+    {
+      "name": "Chandan Healthcare Ltd.",
+      "symbol": "CHANDAN",
+      "sector": "Healthcare",
+      "weight": 0.56
+    },
+    {
+      "name": "Tankup Engineers Ltd.",
+      "symbol": "TANKUP",
+      "sector": "Capital Goods",
+      "weight": 0.56
+    },
+    {
+      "name": "Proventus Agrocom Ltd.",
+      "symbol": "PROV",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.55
+    },
+    {
+      "name": "Remus Pharmaceuticals Ltd.",
+      "symbol": "REMUS",
+      "sector": "Healthcare",
+      "weight": 0.55
+    },
+    {
+      "name": "RNFI Services Ltd.",
+      "symbol": "RNFI",
+      "sector": "Financial Services",
+      "weight": 0.55
+    },
+    {
+      "name": "S J Logistics (India) Ltd.",
+      "symbol": "SJLOGISTIC",
+      "sector": "Services",
+      "weight": 0.54
+    },
+    {
+      "name": "Taurian MPS Ltd.",
+      "symbol": "TAURIAN",
+      "sector": "Capital Goods",
+      "weight": 0.54
+    },
+    {
+      "name": "Vision Infra Equipment Solutions Ltd.",
+      "symbol": "VIESL",
+      "sector": "Services",
+      "weight": 0.53
+    },
+    {
+      "name": "HP Telecom India Ltd.",
+      "symbol": "HPTL",
+      "sector": "Services",
+      "weight": 0.52
+    },
+    {
+      "name": "Petro Carbon and Chemicals Ltd.",
+      "symbol": "PCCL",
+      "sector": "Metals & Mining",
+      "weight": 0.52
+    },
+    {
+      "name": "Tejas Cargo India Ltd.",
+      "symbol": "TEJASCARGO",
+      "sector": "Services",
+      "weight": 0.51
+    },
+    {
+      "name": "Safe Enterprises Retail Fixtures Ltd.",
+      "symbol": "SAFEENTP",
+      "sector": "Consumer Durables",
+      "weight": 0.5
+    },
+    {
+      "name": "Sahasra Electronic Solutions Ltd.",
+      "symbol": "SAHASRA",
+      "sector": "Capital Goods",
+      "weight": 0.49
+    },
+    {
+      "name": "Z-Tech (India) Ltd.",
+      "symbol": "ZTECH",
       "sector": "Utilities",
-      "weight": 0.44
+      "weight": 0.49
     },
     {
-      "name": "Esconet Technologies Ltd.",
-      "symbol": "ESCONET",
-      "sector": "Information Technology",
-      "weight": 0.44
+      "name": "ABS Marine Services Ltd.",
+      "symbol": "ABSMARINE",
+      "sector": "Services",
+      "weight": 0.47
     },
     {
       "name": "Q-Line Biotech Ltd.",
       "symbol": "QLINE",
       "sector": "Healthcare",
-      "weight": 0.44
+      "weight": 0.47
     },
     {
       "name": "Vivid Electromech Ltd.",
       "symbol": "VIVIDEL",
       "sector": "Capital Goods",
-      "weight": 0.44
+      "weight": 0.47
     },
     {
-      "name": "Namo eWaste Management Ltd.",
-      "symbol": "NAMOEWASTE",
-      "sector": "Utilities",
-      "weight": 0.43
-    },
-    {
-      "name": "Patil Automation Ltd.",
-      "symbol": "PATILAUTOM",
+      "name": "Apsis Aerocom Ltd.",
+      "symbol": "APSISAERO",
       "sector": "Capital Goods",
-      "weight": 0.43
+      "weight": 0.46
     },
     {
-      "name": "Pelatro Ltd.",
-      "symbol": "PELATRO",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.43
-    },
-    {
-      "name": "Foce India Ltd.",
-      "symbol": "FOCE",
-      "sector": "Consumer Durables",
-      "weight": 0.41
+      "name": "Maxvolt Energy Industries Ltd.",
+      "symbol": "MAXVOLT",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.46
     },
     {
       "name": "Grover Jewells Ltd.",
       "symbol": "GJL",
       "sector": "Consumer Durables",
+      "weight": 0.45
+    },
+    {
+      "name": "Shreeji Global FMCG Ltd.",
+      "symbol": "SHETHJI",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.45
+    },
+    {
+      "name": "Patil Automation Ltd.",
+      "symbol": "PATILAUTOM",
+      "sector": "Capital Goods",
+      "weight": 0.44
+    },
+    {
+      "name": "Innomet Advanced Materials Ltd.",
+      "symbol": "INNOMET",
+      "sector": "Metals & Mining",
+      "weight": 0.43
+    },
+    {
+      "name": "Vilas Transcore Ltd.",
+      "symbol": "VILAS",
+      "sector": "Capital Goods",
+      "weight": 0.42
+    },
+    {
+      "name": "Committed Cargo Care Ltd.",
+      "symbol": "COMMITTED",
+      "sector": "Services",
+      "weight": 0.41
+    },
+    {
+      "name": "Namo eWaste Management Ltd.",
+      "symbol": "NAMOEWASTE",
+      "sector": "Utilities",
+      "weight": 0.41
+    },
+    {
+      "name": "Credent Connect N Care Ltd.",
+      "symbol": "CREDENT",
+      "sector": "Healthcare",
       "weight": 0.4
     },
     {
-      "name": "Sar Televenture Ltd.",
-      "symbol": "SARTELE",
-      "sector": "Telecommunication",
+      "name": "Foce India Ltd.",
+      "symbol": "FOCE",
+      "sector": "Consumer Durables",
       "weight": 0.4
     },
     {
-      "name": "Basilic Fly Studio Ltd.",
-      "symbol": "BASILIC",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.39
+      "name": "Osel Devices Ltd.",
+      "symbol": "OSELDEVICE",
+      "sector": "Healthcare",
+      "weight": 0.4
+    },
+    {
+      "name": "TechD Cybersecurity Ltd.",
+      "symbol": "TECHD",
+      "sector": "Information Technology",
+      "weight": 0.4
     },
     {
       "name": "Blue Water Logistics Ltd.",
       "symbol": "BLUEWATER",
       "sector": "Services",
+      "weight": 0.39
+    },
+    {
+      "name": "C2C Advanced Systems Ltd.",
+      "symbol": "C2C",
+      "sector": "Capital Goods",
       "weight": 0.39
     },
     {
@@ -380,10 +398,22 @@
       "weight": 0.39
     },
     {
-      "name": "Shreeji Global FMCG Ltd.",
-      "symbol": "SHETHJI",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.39
+      "name": "Kabra Jewels Ltd.",
+      "symbol": "KKJEWELS",
+      "sector": "Consumer Durables",
+      "weight": 0.38
+    },
+    {
+      "name": "Anlon Technology Solutions Ltd.",
+      "symbol": "ANLON",
+      "sector": "Services",
+      "weight": 0.37
+    },
+    {
+      "name": "Effwa Infra & Research Ltd.",
+      "symbol": "EFFWA",
+      "sector": "Utilities",
+      "weight": 0.37
     },
     {
       "name": "Influx Healthtech Ltd.",
@@ -392,249 +422,201 @@
       "weight": 0.37
     },
     {
-      "name": "Akiko Global Services Ltd.",
-      "symbol": "AKIKO",
-      "sector": "Financial Services",
-      "weight": 0.36
+      "name": "Esconet Technologies Ltd.",
+      "symbol": "ESCONET",
+      "sector": "Information Technology",
+      "weight": 0.35
     },
     {
-      "name": "SHERA",
-      "symbol": "SHERA",
+      "name": "Mahickra Chemicals Ltd.",
+      "symbol": "MAHICKRA",
+      "sector": "Chemicals",
+      "weight": 0.35
+    },
+    {
+      "name": "Sar Televenture Ltd.",
+      "symbol": "SARTELE",
+      "sector": "Telecommunication",
+      "weight": 0.35
+    },
+    {
+      "name": "Sunlite Recycling Industries Ltd.",
+      "symbol": "SUNLITE",
       "sector": "Capital Goods",
-      "weight": 0.36
+      "weight": 0.35
+    },
+    {
+      "name": "Basilic Fly Studio Ltd.",
+      "symbol": "BASILIC",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.34
     },
     {
       "name": "Creative Graphics Solutions India Ltd.",
       "symbol": "CGRAPHICS",
       "sector": "Capital Goods",
-      "weight": 0.35
-    },
-    {
-      "name": "Ganesh Infraworld Ltd.",
-      "symbol": "GANESHIN",
-      "sector": "Construction",
-      "weight": 0.35
-    },
-    {
-      "name": "Akanksha Power and Infrastructure Ltd.",
-      "symbol": "AKANKSHA",
-      "sector": "Capital Goods",
       "weight": 0.34
-    },
-    {
-      "name": "GP Eco Solutions India Ltd.",
-      "symbol": "GPECO",
-      "sector": "Capital Goods",
-      "weight": 0.34
-    },
-    {
-      "name": "Hoac Foods India Ltd.",
-      "symbol": "HOACFOODS",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.33
-    },
-    {
-      "name": "Osel Devices Ltd.",
-      "symbol": "OSELDEVICE",
-      "sector": "Healthcare",
-      "weight": 0.33
     },
     {
       "name": "Simca Advertising Ltd.",
       "symbol": "SIMCA",
       "sector": "Media Entertainment & Publication",
+      "weight": 0.34
+    },
+    {
+      "name": "Teamtech Formwork Solutions Ltd.",
+      "symbol": "TEAMTECH",
+      "sector": "Construction Materials",
+      "weight": 0.34
+    },
+    {
+      "name": "Akiko Global Services Ltd.",
+      "symbol": "AKIKO",
+      "sector": "Financial Services",
       "weight": 0.33
-    },
-    {
-      "name": "Committed Cargo Care Ltd.",
-      "symbol": "COMMITTED",
-      "sector": "Services",
-      "weight": 0.32
-    },
-    {
-      "name": "Krishca Strapping Solutions Ltd.",
-      "symbol": "KRISHCA",
-      "sector": "Capital Goods",
-      "weight": 0.32
-    },
-    {
-      "name": "Sheetal Universal Ltd.",
-      "symbol": "SHEETAL",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.32
-    },
-    {
-      "name": "Agarwal Toughened Glass India Ltd.",
-      "symbol": "AGARWALTUF",
-      "sector": "Capital Goods",
-      "weight": 0.31
-    },
-    {
-      "name": "Magson Retail And Distribution Ltd.",
-      "symbol": "MAGSON",
-      "sector": "Consumer Services",
-      "weight": 0.31
-    },
-    {
-      "name": "Purple United Sales Ltd.",
-      "symbol": "PURPLEUTED",
-      "sector": "Textiles",
-      "weight": 0.31
-    },
-    {
-      "name": "United Heat Transfer Ltd.",
-      "symbol": "UHTL",
-      "sector": "Capital Goods",
-      "weight": 0.31
-    },
-    {
-      "name": "C2C Advanced Systems Ltd.",
-      "symbol": "C2C",
-      "sector": "Capital Goods",
-      "weight": 0.3
-    },
-    {
-      "name": "C K K Retail Mart Ltd.",
-      "symbol": "CKKRETAIL",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.3
     },
     {
       "name": "Felix Industries Ltd.",
       "symbol": "FELIX",
       "sector": "Utilities",
+      "weight": 0.33
+    },
+    {
+      "name": "Goldstar Power Ltd.",
+      "symbol": "GOLDSTAR",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.33
+    },
+    {
+      "name": "Krishca Strapping Solutions Ltd.",
+      "symbol": "KRISHCA",
+      "sector": "Capital Goods",
+      "weight": 0.33
+    },
+    {
+      "name": "Megatherm Induction Ltd.",
+      "symbol": "MEGATHERM",
+      "sector": "Capital Goods",
+      "weight": 0.31
+    },
+    {
+      "name": "Pelatro Ltd.",
+      "symbol": "PELATRO",
+      "sector": "Information Technology",
+      "weight": 0.31
+    },
+    {
+      "name": "RFBL Flexi Pack Ltd.",
+      "symbol": "RFBL",
+      "sector": "Capital Goods",
+      "weight": 0.31
+    },
+    {
+      "name": "Ashutosh Fibre Ltd.",
+      "symbol": "ASHUTOSH",
+      "sector": "Textiles",
+      "weight": 0.3
+    },
+    {
+      "name": "Chavda Infra Ltd.",
+      "symbol": "CHAVDA",
+      "sector": "Construction",
+      "weight": 0.3
+    },
+    {
+      "name": "Connplex Cinemas Ltd.",
+      "symbol": "CONNPLEX",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.3
+    },
+    {
+      "name": "Neptune Petrochemicals Ltd.",
+      "symbol": "NEPTUNE",
+      "sector": "Chemicals",
+      "weight": 0.3
+    },
+    {
+      "name": "Sheetal Universal Ltd.",
+      "symbol": "SHEETAL",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.3
     },
     {
       "name": "Forcas Studio Ltd.",
       "symbol": "FORCAS",
       "sector": "Textiles",
-      "weight": 0.3
+      "weight": 0.29
     },
     {
-      "name": "Frog Innovations Ltd.",
-      "symbol": "FROG",
-      "sector": "Telecommunication",
-      "weight": 0.3
+      "name": "GP Eco Solutions India Ltd.",
+      "symbol": "GPECO",
+      "sector": "Capital Goods",
+      "weight": 0.29
     },
     {
-      "name": "Gretex Industries Ltd.",
-      "symbol": "GRETEX",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.3
+      "name": "Magson Retail And Distribution Ltd.",
+      "symbol": "MAGSON",
+      "sector": "Consumer Services",
+      "weight": 0.29
     },
     {
-      "name": "Mahickra Chemicals Ltd.",
-      "symbol": "MAHICKRA",
-      "sector": "Chemicals",
-      "weight": 0.3
+      "name": "Mos Utility Ltd.",
+      "symbol": "MOS",
+      "sector": "Financial Services",
+      "weight": 0.29
     },
     {
       "name": "Optivalue Tek Consulting Ltd.",
       "symbol": "OPTIVALUE",
       "sector": "Information Technology",
-      "weight": 0.29
-    },
-    {
-      "name": "Sunlite Recycling Industries Ltd.",
-      "symbol": "SUNLITE",
-      "sector": "Capital Goods",
-      "weight": 0.29
-    },
-    {
-      "name": "SURANI",
-      "symbol": "SURANI",
-      "sector": "Capital Goods",
-      "weight": 0.29
-    },
-    {
-      "name": "Shree Karni Fabcom Ltd.",
-      "symbol": "SHREEKARNI",
-      "sector": "Textiles",
       "weight": 0.28
     },
     {
-      "name": "Transteel Seating Technologies Ltd.",
-      "symbol": "TRANSTEEL",
-      "sector": "Consumer Durables",
-      "weight": 0.28
+      "name": "C K K Retail Mart Ltd.",
+      "symbol": "CKKRETAIL",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.27
+    },
+    {
+      "name": "Frog Innovations Ltd.",
+      "symbol": "FROG",
+      "sector": "Telecommunication",
+      "weight": 0.27
+    },
+    {
+      "name": "Gretex Industries Ltd.",
+      "symbol": "GRETEX",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.27
+    },
+    {
+      "name": "Akanksha Power and Infrastructure Ltd.",
+      "symbol": "AKANKSHA",
+      "sector": "Capital Goods",
+      "weight": 0.26
     },
     {
       "name": "ANB Metal Cast Ltd.",
       "symbol": "AMCL",
       "sector": "Capital Goods",
-      "weight": 0.27
-    },
-    {
-      "name": "Australian Premium Solar (India) Limited",
-      "symbol": "APS",
-      "sector": "Capital Goods",
-      "weight": 0.27
-    },
-    {
-      "name": "Apsis Aerocom Ltd.",
-      "symbol": "APSISAERO",
-      "sector": "Capital Goods",
-      "weight": 0.27
-    },
-    {
-      "name": "Connplex Cinemas Ltd.",
-      "symbol": "CONNPLEX",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.27
-    },
-    {
-      "name": "Dynamic Services & Security Ltd.",
-      "symbol": "DYNAMIC",
-      "sector": "Services",
-      "weight": 0.27
-    },
-    {
-      "name": "Madhusudan Masala Ltd.",
-      "symbol": "MADHUSUDAN",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.27
-    },
-    {
-      "name": "M.V.K. Agro Food Product Ltd.",
-      "symbol": "MVKAGRO",
-      "sector": "Fast Moving Consumer Goods",
       "weight": 0.26
     },
     {
-      "name": "De Neers Tools Ltd.",
-      "symbol": "DENEERS",
+      "name": "TechEra Engineering (India) Ltd.",
+      "symbol": "TECHERA",
       "sector": "Capital Goods",
+      "weight": 0.26
+    },
+    {
+      "name": "Shreedhar Spinners Ltd.",
+      "symbol": "SHREEDHAR",
+      "sector": "Textiles",
       "weight": 0.25
     },
     {
-      "name": "E To E Transportation Infrastructure Ltd.",
-      "symbol": "E2ERAIL",
-      "sector": "Construction",
-      "weight": 0.25
-    },
-    {
-      "name": "Grand Continent Hotels Ltd.",
-      "symbol": "GCHOTELS",
-      "sector": "Consumer Services",
-      "weight": 0.25
-    },
-    {
-      "name": "Ganesh Green Bharat Ltd.",
-      "symbol": "GGBL",
-      "sector": "Capital Goods",
-      "weight": 0.25
-    },
-    {
-      "name": "Neptune Petrochemicals Ltd.",
-      "symbol": "NEPTUNE",
-      "sector": "Chemicals",
-      "weight": 0.25
-    },
-    {
-      "name": "Thaai Casting Ltd.",
-      "symbol": "TCL",
-      "sector": "Automobile and Auto Components",
+      "name": "Transteel Seating Technologies Ltd.",
+      "symbol": "TRANSTEEL",
+      "sector": "Consumer Durables",
       "weight": 0.25
     },
     {
@@ -644,111 +626,123 @@
       "weight": 0.25
     },
     {
-      "name": "Balaji Phosphates Ltd.",
-      "symbol": "BALAJIPHOS",
-      "sector": "Chemicals",
+      "name": "Agarwal Toughened Glass India Ltd.",
+      "symbol": "AGARWALTUF",
+      "sector": "Capital Goods",
       "weight": 0.24
     },
     {
-      "name": "Jay Jalaram Technologies Ltd.",
-      "symbol": "KORE",
+      "name": "E To E Transportation Infrastructure Ltd.",
+      "symbol": "E2ERAIL",
+      "sector": "Construction",
+      "weight": 0.24
+    },
+    {
+      "name": "Ecoline Exim Ltd.",
+      "symbol": "ECOLINE",
+      "sector": "Capital Goods",
+      "weight": 0.24
+    },
+    {
+      "name": "Grand Continent Hotels Ltd.",
+      "symbol": "GCHOTELS",
       "sector": "Consumer Services",
       "weight": 0.24
-    },
-    {
-      "name": "Macobs Technologies Ltd.",
-      "symbol": "MACOBSTECH",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.24
-    },
-    {
-      "name": "Megatherm Induction Ltd.",
-      "symbol": "MEGATHERM",
-      "sector": "Capital Goods",
-      "weight": 0.24
-    },
-    {
-      "name": "Silkflex Polymers (India) Ltd.",
-      "symbol": "SILKFLEX",
-      "sector": "Chemicals",
-      "weight": 0.24
-    },
-    {
-      "name": "TechD Cybersecurity Ltd.",
-      "symbol": "TECHD",
-      "sector": "Information Technology",
-      "weight": 0.24
-    },
-    {
-      "name": "TechEra Engineering (India) Ltd.",
-      "symbol": "TECHERA",
-      "sector": "Capital Goods",
-      "weight": 0.24
-    },
-    {
-      "name": "Voler Car Ltd.",
-      "symbol": "VOLERCAR",
-      "sector": "Services",
-      "weight": 0.24
-    },
-    {
-      "name": "Cool Caps Industries Ltd.",
-      "symbol": "COOLCAPS",
-      "sector": "Capital Goods",
-      "weight": 0.23
-    },
-    {
-      "name": "DUDIGITAL GLOBAL LTD.",
-      "symbol": "DUGLOBAL",
-      "sector": "Consumer Services",
-      "weight": 0.23
-    },
-    {
-      "name": "Hi-Green Carbon Ltd.",
-      "symbol": "HIGREEN",
-      "sector": "Utilities",
-      "weight": 0.23
     },
     {
       "name": "KRM Ayurveda Ltd.",
       "symbol": "KRMAYURVED",
       "sector": "Healthcare",
-      "weight": 0.23
+      "weight": 0.24
     },
     {
-      "name": "RFBL Flexi Pack Ltd.",
-      "symbol": "RFBL",
+      "name": "Mason Infratech Ltd.",
+      "symbol": "MASON",
+      "sector": "Realty",
+      "weight": 0.24
+    },
+    {
+      "name": "Metalic Technoforge Ltd.",
+      "symbol": "METALIC",
+      "sector": "Capital Goods",
+      "weight": 0.24
+    },
+    {
+      "name": "Purple United Sales Ltd.",
+      "symbol": "PURPLEUTED",
+      "sector": "Textiles",
+      "weight": 0.24
+    },
+    {
+      "name": "Singlon Ltd.",
+      "symbol": "SINGLON",
+      "sector": "Capital Goods",
+      "weight": 0.24
+    },
+    {
+      "name": "Thaai Casting Ltd.",
+      "symbol": "TCL",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.24
+    },
+    {
+      "name": "United Heat Transfer Ltd.",
+      "symbol": "UHTL",
+      "sector": "Capital Goods",
+      "weight": 0.24
+    },
+    {
+      "name": "Adisoft Technologies Ltd.",
+      "symbol": "ADISOFT",
       "sector": "Capital Goods",
       "weight": 0.23
     },
     {
-      "name": "Shree Tirupati Balajee FIBC Ltd.",
-      "symbol": "TIRUPATI",
-      "sector": "Capital Goods",
+      "name": "Hoac Foods India Ltd.",
+      "symbol": "HOACFOODS",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.23
     },
     {
-      "name": "Arihant Academy Ltd.",
-      "symbol": "ARIHANTACA",
-      "sector": "Consumer Services",
+      "name": "Shree Karni Fabcom Ltd.",
+      "symbol": "SHREEKARNI",
+      "sector": "Textiles",
+      "weight": 0.23
+    },
+    {
+      "name": "Cool Caps Industries Ltd.",
+      "symbol": "COOLCAPS",
+      "sector": "Capital Goods",
       "weight": 0.22
     },
     {
-      "name": "Ducol Organics And Colours Ltd.",
-      "symbol": "DUCOL",
-      "sector": "Chemicals",
+      "name": "De Neers Tools Ltd.",
+      "symbol": "DENEERS",
+      "sector": "Capital Goods",
       "weight": 0.22
     },
     {
-      "name": "Durlax Top Surface Ltd.",
-      "symbol": "DURLAX",
-      "sector": "Consumer Durables",
+      "name": "Ganesh Infraworld Ltd.",
+      "symbol": "GANESHIN",
+      "sector": "Construction",
       "weight": 0.22
     },
     {
-      "name": "Mos Utility Ltd.",
-      "symbol": "MOS",
-      "sector": "Financial Services",
+      "name": "Iware Supplychain Services Ltd.",
+      "symbol": "IWARE",
+      "sector": "Services",
+      "weight": 0.22
+    },
+    {
+      "name": "Macobs Technologies Ltd.",
+      "symbol": "MACOBSTECH",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.22
+    },
+    {
+      "name": "Madhusudan Masala Ltd.",
+      "symbol": "MADHUSUDAN",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.22
     },
     {
@@ -758,33 +752,39 @@
       "weight": 0.22
     },
     {
-      "name": "Srivari Spices And Foods Ltd.",
-      "symbol": "SSFL",
-      "sector": "Fast Moving Consumer Goods",
+      "name": "Shree Tirupati Balajee FIBC Ltd.",
+      "symbol": "TIRUPATI",
+      "sector": "Capital Goods",
       "weight": 0.22
     },
     {
-      "name": "All E Technologies Ltd.",
-      "symbol": "ALLETEC",
+      "name": "Virtual Galaxy Infotech Ltd.",
+      "symbol": "VGINFOTECH",
       "sector": "Information Technology",
-      "weight": 0.21
+      "weight": 0.22
     },
     {
-      "name": "Ecoline Exim Ltd.",
-      "symbol": "ECOLINE",
+      "name": "Australian Premium Solar (India) Limited",
+      "symbol": "APS",
       "sector": "Capital Goods",
       "weight": 0.21
     },
     {
-      "name": "E Factor Experiences Ltd.",
-      "symbol": "EFACTOR",
+      "name": "Arihant Academy Ltd.",
+      "symbol": "ARIHANTACA",
       "sector": "Consumer Services",
       "weight": 0.21
     },
     {
-      "name": "Encompass Design India Ltd.",
-      "symbol": "ENCOMPAS",
-      "sector": "Services",
+      "name": "Atmastco Ltd.",
+      "symbol": "ATMASTCO",
+      "sector": "Construction",
+      "weight": 0.21
+    },
+    {
+      "name": "Bikewo Green Tech Ltd.",
+      "symbol": "BIKEWO",
+      "sector": "Automobile and Auto Components",
       "weight": 0.21
     },
     {
@@ -794,171 +794,171 @@
       "weight": 0.21
     },
     {
-      "name": "Iware Supplychain Services Ltd.",
-      "symbol": "IWARE",
+      "name": "Voler Car Ltd.",
+      "symbol": "VOLERCAR",
       "sector": "Services",
       "weight": 0.21
     },
     {
-      "name": "On Door Concepts Ltd.",
-      "symbol": "ONDOOR",
+      "name": "Balaji Phosphates Ltd.",
+      "symbol": "BALAJIPHOS",
+      "sector": "Chemicals",
+      "weight": 0.2
+    },
+    {
+      "name": "DUDIGITAL GLOBAL LTD.",
+      "symbol": "DUGLOBAL",
       "sector": "Consumer Services",
-      "weight": 0.21
-    },
-    {
-      "name": "Sat Kartar Life Ltd.",
-      "symbol": "SATKARTAR",
-      "sector": "Healthcare",
-      "weight": 0.21
-    },
-    {
-      "name": "SKP Bearing Industries Ltd.",
-      "symbol": "SKP",
-      "sector": "Capital Goods",
-      "weight": 0.21
-    },
-    {
-      "name": "Teamtech Formwork Solutions Ltd.",
-      "symbol": "TEAMTECH",
-      "sector": "Construction Materials",
-      "weight": 0.21
-    },
-    {
-      "name": "Divine Hira Jewellers Ltd.",
-      "symbol": "DIVINEHIRA",
-      "sector": "Consumer Durables",
       "weight": 0.2
     },
     {
-      "name": "P S Raj Steels Ltd.",
-      "symbol": "PSRAJ",
+      "name": "Eppeltone Engineers Ltd.",
+      "symbol": "EEPL",
       "sector": "Capital Goods",
       "weight": 0.2
     },
     {
-      "name": "Pushpa Jewellers Ltd.",
-      "symbol": "PUSHPA",
-      "sector": "Consumer Durables",
+      "name": "Jay Jalaram Technologies Ltd.",
+      "symbol": "KORE",
+      "sector": "Consumer Services",
       "weight": 0.2
     },
     {
-      "name": "Rappid Valves (India) Ltd.",
-      "symbol": "RAPPID",
-      "sector": "Capital Goods",
+      "name": "Phantom Digital Effects Ltd.",
+      "symbol": "PHANTOMFX",
+      "sector": "Media Entertainment & Publication",
       "weight": 0.2
     },
     {
-      "name": "Wise Travel India Ltd.",
-      "symbol": "WTICAB",
-      "sector": "Services",
+      "name": "Spunweb Nonwoven Ltd.",
+      "symbol": "SPUNWEB",
+      "sector": "Textiles",
       "weight": 0.2
     },
     {
-      "name": "Yash Optics & Lens Ltd.",
-      "symbol": "YASHOPTICS",
-      "sector": "Consumer Durables",
+      "name": "Srivari Spices And Foods Ltd.",
+      "symbol": "SSFL",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.2
     },
     {
-      "name": "Adisoft Technologies Ltd.",
-      "symbol": "ADISOFT",
-      "sector": "Capital Goods",
-      "weight": 0.19
+      "name": "Usha Financial Services Ltd.",
+      "symbol": "USHAFIN",
+      "sector": "Financial Services",
+      "weight": 0.2
     },
     {
-      "name": "Atmastco Ltd.",
-      "symbol": "ATMASTCO",
-      "sector": "Construction",
-      "weight": 0.19
-    },
-    {
-      "name": "Bikewo Green Tech Ltd.",
-      "symbol": "BIKEWO",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.19
-    },
-    {
-      "name": "Global Pet Industries Ltd.",
-      "symbol": "GLOBALPET",
-      "sector": "Capital Goods",
-      "weight": 0.19
-    },
-    {
-      "name": "Prime Cable Industries Ltd.",
-      "symbol": "PRIMECAB",
-      "sector": "Capital Goods",
-      "weight": 0.19
-    },
-    {
-      "name": "RBM Infracon Ltd.",
-      "symbol": "RBMINFRA",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.19
-    },
-    {
-      "name": "Richa Info Systems Ltd.",
-      "symbol": "RICHA",
+      "name": "All E Technologies Ltd.",
+      "symbol": "ALLETEC",
       "sector": "Information Technology",
       "weight": 0.19
-    },
-    {
-      "name": "Shreedhar Spinners Ltd.",
-      "symbol": "SHREEDHAR",
-      "sector": "Textiles",
-      "weight": 0.19
-    },
-    {
-      "name": "Dhariwalcorp Ltd.",
-      "symbol": "DHARIWAL",
-      "sector": "Chemicals",
-      "weight": 0.18
-    },
-    {
-      "name": "Indian Emulsifiers Ltd.",
-      "symbol": "IEML",
-      "sector": "Chemicals",
-      "weight": 0.18
-    },
-    {
-      "name": "Kabra Jewels Ltd.",
-      "symbol": "KKJEWELS",
-      "sector": "Consumer Durables",
-      "weight": 0.18
     },
     {
       "name": "Apex Ecotech Ltd.",
       "symbol": "APEXECO",
       "sector": "Utilities",
-      "weight": 0.17
+      "weight": 0.19
     },
     {
-      "name": "Ashwini Container Movers Ltd.",
-      "symbol": "ASHWINI",
-      "sector": "Services",
-      "weight": 0.17
+      "name": "Ducol Organics And Colours Ltd.",
+      "symbol": "DUCOL",
+      "sector": "Chemicals",
+      "weight": 0.19
     },
     {
-      "name": "Chaman Metallics Ltd.",
-      "symbol": "CMNL",
-      "sector": "Metals & Mining",
-      "weight": 0.17
+      "name": "Durlax Top Surface Ltd.",
+      "symbol": "DURLAX",
+      "sector": "Consumer Durables",
+      "weight": 0.19
     },
     {
-      "name": "C P S Shapers Ltd.",
-      "symbol": "CPS",
+      "name": "E Factor Experiences Ltd.",
+      "symbol": "EFACTOR",
+      "sector": "Consumer Services",
+      "weight": 0.19
+    },
+    {
+      "name": "Kataria Industries Ltd.",
+      "symbol": "KATARIA",
+      "sector": "Capital Goods",
+      "weight": 0.19
+    },
+    {
+      "name": "Accretion Pharmaceuticals Ltd.",
+      "symbol": "ACCPL",
+      "sector": "Healthcare",
+      "weight": 0.18
+    },
+    {
+      "name": "Clay Craft India Ltd.",
+      "symbol": "CLAYCRAFT",
+      "sector": "Consumer Durables",
+      "weight": 0.18
+    },
+    {
+      "name": "Ganesh Green Bharat Ltd.",
+      "symbol": "GGBL",
+      "sector": "Capital Goods",
+      "weight": 0.18
+    },
+    {
+      "name": "Hi-Green Carbon Ltd.",
+      "symbol": "HIGREEN",
+      "sector": "Utilities",
+      "weight": 0.18
+    },
+    {
+      "name": "Ken Enterprises Ltd.",
+      "symbol": "KEN",
       "sector": "Textiles",
+      "weight": 0.18
+    },
+    {
+      "name": "Maxwell Engineering Solutions Ltd.",
+      "symbol": "MAXENGS",
+      "sector": "Capital Goods",
+      "weight": 0.18
+    },
+    {
+      "name": "Optimystix Entertainment India Ltd.",
+      "symbol": "OPTIMYSTIX",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.18
+    },
+    {
+      "name": "Prime Cable Industries Ltd.",
+      "symbol": "PRIMECAB",
+      "sector": "Capital Goods",
+      "weight": 0.18
+    },
+    {
+      "name": "Pushpa Jewellers Ltd.",
+      "symbol": "PUSHPA",
+      "sector": "Consumer Durables",
+      "weight": 0.18
+    },
+    {
+      "name": "Wise Travel India Ltd.",
+      "symbol": "WTICAB",
+      "sector": "Services",
+      "weight": 0.18
+    },
+    {
+      "name": "Yash Optics & Lens Ltd.",
+      "symbol": "YASHOPTICS",
+      "sector": "Consumer Durables",
+      "weight": 0.18
+    },
+    {
+      "name": "Cash Ur Drive Marketing Ltd.",
+      "symbol": "CUDML",
+      "sector": "Media Entertainment & Publication",
       "weight": 0.17
     },
     {
-      "name": "EPW India Ltd.",
-      "symbol": "EPWINDIA",
-      "sector": "Information Technology",
-      "weight": 0.17
-    },
-    {
-      "name": "Emerald Tyre Manufacturers Ltd.",
-      "symbol": "ETML",
-      "sector": "Automobile and Auto Components",
+      "name": "Encompass Design India Ltd.",
+      "symbol": "ENCOMPAS",
+      "sector": "Services",
       "weight": 0.17
     },
     {
@@ -968,51 +968,39 @@
       "weight": 0.17
     },
     {
-      "name": "Kataria Industries Ltd.",
-      "symbol": "KATARIA",
-      "sector": "Capital Goods",
+      "name": "Pramara Promotions Ltd.",
+      "symbol": "PRAMARA",
+      "sector": "Media Entertainment & Publication",
       "weight": 0.17
     },
     {
-      "name": "KHFM Hospitality And Facility Management Services Ltd.",
-      "symbol": "KHFM",
-      "sector": "Services",
+      "name": "Richa Info Systems Ltd.",
+      "symbol": "RICHA",
+      "sector": "Information Technology",
       "weight": 0.17
     },
     {
-      "name": "Ramdevbaba Solvent Ltd.",
-      "symbol": "RBS",
+      "name": "Sawaliya Food Products Ltd.",
+      "symbol": "SAWALIYA",
       "sector": "Fast Moving Consumer Goods",
       "weight": 0.17
     },
     {
-      "name": "Suba Hotels Ltd.",
-      "symbol": "SUBAHOTELS",
-      "sector": "Consumer Services",
+      "name": "Silkflex Polymers (India) Ltd.",
+      "symbol": "SILKFLEX",
+      "sector": "Chemicals",
       "weight": 0.17
     },
     {
-      "name": "Systango Technologies Ltd.",
-      "symbol": "SYSTANGO",
-      "sector": "Information Technology",
+      "name": "SKP Bearing Industries Ltd.",
+      "symbol": "SKP",
+      "sector": "Capital Goods",
       "weight": 0.17
     },
     {
-      "name": "Virtual Galaxy Infotech Ltd.",
-      "symbol": "VGINFOTECH",
-      "sector": "Information Technology",
-      "weight": 0.17
-    },
-    {
-      "name": "Accretion Pharmaceuticals Ltd.",
-      "symbol": "ACCPL",
-      "sector": "Healthcare",
-      "weight": 0.16
-    },
-    {
-      "name": "Active Infrastructures Ltd.",
-      "symbol": "ACTIVEINFR",
-      "sector": "Realty",
+      "name": "Ambani Orgochem Ltd.",
+      "symbol": "AMBANIORGO",
+      "sector": "Chemicals",
       "weight": 0.16
     },
     {
@@ -1022,63 +1010,57 @@
       "weight": 0.16
     },
     {
-      "name": "Clay Craft India Ltd.",
-      "symbol": "CLAYCRAFT",
-      "sector": "Consumer Durables",
+      "name": "EMA Partners India Ltd.",
+      "symbol": "EMAPARTNER",
+      "sector": "Services",
       "weight": 0.16
     },
     {
-      "name": "Jainik Power Cables Ltd.",
-      "symbol": "JAINIK",
-      "sector": "Metals & Mining",
+      "name": "Indian Emulsifiers Ltd.",
+      "symbol": "IEML",
+      "sector": "Chemicals",
       "weight": 0.16
     },
     {
-      "name": "Mega Flex Plastics Ltd.",
-      "symbol": "MEGAFLEX",
+      "name": "Master Components Ltd.",
+      "symbol": "MASTER",
       "sector": "Capital Goods",
       "weight": 0.16
     },
     {
-      "name": "Phantom Digital Effects Ltd.",
-      "symbol": "PHANTOMFX",
-      "sector": "Media Entertainment & Publication",
+      "name": "NIKITA GREENTECH RECYCLING Ltd.",
+      "symbol": "NIKITA",
+      "sector": "Forest Materials",
       "weight": 0.16
     },
     {
-      "name": "Pritika Engineering Components Ltd.",
-      "symbol": "PRITIKA",
-      "sector": "Automobile and Auto Components",
+      "name": "P. E. Analytics Ltd.",
+      "symbol": "PROPEQUITY",
+      "sector": "Realty",
       "weight": 0.16
     },
     {
-      "name": "Spunweb Nonwoven Ltd.",
-      "symbol": "SPUNWEB",
-      "sector": "Textiles",
+      "name": "Rappid Valves (India) Ltd.",
+      "symbol": "RAPPID",
+      "sector": "Capital Goods",
       "weight": 0.16
     },
     {
-      "name": "Ushanti Colour Chem Ltd.",
-      "symbol": "UCL",
-      "sector": "Chemicals",
+      "name": "Sat Kartar Life Ltd.",
+      "symbol": "SATKARTAR",
+      "sector": "Healthcare",
       "weight": 0.16
     },
     {
-      "name": "Usha Financial Services Ltd.",
-      "symbol": "USHAFIN",
-      "sector": "Financial Services",
+      "name": "Suba Hotels Ltd.",
+      "symbol": "SUBAHOTELS",
+      "sector": "Consumer Services",
       "weight": 0.16
     },
     {
-      "name": "Ambani Orgochem Ltd.",
-      "symbol": "AMBANIORGO",
-      "sector": "Chemicals",
-      "weight": 0.15
-    },
-    {
-      "name": "Anya Polytech & Fertilizers Ltd.",
-      "symbol": "ANYA",
-      "sector": "Chemicals",
+      "name": "Active Infrastructures Ltd.",
+      "symbol": "ACTIVEINFR",
+      "sector": "Realty",
       "weight": 0.15
     },
     {
@@ -1088,15 +1070,9 @@
       "weight": 0.15
     },
     {
-      "name": "Bio Medica Laboratories Ltd.",
-      "symbol": "BMLL",
-      "sector": "Healthcare",
-      "weight": 0.15
-    },
-    {
-      "name": "Brandman Retail Ltd.",
-      "symbol": "BRANDMAN",
-      "sector": "Consumer Durables",
+      "name": "Dhariwalcorp Ltd.",
+      "symbol": "DHARIWAL",
+      "sector": "Chemicals",
       "weight": 0.15
     },
     {
@@ -1106,33 +1082,57 @@
       "weight": 0.15
     },
     {
-      "name": "Goldstar Power Ltd.",
-      "symbol": "GOLDSTAR",
-      "sector": "Automobile and Auto Components",
+      "name": "Global Pet Industries Ltd.",
+      "symbol": "GLOBALPET",
+      "sector": "Capital Goods",
       "weight": 0.15
     },
     {
-      "name": "KCK INDUSTRIES Ltd.",
-      "symbol": "KCK",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.15
-    },
-    {
-      "name": "Marc Technocrats Ltd.",
-      "symbol": "MARC",
+      "name": "KHFM Hospitality And Facility Management Services Ltd.",
+      "symbol": "KHFM",
       "sector": "Services",
       "weight": 0.15
     },
     {
-      "name": "Acetech E-Commerce Ltd.",
-      "symbol": "ACETEC",
-      "sector": "Consumer Services",
+      "name": "Mega Flex Plastics Ltd.",
+      "symbol": "MEGAFLEX",
+      "sector": "Capital Goods",
+      "weight": 0.15
+    },
+    {
+      "name": "Ravita Engineering Services Ltd.",
+      "symbol": "RAVITA",
+      "sector": "Construction",
+      "weight": 0.15
+    },
+    {
+      "name": "Shanti Inorganics Ltd.",
+      "symbol": "SHANTIINOR",
+      "sector": "Chemicals",
+      "weight": 0.15
+    },
+    {
+      "name": "Systango Technologies Ltd.",
+      "symbol": "SYSTANGO",
+      "sector": "Information Technology",
+      "weight": 0.15
+    },
+    {
+      "name": "Anya Polytech & Fertilizers Ltd.",
+      "symbol": "ANYA",
+      "sector": "Chemicals",
       "weight": 0.14
     },
     {
-      "name": "Aprameya Engineering Ltd.",
-      "symbol": "APRAMEYA",
-      "sector": "Healthcare",
+      "name": "Ashwini Container Movers Ltd.",
+      "symbol": "ASHWINI",
+      "sector": "Services",
+      "weight": 0.14
+    },
+    {
+      "name": "AVATAR Industries Ltd.",
+      "symbol": "AVATAR",
+      "sector": "Automobile and Auto Components",
       "weight": 0.14
     },
     {
@@ -1142,39 +1142,33 @@
       "weight": 0.14
     },
     {
-      "name": "BEACON TRUSTEESHIP Ltd.",
-      "symbol": "BEACON",
-      "sector": "Financial Services",
+      "name": "Bhadora Industries Ltd.",
+      "symbol": "BHADORA",
+      "sector": "Capital Goods",
       "weight": 0.14
     },
     {
-      "name": "Chavda Infra Ltd.",
-      "symbol": "CHAVDA",
-      "sector": "Construction",
+      "name": "Brandman Retail Ltd.",
+      "symbol": "BRANDMAN",
+      "sector": "Consumer Durables",
       "weight": 0.14
     },
     {
-      "name": "Dhara Rail Projects Ltd.",
-      "symbol": "DHARARAIL",
-      "sector": "Services",
+      "name": "Chaman Metallics Ltd.",
+      "symbol": "CMNL",
+      "sector": "Metals & Mining",
       "weight": 0.14
     },
     {
-      "name": "EMA Partners India Ltd.",
-      "symbol": "EMAPARTNER",
-      "sector": "Services",
+      "name": "Emerald Tyre Manufacturers Ltd.",
+      "symbol": "ETML",
+      "sector": "Automobile and Auto Components",
       "weight": 0.14
     },
     {
-      "name": "Flywings Simulator Training Centre Ltd.",
-      "symbol": "FWSTC",
-      "sector": "Consumer Services",
-      "weight": 0.14
-    },
-    {
-      "name": "Giriraj Civil Developers Ltd.",
-      "symbol": "GIRIRAJ",
-      "sector": "Construction",
+      "name": "Fascinate Textiles Ltd.",
+      "symbol": "FASCINATE",
+      "sector": "Textiles",
       "weight": 0.14
     },
     {
@@ -1184,177 +1178,87 @@
       "weight": 0.14
     },
     {
-      "name": "Positron Energy Ltd.",
-      "symbol": "POSITRON",
-      "sector": "Services",
-      "weight": 0.14
-    },
-    {
-      "name": "Shri Techtex Ltd.",
-      "symbol": "SHRITECH",
-      "sector": "Capital Goods",
-      "weight": 0.14
-    },
-    {
-      "name": "Speb Adhesives Ltd.",
-      "symbol": "SPEB",
-      "sector": "Chemicals",
-      "weight": 0.14
-    },
-    {
-      "name": "Urban Enviro Waste Management Ltd.",
-      "symbol": "URBAN",
-      "sector": "Utilities",
-      "weight": 0.14
-    },
-    {
-      "name": "AVATAR Industries Ltd.",
-      "symbol": "AVATAR",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.13
-    },
-    {
-      "name": "Bhadora Industries Ltd.",
-      "symbol": "BHADORA",
-      "sector": "Capital Goods",
-      "weight": 0.13
-    },
-    {
-      "name": "Eleganz Interiors Ltd.",
-      "symbol": "ELGNZ",
-      "sector": "Services",
-      "weight": 0.13
-    },
-    {
-      "name": "IBL Finance Ltd.",
-      "symbol": "IBLFL",
-      "sector": "Financial Services",
-      "weight": 0.13
-    },
-    {
       "name": "Interiors & More Ltd.",
       "symbol": "INM",
       "sector": "Consumer Durables",
-      "weight": 0.13
+      "weight": 0.14
     },
     {
-      "name": "Nephro Care India Ltd.",
-      "symbol": "NEPHROCARE",
-      "sector": "Healthcare",
-      "weight": 0.13
+      "name": "On Door Concepts Ltd.",
+      "symbol": "ONDOOR",
+      "sector": "Consumer Services",
+      "weight": 0.14
     },
     {
-      "name": "NIKITA GREENTECH RECYCLING Ltd.",
-      "symbol": "NIKITA",
-      "sector": "Forest Materials",
-      "weight": 0.13
-    },
-    {
-      "name": "Pramara Promotions Ltd.",
-      "symbol": "PRAMARA",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.13
-    },
-    {
-      "name": "Rajputana Biodiesel Ltd.",
-      "symbol": "RAJPUTANA",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.13
-    },
-    {
-      "name": "REXPIPES",
-      "symbol": "REXPIPES",
-      "sector": "Capital Goods",
-      "weight": 0.13
-    },
-    {
-      "name": "Rox Hi-Tech Ltd.",
-      "symbol": "ROXHITECH",
-      "sector": "Information Technology",
-      "weight": 0.13
-    },
-    {
-      "name": "Sadhav Shipping Ltd.",
-      "symbol": "SADHAV",
-      "sector": "Services",
-      "weight": 0.13
-    },
-    {
-      "name": "Shivashrit Foods Ltd.",
-      "symbol": "SHIVASHRIT",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.13
-    },
-    {
-      "name": "Trident Techlabs Ltd.",
-      "symbol": "TECHLABS",
-      "sector": "Information Technology",
-      "weight": 0.13
-    },
-    {
-      "name": "Amba Auto Sales and Services Ltd.",
-      "symbol": "AMBAAUTO",
+      "name": "Pritika Engineering Components Ltd.",
+      "symbol": "PRITIKA",
       "sector": "Automobile and Auto Components",
-      "weight": 0.12
+      "weight": 0.14
     },
     {
-      "name": "Canarys Automations Ltd.",
-      "symbol": "CANARYS",
-      "sector": "Information Technology",
-      "weight": 0.12
-    },
-    {
-      "name": "Clear Secured Services Ltd.",
-      "symbol": "CSSL",
-      "sector": "Services",
-      "weight": 0.12
-    },
-    {
-      "name": "Finbud Financial Services Ltd.",
-      "symbol": "FINBUD",
-      "sector": "Financial Services",
-      "weight": 0.12
-    },
-    {
-      "name": "Holmarc Opto-Mechatronics Ltd.",
-      "symbol": "HOLMARC",
+      "name": "SpectraA Technology Solutions Ltd.",
+      "symbol": "SPECTRAA",
       "sector": "Capital Goods",
-      "weight": 0.12
+      "weight": 0.14
     },
     {
-      "name": "Indian Phosphate Ltd.",
-      "symbol": "IPHL",
-      "sector": "Chemicals",
-      "weight": 0.12
-    },
-    {
-      "name": "Integrated Personnel Services Ltd.",
-      "symbol": "IPSL",
-      "sector": "Services",
-      "weight": 0.12
-    },
-    {
-      "name": "Ken Enterprises Ltd.",
-      "symbol": "KEN",
+      "name": "C P S Shapers Ltd.",
+      "symbol": "CPS",
       "sector": "Textiles",
-      "weight": 0.12
+      "weight": 0.13
     },
     {
       "name": "Vaidya Sane Ayurved Laboratories Ltd.",
       "symbol": "MADHAVBAUG",
       "sector": "Healthcare",
+      "weight": 0.13
+    },
+    {
+      "name": "Positron Energy Ltd.",
+      "symbol": "POSITRON",
+      "sector": "Services",
+      "weight": 0.13
+    },
+    {
+      "name": "Urban Enviro Waste Management Ltd.",
+      "symbol": "URBAN",
+      "sector": "Utilities",
+      "weight": 0.13
+    },
+    {
+      "name": "BEACON TRUSTEESHIP Ltd.",
+      "symbol": "BEACON",
+      "sector": "Financial Services",
       "weight": 0.12
     },
     {
-      "name": "Master Components Ltd.",
-      "symbol": "MASTER",
-      "sector": "Capital Goods",
+      "name": "Bio Medica Laboratories Ltd.",
+      "symbol": "BMLL",
+      "sector": "Healthcare",
       "weight": 0.12
     },
     {
-      "name": "Munish Forge Ltd.",
-      "symbol": "MUNISH",
-      "sector": "Capital Goods",
+      "name": "EPW India Ltd.",
+      "symbol": "EPWINDIA",
+      "sector": "Information Technology",
+      "weight": 0.12
+    },
+    {
+      "name": "IBL Finance Ltd.",
+      "symbol": "IBLFL",
+      "sector": "Financial Services",
+      "weight": 0.12
+    },
+    {
+      "name": "Jainik Power Cables Ltd.",
+      "symbol": "JAINIK",
+      "sector": "Metals & Mining",
+      "weight": 0.12
+    },
+    {
+      "name": "Marc Technocrats Ltd.",
+      "symbol": "MARC",
+      "sector": "Services",
       "weight": 0.12
     },
     {
@@ -1364,69 +1268,51 @@
       "weight": 0.12
     },
     {
-      "name": "P. E. Analytics Ltd.",
-      "symbol": "PROPEQUITY",
-      "sector": "Realty",
+      "name": "Pratham EPC Projects Ltd.",
+      "symbol": "PRATHAM",
+      "sector": "Construction",
       "weight": 0.12
     },
     {
-      "name": "Quest Laboratories Ltd.",
-      "symbol": "QUESTLAB",
+      "name": "Pro FX Tech Ltd.",
+      "symbol": "PROFX",
+      "sector": "Consumer Durables",
+      "weight": 0.12
+    },
+    {
+      "name": "Shivashrit Foods Ltd.",
+      "symbol": "SHIVASHRIT",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.12
+    },
+    {
+      "name": "Smarten Power Systems Ltd.",
+      "symbol": "SMARTEN",
+      "sector": "Capital Goods",
+      "weight": 0.12
+    },
+    {
+      "name": "Sunrest Lifescience Ltd.",
+      "symbol": "SUNREST",
       "sector": "Healthcare",
       "weight": 0.12
     },
     {
-      "name": "Rapid Fleet Management Services Ltd.",
-      "symbol": "RAPIDFLEET",
-      "sector": "Services",
-      "weight": 0.12
-    },
-    {
-      "name": "Sahaj Solar Ltd.",
-      "symbol": "SAHAJSOLAR",
-      "sector": "Capital Goods",
-      "weight": 0.12
-    },
-    {
-      "name": "Sawaliya Food Products Ltd.",
-      "symbol": "SAWALIYA",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.12
-    },
-    {
-      "name": "S D Retail Ltd.",
-      "symbol": "SDREAMS",
-      "sector": "Textiles",
-      "weight": 0.12
-    },
-    {
-      "name": "TBI Corn Ltd.",
-      "symbol": "TBI",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.12
-    },
-    {
-      "name": "Aaradhya Disposal Industries Ltd.",
-      "symbol": "AARADHYA",
-      "sector": "Forest Materials",
+      "name": "Aprameya Engineering Ltd.",
+      "symbol": "APRAMEYA",
+      "sector": "Healthcare",
       "weight": 0.11
     },
     {
-      "name": "ASCOM",
-      "symbol": "ASCOM",
-      "sector": "Financial Services",
+      "name": "Bench Mark Infotech Services Ltd.",
+      "symbol": "BMISL",
+      "sector": "Information Technology",
       "weight": 0.11
     },
     {
-      "name": "Avi Ansh Textile Ltd.",
-      "symbol": "AVIANSH",
-      "sector": "Textiles",
-      "weight": 0.11
-    },
-    {
-      "name": "Barflex Polyfilms Ltd.",
-      "symbol": "BARFLEX",
-      "sector": "Capital Goods",
+      "name": "Canarys Automations Ltd.",
+      "symbol": "CANARYS",
+      "sector": "Information Technology",
       "weight": 0.11
     },
     {
@@ -1442,51 +1328,75 @@
       "weight": 0.11
     },
     {
-      "name": "HVAX Technologies Ltd.",
-      "symbol": "HVAX",
+      "name": "Divine Hira Jewellers Ltd.",
+      "symbol": "DIVINEHIRA",
+      "sector": "Consumer Durables",
+      "weight": 0.11
+    },
+    {
+      "name": "Eleganz Interiors Ltd.",
+      "symbol": "ELGNZ",
+      "sector": "Services",
+      "weight": 0.11
+    },
+    {
+      "name": "Giriraj Civil Developers Ltd.",
+      "symbol": "GIRIRAJ",
       "sector": "Construction",
       "weight": 0.11
     },
     {
-      "name": "IC Electricals Company Ltd.",
-      "symbol": "ICELCO",
+      "name": "Green Asia Impex Ltd.",
+      "symbol": "GREENASIA",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.11
+    },
+    {
+      "name": "Integrated Personnel Services Ltd.",
+      "symbol": "IPSL",
+      "sector": "Services",
+      "weight": 0.11
+    },
+    {
+      "name": "Nephro Care India Ltd.",
+      "symbol": "NEPHROCARE",
+      "sector": "Healthcare",
+      "weight": 0.11
+    },
+    {
+      "name": "Rajputana Biodiesel Ltd.",
+      "symbol": "RAJPUTANA",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 0.11
+    },
+    {
+      "name": "Rapid Fleet Management Services Ltd.",
+      "symbol": "RAPIDFLEET",
+      "sector": "Services",
+      "weight": 0.11
+    },
+    {
+      "name": "Ramdevbaba Solvent Ltd.",
+      "symbol": "RBS",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.11
+    },
+    {
+      "name": "Sadhav Shipping Ltd.",
+      "symbol": "SADHAV",
+      "sector": "Services",
+      "weight": 0.11
+    },
+    {
+      "name": "Sahaj Solar Ltd.",
+      "symbol": "SAHAJSOLAR",
       "sector": "Capital Goods",
       "weight": 0.11
     },
     {
-      "name": "Jay Bee Laminations Ltd.",
-      "symbol": "JAYBEE",
-      "sector": "Capital Goods",
-      "weight": 0.11
-    },
-    {
-      "name": "Neochem Bio Solutions Ltd.",
-      "symbol": "NEOCHEM",
-      "sector": "Chemicals",
-      "weight": 0.11
-    },
-    {
-      "name": "N R Vandana Tex Industries Ltd.",
-      "symbol": "NRVANDANA",
+      "name": "S D Retail Ltd.",
+      "symbol": "SDREAMS",
       "sector": "Textiles",
-      "weight": 0.11
-    },
-    {
-      "name": "Royal Arc Electrodes Ltd.",
-      "symbol": "ROYALARC",
-      "sector": "Capital Goods",
-      "weight": 0.11
-    },
-    {
-      "name": "Rama Telecom Ltd.",
-      "symbol": "RTL",
-      "sector": "Telecommunication",
-      "weight": 0.11
-    },
-    {
-      "name": "Sharp Chucks and Machines Ltd.",
-      "symbol": "SCML",
-      "sector": "Capital Goods",
       "weight": 0.11
     },
     {
@@ -1496,33 +1406,81 @@
       "weight": 0.11
     },
     {
-      "name": "Tunwal E-Motors Ltd.",
-      "symbol": "TUNWAL",
+      "name": "Speb Adhesives Ltd.",
+      "symbol": "SPEB",
+      "sector": "Chemicals",
+      "weight": 0.11
+    },
+    {
+      "name": "Sumax Engineering Ltd.",
+      "symbol": "SUMAX",
       "sector": "Automobile and Auto Components",
       "weight": 0.11
     },
     {
-      "name": "Value 360 Communications Ltd.",
-      "symbol": "VALUE360",
-      "sector": "Media Entertainment & Publication",
+      "name": "Wol 3D India Ltd.",
+      "symbol": "WOL3D",
+      "sector": "Capital Goods",
       "weight": 0.11
     },
     {
-      "name": "Vijaypd Ceutical Ltd.",
-      "symbol": "VIJAYPD",
+      "name": "Womancart Ltd.",
+      "symbol": "WOMANCART",
       "sector": "Consumer Services",
       "weight": 0.11
     },
     {
-      "name": "Cash Ur Drive Marketing Ltd.",
-      "symbol": "CUDML",
-      "sector": "Media Entertainment & Publication",
+      "name": "Aaradhya Disposal Industries Ltd.",
+      "symbol": "AARADHYA",
+      "sector": "Forest Materials",
       "weight": 0.1
     },
     {
-      "name": "Goldkart Jewels Ltd.",
-      "symbol": "GOLDKART",
-      "sector": "Consumer Durables",
+      "name": "Amba Auto Sales and Services Ltd.",
+      "symbol": "AMBAAUTO",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.1
+    },
+    {
+      "name": "Arabian Petroleum Ltd.",
+      "symbol": "ARABIAN",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 0.1
+    },
+    {
+      "name": "Avi Ansh Textile Ltd.",
+      "symbol": "AVIANSH",
+      "sector": "Textiles",
+      "weight": 0.1
+    },
+    {
+      "name": "Barflex Polyfilms Ltd.",
+      "symbol": "BARFLEX",
+      "sector": "Capital Goods",
+      "weight": 0.1
+    },
+    {
+      "name": "Coreintegra Consulting Services Ltd.",
+      "symbol": "COREIN",
+      "sector": "Services",
+      "weight": 0.1
+    },
+    {
+      "name": "Dhara Rail Projects Ltd.",
+      "symbol": "DHARARAIL",
+      "sector": "Services",
+      "weight": 0.1
+    },
+    {
+      "name": "Dynamic Services & Security Ltd.",
+      "symbol": "DYNAMIC",
+      "sector": "Services",
+      "weight": 0.1
+    },
+    {
+      "name": "Finbud Financial Services Ltd.",
+      "symbol": "FINBUD",
+      "sector": "Financial Services",
       "weight": 0.1
     },
     {
@@ -1532,21 +1490,45 @@
       "weight": 0.1
     },
     {
-      "name": "Greenchef Appliances Ltd.",
-      "symbol": "GREENCHEF",
-      "sector": "Consumer Durables",
-      "weight": 0.1
-    },
-    {
-      "name": "Lead Reclaim And Rubber Products Ltd.",
-      "symbol": "LRRPL",
+      "name": "Holmarc Opto-Mechatronics Ltd.",
+      "symbol": "HOLMARC",
       "sector": "Capital Goods",
       "weight": 0.1
     },
     {
-      "name": "Mason Infratech Ltd.",
-      "symbol": "MASON",
-      "sector": "Realty",
+      "name": "Indian Phosphate Ltd.",
+      "symbol": "IPHL",
+      "sector": "Chemicals",
+      "weight": 0.1
+    },
+    {
+      "name": "Madhur Knit Crafts Ltd.",
+      "symbol": "MADHURKNIT",
+      "sector": "Textiles",
+      "weight": 0.1
+    },
+    {
+      "name": "Munish Forge Ltd.",
+      "symbol": "MUNISH",
+      "sector": "Capital Goods",
+      "weight": 0.1
+    },
+    {
+      "name": "Neochem Bio Solutions Ltd.",
+      "symbol": "NEOCHEM",
+      "sector": "Chemicals",
+      "weight": 0.1
+    },
+    {
+      "name": "Pramodini Medicare Ltd.",
+      "symbol": "PRAMODINI",
+      "sector": "Healthcare",
+      "weight": 0.1
+    },
+    {
+      "name": "Quest Laboratories Ltd.",
+      "symbol": "QUESTLAB",
+      "sector": "Healthcare",
       "weight": 0.1
     },
     {
@@ -1556,57 +1538,93 @@
       "weight": 0.1
     },
     {
-      "name": "Rockingdeals Circular Economy Ltd.",
-      "symbol": "ROCKINGDCE",
-      "sector": "Services",
+      "name": "Rajgor Castor Derivatives Ltd.",
+      "symbol": "RCDL",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.1
     },
     {
-      "name": "Shree OSFM E-Mobility Ltd.",
-      "symbol": "SHREEOSFM",
-      "sector": "Services",
+      "name": "Rox Hi-Tech Ltd.",
+      "symbol": "ROXHITECH",
+      "sector": "Information Technology",
       "weight": 0.1
     },
     {
-      "name": "Shubhshree Biofuels Energy Ltd.",
-      "symbol": "SHUBHSHREE",
+      "name": "Royal Arc Electrodes Ltd.",
+      "symbol": "ROYALARC",
       "sector": "Capital Goods",
       "weight": 0.1
     },
     {
-      "name": "Smarten Power Systems Ltd.",
-      "symbol": "SMARTEN",
+      "name": "Rama Telecom Ltd.",
+      "symbol": "RTL",
+      "sector": "Telecommunication",
+      "weight": 0.1
+    },
+    {
+      "name": "Shri Techtex Ltd.",
+      "symbol": "SHRITECH",
       "sector": "Capital Goods",
       "weight": 0.1
     },
     {
-      "name": "Sotac Pharmaceuticals Ltd.",
-      "symbol": "SOTAC",
-      "sector": "Healthcare",
+      "name": "TBI Corn Ltd.",
+      "symbol": "TBI",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.1
     },
     {
-      "name": "Aesthetik Engineers Ltd.",
-      "symbol": "AESTHETIK",
+      "name": "Ushanti Colour Chem Ltd.",
+      "symbol": "UCL",
+      "sector": "Chemicals",
+      "weight": 0.1
+    },
+    {
+      "name": "Value 360 Communications Ltd.",
+      "symbol": "VALUE360",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.1
+    },
+    {
+      "name": "Viaz Tyres Ltd.",
+      "symbol": "VIAZ",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.1
+    },
+    {
+      "name": "Axiom Gas Engineering Ltd.",
+      "symbol": "AXIOMGAS",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 0.09
+    },
+    {
+      "name": "Exim Routes Ltd.",
+      "symbol": "EXIMROUTES",
+      "sector": "Forest Materials",
+      "weight": 0.09
+    },
+    {
+      "name": "Flywings Simulator Training Centre Ltd.",
+      "symbol": "FWSTC",
+      "sector": "Consumer Services",
+      "weight": 0.09
+    },
+    {
+      "name": "Goldkart Jewels Ltd.",
+      "symbol": "GOLDKART",
+      "sector": "Consumer Durables",
+      "weight": 0.09
+    },
+    {
+      "name": "HVAX Technologies Ltd.",
+      "symbol": "HVAX",
       "sector": "Construction",
       "weight": 0.09
     },
     {
-      "name": "Brace Port Logistics Ltd.",
-      "symbol": "BRACEPORT",
-      "sector": "Services",
-      "weight": 0.09
-    },
-    {
-      "name": "Eppeltone Engineers Ltd.",
-      "symbol": "EEPL",
-      "sector": "Capital Goods",
-      "weight": 0.09
-    },
-    {
-      "name": "Esprit Stones Ltd.",
-      "symbol": "ESPRIT",
-      "sector": "Consumer Durables",
+      "name": "KCK INDUSTRIES Ltd.",
+      "symbol": "KCK",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.09
     },
     {
@@ -1616,21 +1634,27 @@
       "weight": 0.09
     },
     {
-      "name": "Marvel Decor Ltd.",
-      "symbol": "MDL",
-      "sector": "Consumer Durables",
+      "name": "N R Vandana Tex Industries Ltd.",
+      "symbol": "NRVANDANA",
+      "sector": "Textiles",
       "weight": 0.09
     },
     {
-      "name": "Rajgor Castor Derivatives Ltd.",
-      "symbol": "RCDL",
-      "sector": "Fast Moving Consumer Goods",
+      "name": "P S Raj Steels Ltd.",
+      "symbol": "PSRAJ",
+      "sector": "Capital Goods",
       "weight": 0.09
     },
     {
-      "name": "Shigan Quantum Technologies Ltd.",
-      "symbol": "SHIGAN",
-      "sector": "Automobile and Auto Components",
+      "name": "RBM Infracon Ltd.",
+      "symbol": "RBMINFRA",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 0.09
+    },
+    {
+      "name": "Shree OSFM E-Mobility Ltd.",
+      "symbol": "SHREEOSFM",
+      "sector": "Services",
       "weight": 0.09
     },
     {
@@ -1640,75 +1664,87 @@
       "weight": 0.09
     },
     {
-      "name": "Viaz Tyres Ltd.",
-      "symbol": "VIAZ",
+      "name": "Sotac Pharmaceuticals Ltd.",
+      "symbol": "SOTAC",
+      "sector": "Healthcare",
+      "weight": 0.09
+    },
+    {
+      "name": "Trident Techlabs Ltd.",
+      "symbol": "TECHLABS",
+      "sector": "Information Technology",
+      "weight": 0.09
+    },
+    {
+      "name": "Tunwal E-Motors Ltd.",
+      "symbol": "TUNWAL",
       "sector": "Automobile and Auto Components",
       "weight": 0.09
     },
     {
-      "name": "Wol 3D India Ltd.",
-      "symbol": "WOL3D",
-      "sector": "Capital Goods",
+      "name": "Vijaypd Ceutical Ltd.",
+      "symbol": "VIJAYPD",
+      "sector": "Consumer Services",
       "weight": 0.09
     },
     {
-      "name": "Aeron Composite Ltd.",
-      "symbol": "AERON",
-      "sector": "Capital Goods",
-      "weight": 0.08
+      "name": "Yaap Digital Ltd.",
+      "symbol": "YAAP",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.09
     },
     {
-      "name": "Ameya Precision Engineers Ltd.",
-      "symbol": "AMEYA",
-      "sector": "Capital Goods",
-      "weight": 0.08
-    },
-    {
-      "name": "Arabian Petroleum Ltd.",
-      "symbol": "ARABIAN",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.08
-    },
-    {
-      "name": "Curis Lifesciences Ltd.",
-      "symbol": "CURIS",
-      "sector": "Healthcare",
-      "weight": 0.08
-    },
-    {
-      "name": "Enfuse Solutions Ltd.",
-      "symbol": "ENFUSE",
-      "sector": "Information Technology",
-      "weight": 0.08
-    },
-    {
-      "name": "Enser Communications Ltd.",
-      "symbol": "ENSER",
-      "sector": "Information Technology",
-      "weight": 0.08
-    },
-    {
-      "name": "Exim Routes Ltd.",
-      "symbol": "EXIMROUTES",
-      "sector": "Forest Materials",
-      "weight": 0.08
-    },
-    {
-      "name": "Fonebox Retail Ltd.",
-      "symbol": "FONEBOX",
+      "name": "Acetech E-Commerce Ltd.",
+      "symbol": "ACETEC",
       "sector": "Consumer Services",
       "weight": 0.08
     },
     {
-      "name": "Jeyyam Global Foods Ltd.",
-      "symbol": "JEYYAM",
-      "sector": "Fast Moving Consumer Goods",
+      "name": "Aesthetik Engineers Ltd.",
+      "symbol": "AESTHETIK",
+      "sector": "Construction",
       "weight": 0.08
     },
     {
-      "name": "Kay Cee Energy & Infra Ltd.",
-      "symbol": "KCEIL",
+      "name": "Avience Biomedicals Ltd.",
+      "symbol": "AVIENCE",
+      "sector": "Healthcare",
+      "weight": 0.08
+    },
+    {
+      "name": "Clear Secured Services Ltd.",
+      "symbol": "CSSL",
+      "sector": "Services",
+      "weight": 0.08
+    },
+    {
+      "name": "Greenchef Appliances Ltd.",
+      "symbol": "GREENCHEF",
+      "sector": "Consumer Durables",
+      "weight": 0.08
+    },
+    {
+      "name": "IC Electricals Company Ltd.",
+      "symbol": "ICELCO",
       "sector": "Capital Goods",
+      "weight": 0.08
+    },
+    {
+      "name": "Jay Bee Laminations Ltd.",
+      "symbol": "JAYBEE",
+      "sector": "Capital Goods",
+      "weight": 0.08
+    },
+    {
+      "name": "Mangalam Alloys Ltd.",
+      "symbol": "MAL",
+      "sector": "Capital Goods",
+      "weight": 0.08
+    },
+    {
+      "name": "Marvel Decor Ltd.",
+      "symbol": "MDL",
+      "sector": "Consumer Durables",
       "weight": 0.08
     },
     {
@@ -1718,9 +1754,9 @@
       "weight": 0.08
     },
     {
-      "name": "Paramatrix Technologies Ltd.",
-      "symbol": "PARAMATRIX",
-      "sector": "Information Technology",
+      "name": "Onyx Biotec Ltd.",
+      "symbol": "ONYX",
+      "sector": "Healthcare",
       "weight": 0.08
     },
     {
@@ -1730,51 +1766,27 @@
       "weight": 0.08
     },
     {
-      "name": "Presstonic Engineering Ltd.",
-      "symbol": "PRESSTONIC",
+      "name": "Renol Polychem Ltd.",
+      "symbol": "RNPL",
+      "sector": "Chemicals",
+      "weight": 0.08
+    },
+    {
+      "name": "Rockingdeals Circular Economy Ltd.",
+      "symbol": "ROCKINGDCE",
+      "sector": "Services",
+      "weight": 0.08
+    },
+    {
+      "name": "Sharp Chucks and Machines Ltd.",
+      "symbol": "SCML",
       "sector": "Capital Goods",
       "weight": 0.08
     },
     {
-      "name": "Pro FX Tech Ltd.",
-      "symbol": "PROFX",
-      "sector": "Consumer Durables",
-      "weight": 0.08
-    },
-    {
-      "name": "Purv Flexipack Ltd.",
-      "symbol": "PURVFLEXI",
+      "name": "Vedant Poly Fabs Ltd.",
+      "symbol": "VPFL",
       "sector": "Capital Goods",
-      "weight": 0.08
-    },
-    {
-      "name": "Sunrest Lifescience Ltd.",
-      "symbol": "SUNREST",
-      "sector": "Healthcare",
-      "weight": 0.08
-    },
-    {
-      "name": "Teja Engineering Industries Ltd.",
-      "symbol": "TEJA",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.08
-    },
-    {
-      "name": "Visdem Technosys Ltd.",
-      "symbol": "VISDEM",
-      "sector": "Consumer Durables",
-      "weight": 0.08
-    },
-    {
-      "name": "Winsol Engineers Ltd.",
-      "symbol": "WINSOL",
-      "sector": "Construction",
-      "weight": 0.08
-    },
-    {
-      "name": "Yaap Digital Ltd.",
-      "symbol": "YAAP",
-      "sector": "Media Entertainment & Publication",
       "weight": 0.08
     },
     {
@@ -1784,21 +1796,21 @@
       "weight": 0.08
     },
     {
-      "name": "Aluwind Infra-Tech Ltd.",
-      "symbol": "ALUWIND",
+      "name": "Aeron Composite Ltd.",
+      "symbol": "AERON",
       "sector": "Capital Goods",
       "weight": 0.07
     },
     {
-      "name": "GRILL SPLENDOUR SERVICES Ltd.",
-      "symbol": "BIRDYS",
-      "sector": "Consumer Services",
+      "name": "Brace Port Logistics Ltd.",
+      "symbol": "BRACEPORT",
+      "sector": "Services",
       "weight": 0.07
     },
     {
-      "name": "DCG Cables & Wires Ltd.",
-      "symbol": "DCG",
-      "sector": "Capital Goods",
+      "name": "Curis Lifesciences Ltd.",
+      "symbol": "CURIS",
+      "sector": "Healthcare",
       "weight": 0.07
     },
     {
@@ -1808,9 +1820,9 @@
       "weight": 0.07
     },
     {
-      "name": "Energy Mission Machineries (India) Ltd.",
-      "symbol": "EMMIL",
-      "sector": "Capital Goods",
+      "name": "Enfuse Solutions Ltd.",
+      "symbol": "ENFUSE",
+      "sector": "Information Technology",
       "weight": 0.07
     },
     {
@@ -1820,15 +1832,9 @@
       "weight": 0.07
     },
     {
-      "name": "Excellent Wires and Packaging Ltd.",
-      "symbol": "EXCELLENT",
-      "sector": "Capital Goods",
-      "weight": 0.07
-    },
-    {
-      "name": "Forge Auto International Ltd.",
-      "symbol": "FORGEAUTO",
-      "sector": "Automobile and Auto Components",
+      "name": "Fonebox Retail Ltd.",
+      "symbol": "FONEBOX",
+      "sector": "Consumer Services",
       "weight": 0.07
     },
     {
@@ -1838,21 +1844,39 @@
       "weight": 0.07
     },
     {
-      "name": "Jayesh Logistics Ltd.",
-      "symbol": "JAYESH",
-      "sector": "Services",
-      "weight": 0.07
-    },
-    {
-      "name": "Kandarp Digi Smart BPO Ltd.",
-      "symbol": "KANDARP",
-      "sector": "Services",
-      "weight": 0.07
-    },
-    {
-      "name": "Mangalam Alloys Ltd.",
-      "symbol": "MAL",
+      "name": "HGS (India) Ltd.",
+      "symbol": "HGSINDIALT",
       "sector": "Capital Goods",
+      "weight": 0.07
+    },
+    {
+      "name": "Invicta Diagnostic Ltd.",
+      "symbol": "INVICTA",
+      "sector": "Healthcare",
+      "weight": 0.07
+    },
+    {
+      "name": "Jeyyam Global Foods Ltd.",
+      "symbol": "JEYYAM",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.07
+    },
+    {
+      "name": "Kay Cee Energy & Infra Ltd.",
+      "symbol": "KCEIL",
+      "sector": "Capital Goods",
+      "weight": 0.07
+    },
+    {
+      "name": "Lamosaic India Ltd.",
+      "symbol": "LAMOSAIC",
+      "sector": "Consumer Durables",
+      "weight": 0.07
+    },
+    {
+      "name": "MILTON INDUSTRIES LTD.",
+      "symbol": "MILTON",
+      "sector": "Consumer Durables",
       "weight": 0.07
     },
     {
@@ -1868,9 +1892,21 @@
       "weight": 0.07
     },
     {
-      "name": "Owais Metal and Mineral Processing Ltd.",
-      "symbol": "OWAIS",
-      "sector": "Metals & Mining",
+      "name": "Pooja Logistics Ltd.",
+      "symbol": "POOJALOGIS",
+      "sector": "Services",
+      "weight": 0.07
+    },
+    {
+      "name": "Qualiance International Ltd.",
+      "symbol": "QUALIANCE",
+      "sector": "Textiles",
+      "weight": 0.07
+    },
+    {
+      "name": "Sattva Engineering Construction Ltd.",
+      "symbol": "SATTVAENGG",
+      "sector": "Utilities",
       "weight": 0.07
     },
     {
@@ -1880,45 +1916,33 @@
       "weight": 0.07
     },
     {
-      "name": "Sheel Biotech Ltd.",
-      "symbol": "SHEEL",
-      "sector": "Services",
+      "name": "Shigan Quantum Technologies Ltd.",
+      "symbol": "SHIGAN",
+      "sector": "Automobile and Auto Components",
       "weight": 0.07
     },
     {
-      "name": "Shyam Dhani Industries Ltd.",
-      "symbol": "SHYAMDHANI",
-      "sector": "Fast Moving Consumer Goods",
+      "name": "Shubhshree Biofuels Energy Ltd.",
+      "symbol": "SHUBHSHREE",
+      "sector": "Utilities",
       "weight": 0.07
     },
     {
-      "name": "Shivalic Power Control Ltd.",
-      "symbol": "SPCL",
-      "sector": "Capital Goods",
+      "name": "Teja Engineering Industries Ltd.",
+      "symbol": "TEJA",
+      "sector": "Oil Gas & Consumable Fuels",
       "weight": 0.07
     },
     {
-      "name": "Srivasavi Adhesive Tapes Ltd.",
-      "symbol": "SRIVASAVI",
-      "sector": "Capital Goods",
+      "name": "Veekayem Fashion and Apparels Ltd.",
+      "symbol": "VEEKAYEM",
+      "sector": "Textiles",
       "weight": 0.07
     },
     {
-      "name": "Sylvan Plyboard (India) Ltd.",
-      "symbol": "SYLVANPLY",
-      "sector": "Consumer Durables",
-      "weight": 0.07
-    },
-    {
-      "name": "VILIN BIO MED Ltd.",
-      "symbol": "VILINBIO",
-      "sector": "Healthcare",
-      "weight": 0.07
-    },
-    {
-      "name": "Womancart Ltd.",
-      "symbol": "WOMANCART",
-      "sector": "Consumer Services",
+      "name": "Winsol Engineers Ltd.",
+      "symbol": "WINSOL",
+      "sector": "Construction",
       "weight": 0.07
     },
     {
@@ -1928,9 +1952,15 @@
       "weight": 0.06
     },
     {
-      "name": "Accord Synergy Ltd.",
-      "symbol": "ACCORD",
-      "sector": "Telecommunication",
+      "name": "Aluwind Infra-Tech Ltd.",
+      "symbol": "ALUWIND",
+      "sector": "Capital Goods",
+      "weight": 0.06
+    },
+    {
+      "name": "Ameya Precision Engineers Ltd.",
+      "symbol": "AMEYA",
+      "sector": "Capital Goods",
       "weight": 0.06
     },
     {
@@ -1946,15 +1976,9 @@
       "weight": 0.06
     },
     {
-      "name": "Avience Biomedicals Ltd.",
-      "symbol": "AVIENCE",
-      "sector": "Healthcare",
-      "weight": 0.06
-    },
-    {
-      "name": "BEW Engineering Ltd.",
-      "symbol": "BEWLTD",
-      "sector": "Capital Goods",
+      "name": "GRILL SPLENDOUR SERVICES Ltd.",
+      "symbol": "BIRDYS",
+      "sector": "Consumer Services",
       "weight": 0.06
     },
     {
@@ -1964,15 +1988,9 @@
       "weight": 0.06
     },
     {
-      "name": "Classic Electrodes (India) Ltd.",
-      "symbol": "CLASSICEIL",
-      "sector": "Capital Goods",
-      "weight": 0.06
-    },
-    {
-      "name": "Delaplex Ltd.",
-      "symbol": "DELAPLEX",
-      "sector": "Information Technology",
+      "name": "Digikore Studios Ltd.",
+      "symbol": "DIGIKORE",
+      "sector": "Media Entertainment & Publication",
       "weight": 0.06
     },
     {
@@ -1982,57 +2000,75 @@
       "weight": 0.06
     },
     {
-      "name": "GSM Foils Ltd.",
-      "symbol": "GSMFOILS",
+      "name": "Energy Mission Machineries (India) Ltd.",
+      "symbol": "EMMIL",
       "sector": "Capital Goods",
       "weight": 0.06
     },
     {
-      "name": "Invicta Diagnostic Ltd.",
-      "symbol": "INVICTA",
-      "sector": "Healthcare",
-      "weight": 0.06
-    },
-    {
-      "name": "JFL Life Sciences Ltd.",
-      "symbol": "JFLLIFE",
-      "sector": "Healthcare",
-      "weight": 0.06
-    },
-    {
-      "name": "K2 Infragen Ltd.",
-      "symbol": "K2INFRA",
-      "sector": "Construction",
-      "weight": 0.06
-    },
-    {
-      "name": "Lakshya Powertech Ltd.",
-      "symbol": "LAKSHYA",
-      "sector": "Construction",
-      "weight": 0.06
-    },
-    {
-      "name": "Marushika Technology Ltd.",
-      "symbol": "MARUSHIKA",
-      "sector": "Information Technology",
-      "weight": 0.06
-    },
-    {
-      "name": "MILTON INDUSTRIES LTD.",
-      "symbol": "MILTON",
+      "name": "Esprit Stones Ltd.",
+      "symbol": "ESPRIT",
       "sector": "Consumer Durables",
       "weight": 0.06
     },
     {
-      "name": "Mobilise App Lab Ltd.",
-      "symbol": "MOBILISE",
+      "name": "Excellent Wires and Packaging Ltd.",
+      "symbol": "EXCELLENT",
+      "sector": "Capital Goods",
+      "weight": 0.06
+    },
+    {
+      "name": "Forge Auto International Ltd.",
+      "symbol": "FORGEAUTO",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.06
+    },
+    {
+      "name": "Himalayan Solar Ltd.",
+      "symbol": "HIMALAYAN",
+      "sector": "Capital Goods",
+      "weight": 0.06
+    },
+    {
+      "name": "Kandarp Digi Smart BPO Ltd.",
+      "symbol": "KANDARP",
+      "sector": "Services",
+      "weight": 0.06
+    },
+    {
+      "name": "Kheria Autocomp Ltd.",
+      "symbol": "KHERIAAUTO",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.06
+    },
+    {
+      "name": "Vaibhav Vyapaar Ltd.",
+      "symbol": "LOANFRONT",
+      "sector": "Financial Services",
+      "weight": 0.06
+    },
+    {
+      "name": "Lead Reclaim And Rubber Products Ltd.",
+      "symbol": "LRRPL",
+      "sector": "Capital Goods",
+      "weight": 0.06
+    },
+    {
+      "name": "Manas Polymers and Energies Ltd.",
+      "symbol": "MPEL",
+      "sector": "Capital Goods",
+      "weight": 0.06
+    },
+    {
+      "name": "Newjaisa Technologies Ltd.",
+      "symbol": "NEWJAISA",
       "sector": "Information Technology",
       "weight": 0.06
     },
     {
-      "name": "Onyx Biotec Ltd.",
-      "symbol": "ONYX",
-      "sector": "Healthcare",
+      "name": "Omfurn India Ltd.",
+      "symbol": "OMFURN",
+      "sector": "Consumer Durables",
       "weight": 0.06
     },
     {
@@ -2042,27 +2078,57 @@
       "weight": 0.06
     },
     {
-      "name": "Sattva Engineering Construction Ltd.",
-      "symbol": "SATTVAENGG",
-      "sector": "Utilities",
+      "name": "Presstonic Engineering Ltd.",
+      "symbol": "PRESSTONIC",
+      "sector": "Capital Goods",
       "weight": 0.06
     },
     {
-      "name": "Upsurge Seeds of Agriculture Ltd.",
-      "symbol": "USASEEDS",
+      "name": "Propshop Events and Exhibitions Ltd.",
+      "symbol": "PROPSHOP",
+      "sector": "Services",
+      "weight": 0.06
+    },
+    {
+      "name": "Purv Flexipack Ltd.",
+      "symbol": "PURVFLEXI",
+      "sector": "Capital Goods",
+      "weight": 0.06
+    },
+    {
+      "name": "Sheel Biotech Ltd.",
+      "symbol": "SHEEL",
+      "sector": "Services",
+      "weight": 0.06
+    },
+    {
+      "name": "Shyam Dhani Industries Ltd.",
+      "symbol": "SHYAMDHANI",
       "sector": "Fast Moving Consumer Goods",
       "weight": 0.06
     },
     {
-      "name": "Utkal Speciality Industries India Ltd.",
-      "symbol": "UTKAL",
-      "sector": "Forest Materials",
+      "name": "Shivalic Power Control Ltd.",
+      "symbol": "SPCL",
+      "sector": "Capital Goods",
       "weight": 0.06
     },
     {
-      "name": "Veekayem Fashion and Apparels Ltd.",
-      "symbol": "VEEKAYEM",
-      "sector": "Textiles",
+      "name": "Srivasavi Adhesive Tapes Ltd.",
+      "symbol": "SRIVASAVI",
+      "sector": "Capital Goods",
+      "weight": 0.06
+    },
+    {
+      "name": "Striders Impex Ltd.",
+      "symbol": "STRIDERS",
+      "sector": "Consumer Durables",
+      "weight": 0.06
+    },
+    {
+      "name": "Visdem Technosys Ltd.",
+      "symbol": "VISDEM",
+      "sector": "Consumer Durables",
       "weight": 0.06
     },
     {
@@ -2084,21 +2150,39 @@
       "weight": 0.05
     },
     {
-      "name": "Crayons Advertising Ltd.",
-      "symbol": "CRAYONS",
-      "sector": "Media Entertainment & Publication",
+      "name": "BEW Engineering Ltd.",
+      "symbol": "BEWLTD",
+      "sector": "Capital Goods",
       "weight": 0.05
     },
     {
-      "name": "Dhansa Labs Ltd.",
-      "symbol": "DHANSA",
-      "sector": "Chemicals",
+      "name": "Classic Electrodes (India) Ltd.",
+      "symbol": "CLASSICEIL",
+      "sector": "Capital Goods",
       "weight": 0.05
     },
     {
-      "name": "Falcon Technoprojects India Ltd.",
-      "symbol": "FALCONTECH",
-      "sector": "Services",
+      "name": "DCG Cables & Wires Ltd.",
+      "symbol": "DCG",
+      "sector": "Capital Goods",
+      "weight": 0.05
+    },
+    {
+      "name": "Delaplex Ltd.",
+      "symbol": "DELAPLEX",
+      "sector": "Information Technology",
+      "weight": 0.05
+    },
+    {
+      "name": "Enser Communications Ltd.",
+      "symbol": "ENSER",
+      "sector": "Information Technology",
+      "weight": 0.05
+    },
+    {
+      "name": "Ideal Technoplast Industries Ltd.",
+      "symbol": "IDEALTECHO",
+      "sector": "Capital Goods",
       "weight": 0.05
     },
     {
@@ -2108,57 +2192,45 @@
       "weight": 0.05
     },
     {
-      "name": "Jyoti Global Plast Ltd.",
-      "symbol": "JYOTIGLOBL",
-      "sector": "Capital Goods",
-      "weight": 0.05
-    },
-    {
-      "name": "Kaytex Fabrics Ltd.",
-      "symbol": "KAYTEX",
-      "sector": "Textiles",
-      "weight": 0.05
-    },
-    {
-      "name": "Maitreya Medicare Ltd.",
-      "symbol": "MAITREYA",
-      "sector": "Healthcare",
-      "weight": 0.05
-    },
-    {
-      "name": "Maxposure Ltd.",
-      "symbol": "MAXPOSURE",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.05
-    },
-    {
-      "name": "Moving Media Entertainment Ltd.",
-      "symbol": "MMEL",
+      "name": "Jayesh Logistics Ltd.",
+      "symbol": "JAYESH",
       "sector": "Services",
       "weight": 0.05
     },
     {
-      "name": "Manas Polymers and Energies Ltd.",
-      "symbol": "MPEL",
-      "sector": "Capital Goods",
+      "name": "JFL Life Sciences Ltd.",
+      "symbol": "JFLLIFE",
+      "sector": "Healthcare",
       "weight": 0.05
     },
     {
-      "name": "Newjaisa Technologies Ltd.",
-      "symbol": "NEWJAISA",
+      "name": "K2 Infragen Ltd.",
+      "symbol": "K2INFRA",
+      "sector": "Construction",
+      "weight": 0.05
+    },
+    {
+      "name": "Lakshya Powertech Ltd.",
+      "symbol": "LAKSHYA",
+      "sector": "Construction",
+      "weight": 0.05
+    },
+    {
+      "name": "Marushika Technology Ltd.",
+      "symbol": "MARUSHIKA",
       "sector": "Information Technology",
       "weight": 0.05
     },
     {
-      "name": "Omfurn India Ltd.",
-      "symbol": "OMFURN",
-      "sector": "Consumer Durables",
+      "name": "Mobilise App Lab Ltd.",
+      "symbol": "MOBILISE",
+      "sector": "Information Technology",
       "weight": 0.05
     },
     {
-      "name": "Paragon Fine and Speciality Chemical Ltd.",
-      "symbol": "PARAGON",
-      "sector": "Chemicals",
+      "name": "Paramatrix Technologies Ltd.",
+      "symbol": "PARAMATRIX",
+      "sector": "Information Technology",
       "weight": 0.05
     },
     {
@@ -2174,27 +2246,15 @@
       "weight": 0.05
     },
     {
-      "name": "Refractory Shapes Ltd.",
-      "symbol": "REFRACTORY",
-      "sector": "Capital Goods",
-      "weight": 0.05
-    },
-    {
       "name": "Rachana Infrastructure Ltd.",
       "symbol": "RILINFRA",
       "sector": "Construction",
       "weight": 0.05
     },
     {
-      "name": "Rulka Electricals Ltd.",
-      "symbol": "RULKA",
-      "sector": "Services",
-      "weight": 0.05
-    },
-    {
-      "name": "Sangani Hospitals Ltd.",
-      "symbol": "SANGANI",
-      "sector": "Healthcare",
+      "name": "R.K. Fashion Accessories Ltd.",
+      "symbol": "RKFAL",
+      "sector": "Consumer Durables",
       "weight": 0.05
     },
     {
@@ -2210,27 +2270,39 @@
       "weight": 0.05
     },
     {
+      "name": "Signoria Creation Ltd.",
+      "symbol": "SIGNORIA",
+      "sector": "Textiles",
+      "weight": 0.05
+    },
+    {
       "name": "Slone Infosystems Ltd.",
       "symbol": "SLONE",
       "sector": "Information Technology",
       "weight": 0.05
     },
     {
-      "name": "Striders Impex Ltd.",
-      "symbol": "STRIDERS",
+      "name": "Sylvan Plyboard (India) Ltd.",
+      "symbol": "SYLVANPLY",
       "sector": "Consumer Durables",
       "weight": 0.05
     },
     {
-      "name": "Suntech Infra Solutions Ltd.",
-      "symbol": "SUNTECH",
-      "sector": "Construction",
+      "name": "Upsurge Seeds of Agriculture Ltd.",
+      "symbol": "USASEEDS",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.05
     },
     {
-      "name": "V R Infraspace Ltd.",
-      "symbol": "VR",
-      "sector": "Realty",
+      "name": "Utkal Speciality Industries India Ltd.",
+      "symbol": "UTKAL",
+      "sector": "Forest Materials",
+      "weight": 0.05
+    },
+    {
+      "name": "VILIN BIO MED Ltd.",
+      "symbol": "VILINBIO",
+      "sector": "Healthcare",
       "weight": 0.05
     },
     {
@@ -2246,12 +2318,6 @@
       "weight": 0.04
     },
     {
-      "name": "Alcokraft Distilleries Ltd.",
-      "symbol": "ALCODIS",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.04
-    },
-    {
       "name": "Aditya Ultra Steel Ltd.",
       "symbol": "AUSL",
       "sector": "Capital Goods",
@@ -2260,12 +2326,6 @@
     {
       "name": "Bombay Metrics Supply Chain Ltd.",
       "symbol": "BMETRICS",
-      "sector": "Services",
-      "weight": 0.04
-    },
-    {
-      "name": "Bulkcorp International Ltd.",
-      "symbol": "BULKCORP",
       "sector": "Capital Goods",
       "weight": 0.04
     },
@@ -2276,21 +2336,39 @@
       "weight": 0.04
     },
     {
+      "name": "Crayons Advertising Ltd.",
+      "symbol": "CRAYONS",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.04
+    },
+    {
       "name": "Delta Autocorp Ltd.",
       "symbol": "DELTIC",
       "sector": "Automobile and Auto Components",
       "weight": 0.04
     },
     {
-      "name": "Electro Force (India) Ltd.",
-      "symbol": "EFORCE",
-      "sector": "Capital Goods",
+      "name": "Dhansa Labs Ltd.",
+      "symbol": "DHANSA",
+      "sector": "Chemicals",
       "weight": 0.04
     },
     {
-      "name": "Greenleaf Envirotech Ltd.",
-      "symbol": "GREENLEAF",
-      "sector": "Utilities",
+      "name": "Divyadhan Recycling Industries Ltd.",
+      "symbol": "DIVYADHAN",
+      "sector": "Textiles",
+      "weight": 0.04
+    },
+    {
+      "name": "Eventions Ltd.",
+      "symbol": "EVENTIONS",
+      "sector": "Consumer Services",
+      "weight": 0.04
+    },
+    {
+      "name": "GSM Foils Ltd.",
+      "symbol": "GSMFOILS",
+      "sector": "Capital Goods",
       "weight": 0.04
     },
     {
@@ -2300,15 +2378,15 @@
       "weight": 0.04
     },
     {
-      "name": "Homesfy Realty Ltd.",
-      "symbol": "HOMESFY",
-      "sector": "Realty",
+      "name": "Jyoti Global Plast Ltd.",
+      "symbol": "JYOTIGLOBL",
+      "sector": "Capital Goods",
       "weight": 0.04
     },
     {
-      "name": "Ideal Technoplast Industries Ltd.",
-      "symbol": "IDEALTECHO",
-      "sector": "Capital Goods",
+      "name": "Kaytex Fabrics Ltd.",
+      "symbol": "KAYTEX",
+      "sector": "Textiles",
       "weight": 0.04
     },
     {
@@ -2324,9 +2402,9 @@
       "weight": 0.04
     },
     {
-      "name": "Lamosaic India Ltd.",
-      "symbol": "LAMOSAIC",
-      "sector": "Consumer Durables",
+      "name": "Maitreya Medicare Ltd.",
+      "symbol": "MAITREYA",
+      "sector": "Healthcare",
       "weight": 0.04
     },
     {
@@ -2339,6 +2417,12 @@
       "name": "Marco Cables & Conductors Ltd.",
       "symbol": "MARCO",
       "sector": "Capital Goods",
+      "weight": 0.04
+    },
+    {
+      "name": "Maxposure Ltd.",
+      "symbol": "MAXPOSURE",
+      "sector": "Media Entertainment & Publication",
       "weight": 0.04
     },
     {
@@ -2360,9 +2444,27 @@
       "weight": 0.04
     },
     {
+      "name": "Moving Media Entertainment Ltd.",
+      "symbol": "MMEL",
+      "sector": "Services",
+      "weight": 0.04
+    },
+    {
       "name": "Naman Industries Proxima Ltd.",
       "symbol": "NAMAN",
       "sector": "Consumer Durables",
+      "weight": 0.04
+    },
+    {
+      "name": "Papadmalji Agro Foods Ltd.",
+      "symbol": "PAPADMALJI",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.04
+    },
+    {
+      "name": "Paragon Fine and Speciality Chemical Ltd.",
+      "symbol": "PARAGON",
+      "sector": "Chemicals",
       "weight": 0.04
     },
     {
@@ -2372,15 +2474,27 @@
       "weight": 0.04
     },
     {
-      "name": "Saj Hotels Ltd.",
-      "symbol": "SAJHOTELS",
-      "sector": "Consumer Services",
+      "name": "Refractory Shapes Ltd.",
+      "symbol": "REFRACTORY",
+      "sector": "Capital Goods",
       "weight": 0.04
     },
     {
-      "name": "S A Tech Software India Ltd.",
-      "symbol": "SATECH",
-      "sector": "Information Technology",
+      "name": "Samay Project Services Ltd.",
+      "symbol": "SAMAY",
+      "sector": "Construction",
+      "weight": 0.04
+    },
+    {
+      "name": "Sangani Hospitals Ltd.",
+      "symbol": "SANGANI",
+      "sector": "Healthcare",
+      "weight": 0.04
+    },
+    {
+      "name": "Shri Hare-Krishna Sponge Iron Ltd.",
+      "symbol": "SHKSIL",
+      "sector": "Metals & Mining",
       "weight": 0.04
     },
     {
@@ -2390,45 +2504,27 @@
       "weight": 0.04
     },
     {
-      "name": "Signoria Creation Ltd.",
-      "symbol": "SIGNORIA",
+      "name": "Silky Overseas Ltd.",
+      "symbol": "SILKY",
       "sector": "Textiles",
       "weight": 0.04
     },
     {
-      "name": "Sonu Infratech Ltd.",
-      "symbol": "SONUINFRA",
+      "name": "Suntech Infra Solutions Ltd.",
+      "symbol": "SUNTECH",
       "sector": "Construction",
       "weight": 0.04
     },
     {
-      "name": "Synoptics Technologies Ltd.",
-      "symbol": "SYNOPTICS",
-      "sector": "Information Technology",
-      "weight": 0.04
-    },
-    {
-      "name": "Trom Industries Ltd.",
-      "symbol": "TROM",
+      "name": "Visaman Global Sales Ltd.",
+      "symbol": "VISAMAN",
       "sector": "Capital Goods",
       "weight": 0.04
     },
     {
-      "name": "Ultra Wiring Connectivity System Ltd.",
-      "symbol": "UWCSL",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.04
-    },
-    {
-      "name": "Vdeal System Ltd.",
-      "symbol": "VDEAL",
-      "sector": "Capital Goods",
-      "weight": 0.04
-    },
-    {
-      "name": "Vigor Plast India Ltd.",
-      "symbol": "VIGOR",
-      "sector": "Capital Goods",
+      "name": "V R Infraspace Ltd.",
+      "symbol": "VR",
+      "sector": "Realty",
       "weight": 0.04
     },
     {
@@ -2438,14 +2534,20 @@
       "weight": 0.03
     },
     {
-      "name": "Armour Security (India) Ltd.",
-      "symbol": "ARMOUR",
-      "sector": "Services",
+      "name": "A G Universal Ltd.",
+      "symbol": "AGUL",
+      "sector": "Capital Goods",
       "weight": 0.03
     },
     {
-      "name": "Auro Impex & Power Ltd.",
-      "symbol": "AUROIMPEX",
+      "name": "Alcokraft Distilleries Ltd.",
+      "symbol": "ALCODIS",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.03
+    },
+    {
+      "name": "ARC Insulation & Insulators Ltd.",
+      "symbol": "ARCIIL",
       "sector": "Capital Goods",
       "weight": 0.03
     },
@@ -2462,27 +2564,21 @@
       "weight": 0.03
     },
     {
+      "name": "Bulkcorp International Ltd.",
+      "symbol": "BULKCORP",
+      "sector": "Capital Goods",
+      "weight": 0.03
+    },
+    {
       "name": "Chamunda Electrical Ltd.",
       "symbol": "CHAMUNDA",
       "sector": "Services",
       "weight": 0.03
     },
     {
-      "name": "Cyber Media Research & Services Ltd.",
-      "symbol": "CMRSL",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.03
-    },
-    {
       "name": "Dar Credit & Capital Ltd.",
       "symbol": "DCCL",
       "sector": "Financial Services",
-      "weight": 0.03
-    },
-    {
-      "name": "Deccan Transcon Leasing Ltd.",
-      "symbol": "DECCANTRAN",
-      "sector": "Services",
       "weight": 0.03
     },
     {
@@ -2498,21 +2594,21 @@
       "weight": 0.03
     },
     {
-      "name": "Digikore Studios Ltd.",
-      "symbol": "DIGIKORE",
-      "sector": "Media Entertainment & Publication",
-      "weight": 0.03
-    },
-    {
-      "name": "Divyadhan Recycling Industries Ltd.",
-      "symbol": "DIVYADHAN",
-      "sector": "Textiles",
-      "weight": 0.03
-    },
-    {
       "name": "D.K. Enterprises Global Ltd.",
       "symbol": "DKEGL",
       "sector": "Capital Goods",
+      "weight": 0.03
+    },
+    {
+      "name": "Electro Force (India) Ltd.",
+      "symbol": "EFORCE",
+      "sector": "Capital Goods",
+      "weight": 0.03
+    },
+    {
+      "name": "Falcon Technoprojects India Ltd.",
+      "symbol": "FALCONTECH",
+      "sector": "Services",
       "weight": 0.03
     },
     {
@@ -2528,15 +2624,21 @@
       "weight": 0.03
     },
     {
+      "name": "Greenleaf Envirotech Ltd.",
+      "symbol": "GREENLEAF",
+      "sector": "Utilities",
+      "weight": 0.03
+    },
+    {
       "name": "Globesecure Technologies Ltd.",
       "symbol": "GSTL",
       "sector": "Information Technology",
       "weight": 0.03
     },
     {
-      "name": "Gurunanak Agriculture India Ltd.",
-      "symbol": "GURUNANAK",
-      "sector": "Capital Goods",
+      "name": "Homesfy Realty Ltd.",
+      "symbol": "HOMESFY",
+      "sector": "Realty",
       "weight": 0.03
     },
     {
@@ -2546,39 +2648,9 @@
       "weight": 0.03
     },
     {
-      "name": "Kore Digital Ltd.",
-      "symbol": "KDL",
-      "sector": "Telecommunication",
-      "weight": 0.03
-    },
-    {
       "name": "Manav Infra Projects Ltd.",
       "symbol": "MANAV",
       "sector": "Construction",
-      "weight": 0.03
-    },
-    {
-      "name": "Mcon Rasayan India Ltd.",
-      "symbol": "MCON",
-      "sector": "Construction Materials",
-      "weight": 0.03
-    },
-    {
-      "name": "Medicamen Organics Ltd.",
-      "symbol": "MEDIORG",
-      "sector": "Healthcare",
-      "weight": 0.03
-    },
-    {
-      "name": "Micropro Software Solutions Ltd.",
-      "symbol": "MICROPRO",
-      "sector": "Information Technology",
-      "weight": 0.03
-    },
-    {
-      "name": "Nirman Agri Genetics Ltd.",
-      "symbol": "NIRMAN",
-      "sector": "Fast Moving Consumer Goods",
       "weight": 0.03
     },
     {
@@ -2588,15 +2660,9 @@
       "weight": 0.03
     },
     {
-      "name": "Pranik Logistics Ltd.",
-      "symbol": "PRANIK",
-      "sector": "Services",
-      "weight": 0.03
-    },
-    {
-      "name": "Paramount Speciality Forgings Ltd.",
-      "symbol": "PSFL",
-      "sector": "Capital Goods",
+      "name": "Owais Metal and Mineral Processing Ltd.",
+      "symbol": "OWAIS",
+      "sector": "Metals & Mining",
       "weight": 0.03
     },
     {
@@ -2612,27 +2678,21 @@
       "weight": 0.03
     },
     {
-      "name": "Rexpro Enterprises Ltd.",
-      "symbol": "REXPRO",
-      "sector": "Consumer Durables",
+      "name": "Rulka Electricals Ltd.",
+      "symbol": "RULKA",
+      "sector": "Services",
       "weight": 0.03
     },
     {
-      "name": "Renol Polychem Ltd.",
-      "symbol": "RNPL",
-      "sector": "Chemicals",
+      "name": "Saj Hotels Ltd.",
+      "symbol": "SAJHOTELS",
+      "sector": "Consumer Services",
       "weight": 0.03
     },
     {
-      "name": "Sabar Flex India Ltd.",
-      "symbol": "SABAR",
-      "sector": "Capital Goods",
-      "weight": 0.03
-    },
-    {
-      "name": "Samay Project Services Ltd.",
-      "symbol": "SAMAY",
-      "sector": "Construction",
+      "name": "S A Tech Software India Ltd.",
+      "symbol": "SATECH",
+      "sector": "Information Technology",
       "weight": 0.03
     },
     {
@@ -2642,38 +2702,32 @@
       "weight": 0.03
     },
     {
-      "name": "Shri Hare-Krishna Sponge Iron Ltd.",
-      "symbol": "SHKSIL",
-      "sector": "Metals & Mining",
-      "weight": 0.03
-    },
-    {
-      "name": "Shri Kanha Stainless Ltd.",
-      "symbol": "SHRIKANHA",
-      "sector": "Capital Goods",
-      "weight": 0.03
-    },
-    {
-      "name": "Silky Overseas Ltd.",
-      "symbol": "SILKY",
-      "sector": "Textiles",
-      "weight": 0.03
-    },
-    {
       "name": "Sundrex Oil Company Ltd.",
       "symbol": "SOCL",
       "sector": "Oil Gas & Consumable Fuels",
       "weight": 0.03
     },
     {
-      "name": "Studio LSD Ltd.",
-      "symbol": "STUDIOLSD",
-      "sector": "Media Entertainment & Publication",
+      "name": "Sonu Infratech Ltd.",
+      "symbol": "SONUINFRA",
+      "sector": "Construction",
       "weight": 0.03
     },
     {
       "name": "Swastik Pipe Ltd.",
       "symbol": "SWASTIK",
+      "sector": "Capital Goods",
+      "weight": 0.03
+    },
+    {
+      "name": "Synoptics Technologies Ltd.",
+      "symbol": "SYNOPTICS",
+      "sector": "Information Technology",
+      "weight": 0.03
+    },
+    {
+      "name": "Trom Industries Ltd.",
+      "symbol": "TROM",
       "sector": "Capital Goods",
       "weight": 0.03
     },
@@ -2696,15 +2750,33 @@
       "weight": 0.03
     },
     {
-      "name": "Vishwas Agri Seeds Ltd.",
-      "symbol": "VISHWAS",
-      "sector": "Fast Moving Consumer Goods",
+      "name": "Ultra Wiring Connectivity System Ltd.",
+      "symbol": "UWCSL",
+      "sector": "Automobile and Auto Components",
       "weight": 0.03
     },
     {
-      "name": "V.L.Infraprojects Ltd.",
-      "symbol": "VLINFRA",
-      "sector": "Construction",
+      "name": "Vdeal System Ltd.",
+      "symbol": "VDEAL",
+      "sector": "Capital Goods",
+      "weight": 0.03
+    },
+    {
+      "name": "Victory Electric Vehicles International Ltd.",
+      "symbol": "VICTORYEV",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.03
+    },
+    {
+      "name": "Vigor Plast India Ltd.",
+      "symbol": "VIGOR",
+      "sector": "Capital Goods",
+      "weight": 0.03
+    },
+    {
+      "name": "Vinod Texworld Ltd.",
+      "symbol": "VINOD",
+      "sector": "Textiles",
       "weight": 0.03
     },
     {
@@ -2720,6 +2792,24 @@
       "weight": 0.03
     },
     {
+      "name": "Happy Square Outsourcing Services Ltd.",
+      "symbol": "WHITEFORCE",
+      "sector": "Services",
+      "weight": 0.03
+    },
+    {
+      "name": "ABH Healthcare Ltd.",
+      "symbol": "ABH",
+      "sector": "Healthcare",
+      "weight": 0.02
+    },
+    {
+      "name": "Accord Synergy Ltd.",
+      "symbol": "ACCORD",
+      "sector": "Telecommunication",
+      "weight": 0.02
+    },
+    {
       "name": "Agarwal Float Glass India Ltd.",
       "symbol": "AGARWALFT",
       "sector": "Capital Goods",
@@ -2732,21 +2822,15 @@
       "weight": 0.02
     },
     {
-      "name": "A G Universal Ltd.",
-      "symbol": "AGUL",
-      "sector": "Capital Goods",
-      "weight": 0.02
-    },
-    {
       "name": "Abhishek Integrations Ltd.",
       "symbol": "AILIMITED",
       "sector": "Construction",
       "weight": 0.02
     },
     {
-      "name": "ARC Insulation & Insulators Ltd.",
-      "symbol": "ARCIIL",
-      "sector": "Capital Goods",
+      "name": "Armour Security (India) Ltd.",
+      "symbol": "ARMOUR",
+      "sector": "Services",
       "weight": 0.02
     },
     {
@@ -2768,6 +2852,12 @@
       "weight": 0.02
     },
     {
+      "name": "Auro Impex & Power Ltd.",
+      "symbol": "AUROIMPEX",
+      "sector": "Capital Goods",
+      "weight": 0.02
+    },
+    {
       "name": "Baba Food Processing (India) Ltd.",
       "symbol": "BABAFP",
       "sector": "Fast Moving Consumer Goods",
@@ -2780,21 +2870,9 @@
       "weight": 0.02
     },
     {
-      "name": "Boss Packaging Solutions Ltd.",
-      "symbol": "BOSS",
-      "sector": "Capital Goods",
-      "weight": 0.02
-    },
-    {
       "name": "NET AVENUE TECHNOLOGIES Ltd.",
       "symbol": "CBAZAAR",
       "sector": "Consumer Services",
-      "weight": 0.02
-    },
-    {
-      "name": "Cedaar Textile Ltd.",
-      "symbol": "CEDAAR",
-      "sector": "Textiles",
       "weight": 0.02
     },
     {
@@ -2804,15 +2882,27 @@
       "weight": 0.02
     },
     {
+      "name": "Cyber Media Research & Services Ltd.",
+      "symbol": "CMRSL",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.02
+    },
+    {
+      "name": "Deccan Transcon Leasing Ltd.",
+      "symbol": "DECCANTRAN",
+      "sector": "Services",
+      "weight": 0.02
+    },
+    {
       "name": "Emkay Taps and Cutting Tools Ltd.",
       "symbol": "EMKAYTOOLS",
       "sector": "Power",
       "weight": 0.02
     },
     {
-      "name": "Galaxy Medicare Ltd.",
-      "symbol": "GML",
-      "sector": "Healthcare",
+      "name": "Gurunanak Agriculture India Ltd.",
+      "symbol": "GURUNANAK",
+      "sector": "Capital Goods",
       "weight": 0.02
     },
     {
@@ -2822,21 +2912,15 @@
       "weight": 0.02
     },
     {
-      "name": "Italian Edibles Ltd.",
-      "symbol": "ITALIANE",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.02
-    },
-    {
       "name": "Kalana Ispat Ltd.",
       "symbol": "KALANA",
       "sector": "Capital Goods",
       "weight": 0.02
     },
     {
-      "name": "KKV Agro Powers Ltd.",
-      "symbol": "KKVAPOW",
-      "sector": "Consumer Durables",
+      "name": "Kore Digital Ltd.",
+      "symbol": "KDL",
+      "sector": "Telecommunication",
       "weight": 0.02
     },
     {
@@ -2846,15 +2930,27 @@
       "weight": 0.02
     },
     {
-      "name": "Marinetrans India Ltd.",
-      "symbol": "MARINETRAN",
-      "sector": "Services",
+      "name": "Mcon Rasayan India Ltd.",
+      "symbol": "MCON",
+      "sector": "Construction Materials",
+      "weight": 0.02
+    },
+    {
+      "name": "Medicamen Organics Ltd.",
+      "symbol": "MEDIORG",
+      "sector": "Healthcare",
       "weight": 0.02
     },
     {
       "name": "Medistep Healthcare Ltd.",
       "symbol": "MEDISTEP",
       "sector": "Fast Moving Consumer Goods",
+      "weight": 0.02
+    },
+    {
+      "name": "Micropro Software Solutions Ltd.",
+      "symbol": "MICROPRO",
+      "sector": "Information Technology",
       "weight": 0.02
     },
     {
@@ -2867,12 +2963,6 @@
       "name": "Mono Pharmacare Ltd.",
       "symbol": "MONOPHARMA",
       "sector": "Healthcare",
-      "weight": 0.02
-    },
-    {
-      "name": "MPTODAY",
-      "symbol": "MPTODAY",
-      "sector": "Media Entertainment & Publication",
       "weight": 0.02
     },
     {
@@ -2894,15 +2984,15 @@
       "weight": 0.02
     },
     {
-      "name": "PARAMOUNT DYE TEC Ltd.",
-      "symbol": "PARAMOUNT",
-      "sector": "Textiles",
+      "name": "Nirman Agri Genetics Ltd.",
+      "symbol": "NIRMAN",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.02
     },
     {
-      "name": "PARAMPARA",
-      "symbol": "PARAMPARA",
-      "sector": "Capital Goods",
+      "name": "PARAMOUNT DYE TEC Ltd.",
+      "symbol": "PARAMOUNT",
+      "sector": "Textiles",
       "weight": 0.02
     },
     {
@@ -2912,9 +3002,9 @@
       "weight": 0.02
     },
     {
-      "name": "Precision Metaliks Ltd.",
-      "symbol": "PRECISION",
-      "sector": "Automobile and Auto Components",
+      "name": "Pranik Logistics Ltd.",
+      "symbol": "PRANIK",
+      "sector": "Services",
       "weight": 0.02
     },
     {
@@ -2924,15 +3014,15 @@
       "weight": 0.02
     },
     {
-      "name": "QUADPRO ITES Ltd.",
-      "symbol": "QUADPRO",
-      "sector": "Information Technology",
+      "name": "Paramount Speciality Forgings Ltd.",
+      "symbol": "PSFL",
+      "sector": "Capital Goods",
       "weight": 0.02
     },
     {
-      "name": "QVC Exports Ltd.",
-      "symbol": "QVCEL",
-      "sector": "Metals & Mining",
+      "name": "QUADPRO ITES Ltd.",
+      "symbol": "QUADPRO",
+      "sector": "Information Technology",
       "weight": 0.02
     },
     {
@@ -2942,8 +3032,26 @@
       "weight": 0.02
     },
     {
-      "name": "Sati Poly Plast Ltd.",
-      "symbol": "SATIPOLY",
+      "name": "Rexpro Enterprises Ltd.",
+      "symbol": "REXPRO",
+      "sector": "Consumer Durables",
+      "weight": 0.02
+    },
+    {
+      "name": "Sabar Flex India Ltd.",
+      "symbol": "SABAR",
+      "sector": "Capital Goods",
+      "weight": 0.02
+    },
+    {
+      "name": "Sameera Agro And Infra Ltd.",
+      "symbol": "SAIFL",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.02
+    },
+    {
+      "name": "Shri Kanha Stainless Ltd.",
+      "symbol": "SHRIKANHA",
       "sector": "Capital Goods",
       "weight": 0.02
     },
@@ -2966,6 +3074,12 @@
       "weight": 0.02
     },
     {
+      "name": "Studio LSD Ltd.",
+      "symbol": "STUDIOLSD",
+      "sector": "Media Entertainment & Publication",
+      "weight": 0.02
+    },
+    {
       "name": "Timescan Logistics (India) Ltd.",
       "symbol": "TIMESCAN",
       "sector": "Services",
@@ -2984,9 +3098,9 @@
       "weight": 0.02
     },
     {
-      "name": "Victory Electric Vehicles International Ltd.",
-      "symbol": "VICTORYEV",
-      "sector": "Automobile and Auto Components",
+      "name": "Vishwas Agri Seeds Ltd.",
+      "symbol": "VISHWAS",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 0.02
     },
     {
@@ -2996,9 +3110,15 @@
       "weight": 0.02
     },
     {
-      "name": "Happy Square Outsourcing Services Ltd.",
-      "symbol": "WHITEFORCE",
-      "sector": "Services",
+      "name": "V.L.Infraprojects Ltd.",
+      "symbol": "VLINFRA",
+      "sector": "Construction",
+      "weight": 0.02
+    },
+    {
+      "name": "Walpar Nutritions Ltd.",
+      "symbol": "WALPAR",
+      "sector": "Healthcare",
       "weight": 0.02
     },
     {
@@ -3020,6 +3140,18 @@
       "weight": 0.01
     },
     {
+      "name": "Boss Packaging Solutions Ltd.",
+      "symbol": "BOSS",
+      "sector": "Capital Goods",
+      "weight": 0.01
+    },
+    {
+      "name": "Cedaar Textile Ltd.",
+      "symbol": "CEDAAR",
+      "sector": "Textiles",
+      "weight": 0.01
+    },
+    {
       "name": "Continental Seeds and Chemicals Ltd.",
       "symbol": "CONTI",
       "sector": "Fast Moving Consumer Goods",
@@ -3032,15 +3164,15 @@
       "weight": 0.01
     },
     {
-      "name": "DIRL",
-      "symbol": "DIRL",
-      "sector": "Realty",
-      "weight": 0.01
-    },
-    {
       "name": "Gajanand International Ltd.",
       "symbol": "GAJANAND",
       "sector": "Textiles",
+      "weight": 0.01
+    },
+    {
+      "name": "Galaxy Medicare Ltd.",
+      "symbol": "GML",
+      "sector": "Healthcare",
       "weight": 0.01
     },
     {
@@ -3062,9 +3194,21 @@
       "weight": 0.01
     },
     {
+      "name": "Italian Edibles Ltd.",
+      "symbol": "ITALIANE",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.01
+    },
+    {
       "name": "Innovative Tyres & Tubes Ltd.",
       "symbol": "ITTL",
       "sector": "Automobile and Auto Components",
+      "weight": 0.01
+    },
+    {
+      "name": "Jalan Transolutions (India) Ltd.",
+      "symbol": "JALAN",
+      "sector": "Services",
       "weight": 0.01
     },
     {
@@ -3074,9 +3218,21 @@
       "weight": 0.01
     },
     {
+      "name": "KKV Agro Powers Ltd.",
+      "symbol": "KKVAPOW",
+      "sector": "Consumer Durables",
+      "weight": 0.01
+    },
+    {
       "name": "Mandeep Auto Industries Ltd.",
       "symbol": "MANDEEP",
       "sector": "Automobile and Auto Components",
+      "weight": 0.01
+    },
+    {
+      "name": "Marinetrans India Ltd.",
+      "symbol": "MARINETRAN",
+      "sector": "Services",
       "weight": 0.01
     },
     {
@@ -3092,9 +3248,21 @@
       "weight": 0.01
     },
     {
+      "name": "PRECISION",
+      "symbol": "PRECISION",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.01
+    },
+    {
       "name": "Quality Foils (India) Ltd.",
       "symbol": "QFIL",
       "sector": "Capital Goods",
+      "weight": 0.01
+    },
+    {
+      "name": "QVC Exports Ltd.",
+      "symbol": "QVCEL",
+      "sector": "Metals & Mining",
       "weight": 0.01
     },
     {
@@ -3104,15 +3272,15 @@
       "weight": 0.01
     },
     {
-      "name": "Sameera Agro And Infra Ltd.",
-      "symbol": "SAIFL",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 0.01
-    },
-    {
       "name": "Saroja Pharma Industries India Ltd.",
       "symbol": "SAROJA",
       "sector": "Chemicals",
+      "weight": 0.01
+    },
+    {
+      "name": "Sati Poly Plast Ltd.",
+      "symbol": "SATIPOLY",
+      "sector": "Capital Goods",
       "weight": 0.01
     },
     {
@@ -3125,6 +3293,12 @@
       "name": "Shubhlaxmi Jewel Art Ltd.",
       "symbol": "SHUBHLAXMI",
       "sector": "Consumer Durables",
+      "weight": 0.01
+    },
+    {
+      "name": "Skytech Infinite Platform Ltd.",
+      "symbol": "SKYTECH",
+      "sector": "Capital Goods",
       "weight": 0.01
     },
     {
@@ -3176,12 +3350,6 @@
       "weight": 0.01
     },
     {
-      "name": "Walpar Nutritions Ltd.",
-      "symbol": "WALPAR",
-      "sector": "Healthcare",
-      "weight": 0.01
-    },
-    {
       "name": "Winny Immigration & Education Services Ltd.",
       "symbol": "WINNY",
       "sector": "Consumer Services",
@@ -3194,124 +3362,112 @@
       "weight": 0.01
     },
     {
-      "name": "Jalan Transolutions (India) Ltd.",
-      "symbol": "JALAN",
-      "sector": "Services",
-      "weight": 0.0
-    },
-    {
       "name": "Maks Energy Solutions India Ltd.",
       "symbol": "MAKS",
       "sector": "Capital Goods",
-      "weight": 0.0
-    },
-    {
-      "name": "Pratham EPC Projects Ltd.",
-      "symbol": "PRATHAM",
-      "sector": "Construction",
       "weight": 0.0
     }
   ],
   "sectors": [
     {
       "name": "Capital Goods",
-      "count": 127,
-      "weight": 35.53
+      "count": 133,
+      "weight": 34.15
     },
     {
       "name": "Services",
-      "count": 62,
-      "weight": 9.36
+      "count": 64,
+      "weight": 9.02
     },
     {
       "name": "Fast Moving Consumer Goods",
-      "count": 34,
-      "weight": 6.89
+      "count": 36,
+      "weight": 7.63
     },
     {
       "name": "Information Technology",
-      "count": 34,
-      "weight": 6.37
+      "count": 36,
+      "weight": 6.91
     },
     {
       "name": "Healthcare",
-      "count": 33,
-      "weight": 5.89
+      "count": 36,
+      "weight": 6.3
     },
     {
       "name": "Consumer Durables",
-      "count": 34,
-      "weight": 5.78
+      "count": 35,
+      "weight": 5.84
     },
     {
       "name": "Chemicals",
-      "count": 29,
-      "weight": 4.95
+      "count": 30,
+      "weight": 4.96
     },
     {
-      "name": "Consumer Services",
-      "count": 29,
+      "name": "Construction",
+      "count": 32,
       "weight": 3.76
     },
     {
       "name": "Automobile and Auto Components",
-      "count": 22,
-      "weight": 3.52
+      "count": 24,
+      "weight": 3.72
     },
     {
-      "name": "Construction",
-      "count": 31,
-      "weight": 3.52
-    },
-    {
-      "name": "Media Entertainment & Publication",
-      "count": 25,
-      "weight": 2.82
+      "name": "Consumer Services",
+      "count": 30,
+      "weight": 3.41
     },
     {
       "name": "Textiles",
-      "count": 21,
-      "weight": 2.82
+      "count": 26,
+      "weight": 3.38
+    },
+    {
+      "name": "Media Entertainment & Publication",
+      "count": 24,
+      "weight": 2.63
     },
     {
       "name": "Utilities",
-      "count": 9,
-      "weight": 2.48
+      "count": 10,
+      "weight": 2.28
     },
     {
       "name": "Financial Services",
       "count": 10,
-      "weight": 1.98
+      "weight": 1.89
     },
     {
       "name": "Metals & Mining",
       "count": 8,
-      "weight": 1.78
+      "weight": 1.47
     },
     {
       "name": "Telecommunication",
       "count": 6,
-      "weight": 0.92
-    },
-    {
-      "name": "Oil Gas & Consumable Fuels",
-      "count": 6,
-      "weight": 0.51
+      "weight": 0.77
     },
     {
       "name": "Realty",
-      "count": 6,
-      "weight": 0.49
+      "count": 5,
+      "weight": 0.62
+    },
+    {
+      "name": "Oil Gas & Consumable Fuels",
+      "count": 7,
+      "weight": 0.5
     },
     {
       "name": "Forest Materials",
       "count": 4,
-      "weight": 0.37
+      "weight": 0.39
     },
     {
       "name": "Construction Materials",
       "count": 2,
-      "weight": 0.24
+      "weight": 0.36
     },
     {
       "name": "Power",
@@ -3320,51 +3476,11 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftysmelist.csv",
-  "membership_retrieved_on": "2026-12-30",
+  "membership_retrieved_on": "2026-12-31",
   "membership_difference": {
     "only_in_weight_snapshot": [
-      "ASCOM",
-      "DIRL",
-      "MPTODAY",
-      "PARAMPARA",
-      "REXPIPES",
-      "SHERA",
-      "SURANI"
+      "PRECISION"
     ],
-    "only_in_current_list": [
-      "ABH",
-      "ANAWIL",
-      "ASHUTOSH",
-      "AXIOMGAS",
-      "BMISL",
-      "COREIN",
-      "CREDENT",
-      "EVENTIONS",
-      "FASCINATE",
-      "GREENASIA",
-      "HGSINDIALT",
-      "HIMALAYAN",
-      "KHERIAAUTO",
-      "LOANFRONT",
-      "MADHURKNIT",
-      "MAXENGS",
-      "METALIC",
-      "OPTIMYSTIX",
-      "PAPADMALJI",
-      "POOJALOGIS",
-      "PRAMODINI",
-      "PROPSHOP",
-      "QUALIANCE",
-      "RAVITA",
-      "RKFAL",
-      "SHANTIINOR",
-      "SINGLON",
-      "SKYTECH",
-      "SPECTRAA",
-      "SUMAX",
-      "VINOD",
-      "VISAMAN",
-      "VPFL"
-    ]
+    "only_in_current_list": []
   }
 }

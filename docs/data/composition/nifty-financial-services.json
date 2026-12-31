@@ -1,94 +1,94 @@
 {
   "slug": "nifty-financial-services",
   "index_name": "NIFTY Financial Services",
-  "as_of": "2026-11-30",
-  "report_month": "Nov 2026",
+  "as_of": "2026-12-31",
+  "report_month": "Dec 2026",
   "source": "NSE Indices — Indices Market Capitalisation & Weightage",
-  "source_url": "https://www.niftyindices.com/Indices_-_Market_Capitalisation_and_Weightage/indices_dataNov2026.zip",
+  "source_url": "https://www.niftyindices.com/Indices_-_Market_Capitalisation_and_Weightage/indices_dataDec2026.zip",
   "source_type": "official_nse_indices_monthly_report",
   "completeness": "full",
   "stock_count": 20,
-  "weight_coverage": 100.0,
-  "top10_weight": 87.54,
+  "weight_coverage": 100.01,
+  "top10_weight": 87.03,
   "coverage_note": "Official NSE Indices monthly constituent-weight report.",
   "holdings": [
     {
       "name": "HDFC Bank Ltd.",
       "symbol": "HDFCBANK",
       "sector": "Financial Services",
-      "weight": 19.51
+      "weight": 18.89
     },
     {
       "name": "ICICI Bank Ltd.",
       "symbol": "ICICIBANK",
       "sector": "Financial Services",
-      "weight": 15.36
+      "weight": 13.89
     },
     {
       "name": "Kotak Mahindra Bank Ltd.",
       "symbol": "KOTAKBANK",
       "sector": "Financial Services",
-      "weight": 10.52
-    },
-    {
-      "name": "State Bank of India",
-      "symbol": "SBIN",
-      "sector": "Financial Services",
-      "weight": 10.24
+      "weight": 10.09
     },
     {
       "name": "Axis Bank Ltd.",
       "symbol": "AXISBANK",
       "sector": "Financial Services",
-      "weight": 9.8
+      "weight": 10.08
+    },
+    {
+      "name": "State Bank of India",
+      "symbol": "SBIN",
+      "sector": "Financial Services",
+      "weight": 9.88
     },
     {
       "name": "Bajaj Finance Ltd.",
       "symbol": "BAJFINANCE",
       "sector": "Financial Services",
-      "weight": 8.37
+      "weight": 9.74
     },
     {
       "name": "BSE Ltd.",
       "symbol": "BSE",
       "sector": "Financial Services",
-      "weight": 4.63
+      "weight": 5.2
     },
     {
       "name": "Shriram Finance Ltd.",
       "symbol": "SHRIRAMFIN",
       "sector": "Financial Services",
-      "weight": 3.68
+      "weight": 3.62
     },
     {
       "name": "Bajaj Finserv Ltd.",
       "symbol": "BAJAJFINSV",
       "sector": "Financial Services",
-      "weight": 3.06
+      "weight": 3.26
     },
     {
       "name": "SBI Life Insurance Company Ltd.",
       "symbol": "SBILIFE",
       "sector": "Financial Services",
-      "weight": 2.37
+      "weight": 2.38
     },
     {
       "name": "Cholamandalam Investment and Finance Company Ltd.",
       "symbol": "CHOLAFIN",
       "sector": "Financial Services",
-      "weight": 2.19
+      "weight": 2.33
     },
     {
       "name": "Jio Financial Services Ltd.",
       "symbol": "JIOFIN",
       "sector": "Financial Services",
-      "weight": 2.06
+      "weight": 2.02
     },
     {
       "name": "HDFC Life Insurance Company Ltd.",
       "symbol": "HDFCLIFE",
       "sector": "Financial Services",
-      "weight": 1.8
+      "weight": 1.92
     },
     {
       "name": "Power Finance Corporation Ltd.",
@@ -100,31 +100,31 @@
       "name": "ICICI Lombard General Insurance Company Ltd.",
       "symbol": "ICICIGI",
       "sector": "Financial Services",
-      "weight": 1.17
-    },
-    {
-      "name": "REC Ltd.",
-      "symbol": "RECLTD",
-      "sector": "Financial Services",
-      "weight": 1.06
+      "weight": 1.3
     },
     {
       "name": "Max Financial Services Ltd.",
       "symbol": "MFSL",
       "sector": "Financial Services",
-      "weight": 1.04
+      "weight": 1.15
+    },
+    {
+      "name": "REC Ltd.",
+      "symbol": "RECLTD",
+      "sector": "Financial Services",
+      "weight": 1.07
     },
     {
       "name": "Muthoot Finance Ltd.",
       "symbol": "MUTHOOTFIN",
       "sector": "Financial Services",
-      "weight": 0.77
+      "weight": 0.81
     },
     {
       "name": "LIC Housing Finance Ltd.",
       "symbol": "LICHSGFIN",
       "sector": "Financial Services",
-      "weight": 0.51
+      "weight": 0.52
     },
     {
       "name": "SBI Cards and Payment Services Ltd.",
@@ -136,7 +136,7 @@
   "sectors": [
     {
       "name": "Financial Services",
-      "weight": 100.0,
+      "weight": 100.01,
       "count": 20
     }
   ]

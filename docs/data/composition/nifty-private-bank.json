@@ -1,8 +1,8 @@
 {
   "slug": "nifty-private-bank",
   "index_name": "NIFTY Private Bank",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-private-bank",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20PRIVATE%20BANK_Sector.js",
@@ -14,64 +14,64 @@
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
-      "name": "ICICI Bank Ltd.",
-      "symbol": "ICICIBANK",
-      "sector": "Financial Services",
-      "weight": 23.07
-    },
-    {
       "name": "HDFC Bank Ltd.",
       "symbol": "HDFCBANK",
       "sector": "Financial Services",
-      "weight": 21.59
+      "weight": 21.31
+    },
+    {
+      "name": "ICICI Bank Ltd.",
+      "symbol": "ICICIBANK",
+      "sector": "Financial Services",
+      "weight": 21.27
     },
     {
       "name": "Kotak Mahindra Bank Ltd.",
       "symbol": "KOTAKBANK",
       "sector": "Financial Services",
-      "weight": 20.45
+      "weight": 19.25
     },
     {
       "name": "Axis Bank Ltd.",
       "symbol": "AXISBANK",
       "sector": "Financial Services",
-      "weight": 18.38
+      "weight": 19.17
     },
     {
       "name": "Federal Bank Ltd.",
       "symbol": "FEDERALBNK",
       "sector": "Financial Services",
-      "weight": 5.35
+      "weight": 5.7
     },
     {
       "name": "IndusInd Bank Ltd.",
       "symbol": "INDUSINDBK",
       "sector": "Financial Services",
-      "weight": 3.59
+      "weight": 4.49
     },
     {
       "name": "IDFC First Bank Ltd.",
       "symbol": "IDFCFIRSTB",
       "sector": "Financial Services",
-      "weight": 3.39
+      "weight": 3.61
     },
     {
       "name": "Yes Bank Ltd.",
       "symbol": "YESBANK",
       "sector": "Financial Services",
-      "weight": 1.81
+      "weight": 2.48
     },
     {
       "name": "RBL Bank Ltd.",
       "symbol": "RBLBANK",
       "sector": "Financial Services",
-      "weight": 1.4
+      "weight": 1.71
     },
     {
       "name": "Bandhan Bank Ltd.",
       "symbol": "BANDHANBNK",
       "sector": "Financial Services",
-      "weight": 0.96
+      "weight": 1.0
     }
   ],
   "sectors": [
@@ -82,5 +82,5 @@
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty_privatebanklist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

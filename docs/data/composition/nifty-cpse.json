@@ -1,8 +1,8 @@
 {
   "slug": "nifty-cpse",
   "index_name": "NIFTY Cpse",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-cpse",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20CPSE_Sector.js",
@@ -10,98 +10,98 @@
   "completeness": "full",
   "stock_count": 11,
   "weight_coverage": 100.01,
-  "top10_weight": 99.43,
+  "top10_weight": 99.36,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
-    {
-      "name": "Bharat Electronics Ltd.",
-      "symbol": "BEL",
-      "sector": "Capital Goods",
-      "weight": 20.98
-    },
     {
       "name": "NTPC Ltd.",
       "symbol": "NTPC",
       "sector": "Power",
-      "weight": 20.65
+      "weight": 19.87
+    },
+    {
+      "name": "Bharat Electronics Ltd.",
+      "symbol": "BEL",
+      "sector": "Capital Goods",
+      "weight": 19.69
     },
     {
       "name": "Power Grid Corporation of India Ltd.",
       "symbol": "POWERGRID",
       "sector": "Power",
-      "weight": 18.82
+      "weight": 19.54
     },
     {
       "name": "Coal India Ltd.",
       "symbol": "COALINDIA",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 13.91
+      "weight": 14.66
     },
     {
       "name": "Oil & Natural Gas Corporation Ltd.",
       "symbol": "ONGC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 12.89
+      "weight": 13.35
     },
     {
       "name": "NHPC Ltd.",
       "symbol": "NHPC",
       "sector": "Power",
-      "weight": 4.45
+      "weight": 4.62
     },
     {
       "name": "Oil India Ltd.",
       "symbol": "OIL",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 3.64
+      "weight": 3.69
     },
     {
       "name": "Cochin Shipyard Ltd.",
       "symbol": "COCHINSHIP",
       "sector": "Capital Goods",
-      "weight": 1.64
+      "weight": 1.6
     },
     {
       "name": "NLC India Ltd.",
       "symbol": "NLCINDIA",
       "sector": "Power",
-      "weight": 1.27
+      "weight": 1.2
     },
     {
       "name": "NBCC (India) Ltd.",
       "symbol": "NBCC",
       "sector": "Construction",
-      "weight": 1.18
+      "weight": 1.14
     },
     {
       "name": "SJVN Ltd.",
       "symbol": "SJVN",
       "sector": "Power",
-      "weight": 0.58
+      "weight": 0.65
     }
   ],
   "sectors": [
     {
       "name": "Power",
       "count": 5,
-      "weight": 45.76
+      "weight": 45.88
     },
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 3,
-      "weight": 30.44
+      "weight": 31.69
     },
     {
       "name": "Capital Goods",
       "count": 2,
-      "weight": 22.62
+      "weight": 21.29
     },
     {
       "name": "Construction",
       "count": 1,
-      "weight": 1.18
+      "weight": 1.14
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftycpselist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

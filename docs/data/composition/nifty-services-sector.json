@@ -1,149 +1,149 @@
 {
   "slug": "nifty-services-sector",
   "index_name": "NIFTY Services Sector",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-services-sector",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20SERVICES%20SECTOR_Sector.js",
   "source_type": "official_nse_indices_sector_chart",
   "completeness": "full",
   "stock_count": 30,
-  "weight_coverage": 99.98,
-  "top10_weight": 67.2,
+  "weight_coverage": 99.97,
+  "top10_weight": 67.12,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "Bharti Airtel Ltd.",
       "symbol": "BHARTIARTL",
       "sector": "Telecommunication",
-      "weight": 10.52
+      "weight": 10.05
     },
     {
       "name": "Infosys Ltd.",
       "symbol": "INFY",
       "sector": "Information Technology",
-      "weight": 10.36
-    },
-    {
-      "name": "HDFC Bank Ltd.",
-      "symbol": "HDFCBANK",
-      "sector": "Financial Services",
-      "weight": 8.52
-    },
-    {
-      "name": "ICICI Bank Ltd.",
-      "symbol": "ICICIBANK",
-      "sector": "Financial Services",
-      "weight": 7.68
+      "weight": 9.91
     },
     {
       "name": "Eternal Ltd.",
       "symbol": "ETERNAL",
       "sector": "Consumer Services",
-      "weight": 7.4
+      "weight": 8.53
+    },
+    {
+      "name": "HDFC Bank Ltd.",
+      "symbol": "HDFCBANK",
+      "sector": "Financial Services",
+      "weight": 8.1
+    },
+    {
+      "name": "ICICI Bank Ltd.",
+      "symbol": "ICICIBANK",
+      "sector": "Financial Services",
+      "weight": 7.26
     },
     {
       "name": "Tata Consultancy Services Ltd.",
       "symbol": "TCS",
       "sector": "Information Technology",
-      "weight": 7.1
-    },
-    {
-      "name": "NTPC Ltd.",
-      "symbol": "NTPC",
-      "sector": "Power",
-      "weight": 4.26
+      "weight": 7.24
     },
     {
       "name": "HCL Technologies Ltd.",
       "symbol": "HCLTECH",
       "sector": "Information Technology",
-      "weight": 4.05
+      "weight": 4.25
+    },
+    {
+      "name": "NTPC Ltd.",
+      "symbol": "NTPC",
+      "sector": "Power",
+      "weight": 4.22
     },
     {
       "name": "Adani Ports and Special Economic Zone Ltd.",
       "symbol": "ADANIPORTS",
       "sector": "Services",
-      "weight": 3.89
-    },
-    {
-      "name": "InterGlobe Aviation Ltd.",
-      "symbol": "INDIGO",
-      "sector": "Services",
-      "weight": 3.42
+      "weight": 4.09
     },
     {
       "name": "Power Grid Corporation of India Ltd.",
       "symbol": "POWERGRID",
       "sector": "Power",
-      "weight": 3.39
+      "weight": 3.47
+    },
+    {
+      "name": "InterGlobe Aviation Ltd.",
+      "symbol": "INDIGO",
+      "sector": "Services",
+      "weight": 3.43
     },
     {
       "name": "Tech Mahindra Ltd.",
       "symbol": "TECHM",
       "sector": "Information Technology",
-      "weight": 3.23
+      "weight": 3.28
     },
     {
       "name": "State Bank of India",
       "symbol": "SBIN",
       "sector": "Financial Services",
-      "weight": 3.06
-    },
-    {
-      "name": "Axis Bank Ltd.",
-      "symbol": "AXISBANK",
-      "sector": "Financial Services",
-      "weight": 2.54
+      "weight": 2.79
     },
     {
       "name": "Apollo Hospitals Enterprise Ltd.",
       "symbol": "APOLLOHOSP",
       "sector": "Healthcare",
-      "weight": 2.5
+      "weight": 2.78
+    },
+    {
+      "name": "Axis Bank Ltd.",
+      "symbol": "AXISBANK",
+      "sector": "Financial Services",
+      "weight": 2.51
     },
     {
       "name": "Kotak Mahindra Bank Ltd.",
       "symbol": "KOTAKBANK",
       "sector": "Financial Services",
-      "weight": 2.4
-    },
-    {
-      "name": "Adani Power Ltd.",
-      "symbol": "ADANIPOWER",
-      "sector": "Power",
-      "weight": 2.24
+      "weight": 2.39
     },
     {
       "name": "Max Healthcare Institute Ltd.",
       "symbol": "MAXHEALTH",
       "sector": "Healthcare",
-      "weight": 2.11
+      "weight": 2.34
+    },
+    {
+      "name": "Adani Power Ltd.",
+      "symbol": "ADANIPOWER",
+      "sector": "Power",
+      "weight": 2.18
     },
     {
       "name": "Bajaj Finance Ltd.",
       "symbol": "BAJFINANCE",
       "sector": "Financial Services",
-      "weight": 1.9
+      "weight": 1.97
     },
     {
       "name": "Avenue Supermarts Ltd.",
       "symbol": "DMART",
       "sector": "Consumer Services",
-      "weight": 1.56
+      "weight": 1.58
     },
     {
       "name": "Tata Power Co. Ltd.",
       "symbol": "TATAPOWER",
       "sector": "Power",
-      "weight": 1.45
+      "weight": 1.52
     },
     {
       "name": "Wipro Ltd.",
       "symbol": "WIPRO",
       "sector": "Information Technology",
-      "weight": 1.4
+      "weight": 1.41
     },
     {
       "name": "BSE Ltd.",
@@ -155,82 +155,82 @@
       "name": "Shriram Finance Ltd.",
       "symbol": "SHRIRAMFIN",
       "sector": "Financial Services",
-      "weight": 0.84
+      "weight": 0.73
     },
     {
       "name": "Bajaj Finserv Ltd.",
       "symbol": "BAJAJFINSV",
       "sector": "Financial Services",
-      "weight": 0.7
+      "weight": 0.66
     },
     {
       "name": "Federal Bank Ltd.",
       "symbol": "FEDERALBNK",
       "sector": "Financial Services",
-      "weight": 0.59
+      "weight": 0.53
     },
     {
       "name": "SBI Life Insurance Company Ltd.",
       "symbol": "SBILIFE",
       "sector": "Financial Services",
-      "weight": 0.54
-    },
-    {
-      "name": "Jio Financial Services Ltd.",
-      "symbol": "JIOFIN",
-      "sector": "Financial Services",
-      "weight": 0.47
-    },
-    {
-      "name": "HDFC Life Insurance Company Ltd.",
-      "symbol": "HDFCLIFE",
-      "sector": "Financial Services",
-      "weight": 0.41
+      "weight": 0.48
     },
     {
       "name": "IndusInd Bank Ltd.",
       "symbol": "INDUSINDBK",
       "sector": "Financial Services",
-      "weight": 0.4
+      "weight": 0.42
+    },
+    {
+      "name": "Jio Financial Services Ltd.",
+      "symbol": "JIOFIN",
+      "sector": "Financial Services",
+      "weight": 0.41
+    },
+    {
+      "name": "HDFC Life Insurance Company Ltd.",
+      "symbol": "HDFCLIFE",
+      "sector": "Financial Services",
+      "weight": 0.39
     }
   ],
   "sectors": [
     {
       "name": "Financial Services",
       "count": 14,
-      "weight": 31.1
+      "weight": 29.69
     },
     {
       "name": "Information Technology",
       "count": 5,
-      "weight": 26.15
+      "weight": 26.1
     },
     {
       "name": "Power",
       "count": 4,
-      "weight": 11.35
-    },
-    {
-      "name": "Telecommunication",
-      "count": 1,
-      "weight": 10.52
+      "weight": 11.4
     },
     {
       "name": "Consumer Services",
       "count": 2,
-      "weight": 8.96
+      "weight": 10.11
+    },
+    {
+      "name": "Telecommunication",
+      "count": 1,
+      "weight": 10.05
     },
     {
       "name": "Services",
       "count": 2,
-      "weight": 7.31
+      "weight": 7.52
     },
     {
       "name": "Healthcare",
       "count": 2,
-      "weight": 4.62
+      "weight": 5.12
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyservicelist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

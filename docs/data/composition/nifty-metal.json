@@ -1,121 +1,121 @@
 {
   "slug": "nifty-metal",
   "index_name": "NIFTY Metal",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-metal",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20METAL_Sector.js",
   "source_type": "official_nse_indices_sector_chart",
   "completeness": "full",
   "stock_count": 15,
-  "weight_coverage": 100.01,
-  "top10_weight": 87.04,
+  "weight_coverage": 99.98,
+  "top10_weight": 86.8,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
-    {
-      "name": "Tata Steel Ltd.",
-      "symbol": "TATASTEEL",
-      "sector": "Metals & Mining",
-      "weight": 16.56
-    },
     {
       "name": "Hindalco Industries Ltd.",
       "symbol": "HINDALCO",
       "sector": "Metals & Mining",
-      "weight": 16.17
+      "weight": 16.74
+    },
+    {
+      "name": "Tata Steel Ltd.",
+      "symbol": "TATASTEEL",
+      "sector": "Metals & Mining",
+      "weight": 16.57
     },
     {
       "name": "JSW Steel Ltd.",
       "symbol": "JSWSTEEL",
       "sector": "Metals & Mining",
-      "weight": 15.45
+      "weight": 16.0
     },
     {
       "name": "Adani Enterprises Ltd.",
       "symbol": "ADANIENT",
       "sector": "Metals & Mining",
-      "weight": 10.77
+      "weight": 9.69
     },
     {
       "name": "Vedanta Aluminium Metal Ltd.",
       "symbol": "VAML",
       "sector": "Metals & Mining",
-      "weight": 7.79
-    },
-    {
-      "name": "Vedanta Ltd.",
-      "symbol": "VEDL",
-      "sector": "Metals & Mining",
-      "weight": 5.15
+      "weight": 7.45
     },
     {
       "name": "Jindal Steel Ltd.",
       "symbol": "JINDALSTEL",
       "sector": "Metals & Mining",
-      "weight": 5.11
+      "weight": 5.15
+    },
+    {
+      "name": "Vedanta Ltd.",
+      "symbol": "VEDL",
+      "sector": "Metals & Mining",
+      "weight": 5.12
     },
     {
       "name": "APL Apollo Tubes Ltd.",
       "symbol": "APLAPOLLO",
       "sector": "Capital Goods",
-      "weight": 3.52
+      "weight": 3.63
     },
     {
       "name": "National Aluminium Co. Ltd.",
       "symbol": "NATIONALUM",
       "sector": "Metals & Mining",
-      "weight": 3.38
+      "weight": 3.23
     },
     {
       "name": "Hindustan Zinc Ltd.",
       "symbol": "HINDZINC",
       "sector": "Metals & Mining",
-      "weight": 3.14
-    },
-    {
-      "name": "NMDC Ltd.",
-      "symbol": "NMDC",
-      "sector": "Metals & Mining",
-      "weight": 2.9
+      "weight": 3.22
     },
     {
       "name": "Steel Authority of India Ltd.",
       "symbol": "SAIL",
       "sector": "Metals & Mining",
-      "weight": 2.82
+      "weight": 3.21
+    },
+    {
+      "name": "NMDC Ltd.",
+      "symbol": "NMDC",
+      "sector": "Metals & Mining",
+      "weight": 2.8
     },
     {
       "name": "Jindal Stainless Ltd.",
       "symbol": "JSL",
       "sector": "Metals & Mining",
-      "weight": 2.78
+      "weight": 2.75
     },
     {
       "name": "Lloyds Metals And Energy Ltd.",
       "symbol": "LLOYDSME",
       "sector": "Metals & Mining",
-      "weight": 2.52
+      "weight": 2.59
     },
     {
       "name": "Hindustan Copper Ltd.",
       "symbol": "HINDCOPPER",
       "sector": "Metals & Mining",
-      "weight": 1.95
+      "weight": 1.83
     }
   ],
   "sectors": [
     {
       "name": "Metals & Mining",
       "count": 14,
-      "weight": 96.48
+      "weight": 96.37
     },
     {
       "name": "Capital Goods",
       "count": 1,
-      "weight": 3.52
+      "weight": 3.63
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftymetallist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

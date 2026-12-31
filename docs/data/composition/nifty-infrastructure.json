@@ -1,101 +1,101 @@
 {
   "slug": "nifty-infrastructure",
   "index_name": "NIFTY Infrastructure",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-infrastructure",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20INFRASTRUCTURE_Sector.js",
   "source_type": "official_nse_indices_sector_chart",
   "completeness": "full",
   "stock_count": 30,
-  "weight_coverage": 100.0,
-  "top10_weight": 71.62,
+  "weight_coverage": 100.01,
+  "top10_weight": 71.15,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "Reliance Industries Ltd.",
       "symbol": "RELIANCE",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 20.9
+      "weight": 20.02
     },
     {
       "name": "Bharti Airtel Ltd.",
       "symbol": "BHARTIARTL",
       "sector": "Telecommunication",
-      "weight": 15.99
+      "weight": 15.39
     },
     {
       "name": "Larsen & Toubro Ltd.",
       "symbol": "LT",
       "sector": "Construction",
-      "weight": 12.04
+      "weight": 12.67
     },
     {
       "name": "NTPC Ltd.",
       "symbol": "NTPC",
       "sector": "Power",
-      "weight": 3.9
-    },
-    {
-      "name": "UltraTech Cement Ltd.",
-      "symbol": "ULTRACEMCO",
-      "sector": "Construction Materials",
-      "weight": 3.72
+      "weight": 3.87
     },
     {
       "name": "Adani Ports and Special Economic Zone Ltd.",
       "symbol": "ADANIPORTS",
       "sector": "Services",
-      "weight": 3.56
+      "weight": 3.75
     },
     {
-      "name": "InterGlobe Aviation Ltd.",
-      "symbol": "INDIGO",
-      "sector": "Services",
-      "weight": 3.13
+      "name": "UltraTech Cement Ltd.",
+      "symbol": "ULTRACEMCO",
+      "sector": "Construction Materials",
+      "weight": 3.61
     },
     {
       "name": "Power Grid Corporation of India Ltd.",
       "symbol": "POWERGRID",
       "sector": "Power",
-      "weight": 3.1
+      "weight": 3.19
+    },
+    {
+      "name": "InterGlobe Aviation Ltd.",
+      "symbol": "INDIGO",
+      "sector": "Services",
+      "weight": 3.14
     },
     {
       "name": "Grasim Industries Ltd.",
       "symbol": "GRASIM",
       "sector": "Construction Materials",
-      "weight": 2.99
+      "weight": 2.96
     },
     {
       "name": "Apollo Hospitals Enterprise Ltd.",
       "symbol": "APOLLOHOSP",
       "sector": "Healthcare",
-      "weight": 2.29
+      "weight": 2.55
     },
     {
       "name": "Oil & Natural Gas Corporation Ltd.",
       "symbol": "ONGC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.13
-    },
-    {
-      "name": "Adani Power Ltd.",
-      "symbol": "ADANIPOWER",
-      "sector": "Power",
-      "weight": 2.05
+      "weight": 2.18
     },
     {
       "name": "Max Healthcare Institute Ltd.",
       "symbol": "MAXHEALTH",
       "sector": "Healthcare",
-      "weight": 1.93
+      "weight": 2.14
     },
     {
       "name": "Indian Hotels Co. Ltd.",
       "symbol": "INDHOTEL",
       "sector": "Consumer Services",
-      "weight": 1.92
+      "weight": 2.1
+    },
+    {
+      "name": "Adani Power Ltd.",
+      "symbol": "ADANIPOWER",
+      "sector": "Power",
+      "weight": 2.0
     },
     {
       "name": "Samvardhana Motherson International Ltd.",
@@ -113,144 +113,144 @@
       "name": "Cummins India Ltd.",
       "symbol": "CUMMINSIND",
       "sector": "Capital Goods",
-      "weight": 1.42
-    },
-    {
-      "name": "CG Power and Industrial Solutions Ltd.",
-      "symbol": "CGPOWER",
-      "sector": "Capital Goods",
-      "weight": 1.37
-    },
-    {
-      "name": "GE Vernova T&D India Ltd.",
-      "symbol": "GVT&D",
-      "sector": "Capital Goods",
-      "weight": 1.35
-    },
-    {
-      "name": "Tata Power Co. Ltd.",
-      "symbol": "TATAPOWER",
-      "sector": "Power",
-      "weight": 1.33
+      "weight": 1.47
     },
     {
       "name": "Indian Oil Corporation Ltd.",
       "symbol": "IOC",
       "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.42
+    },
+    {
+      "name": "Tata Power Co. Ltd.",
+      "symbol": "TATAPOWER",
+      "sector": "Power",
+      "weight": 1.4
+    },
+    {
+      "name": "CG Power and Industrial Solutions Ltd.",
+      "symbol": "CGPOWER",
+      "sector": "Capital Goods",
+      "weight": 1.35
+    },
+    {
+      "name": "Bharat Forge Ltd.",
+      "symbol": "BHARATFORG",
+      "sector": "Automobile and Auto Components",
       "weight": 1.31
     },
     {
       "name": "DLF Ltd.",
       "symbol": "DLF",
       "sector": "Realty",
-      "weight": 1.27
+      "weight": 1.3
     },
     {
       "name": "GAIL (India) Ltd.",
       "symbol": "GAIL",
       "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.27
+    },
+    {
+      "name": "GE Vernova T&D India Ltd.",
+      "symbol": "GVT&D",
+      "sector": "Capital Goods",
       "weight": 1.26
-    },
-    {
-      "name": "Bharat Forge Ltd.",
-      "symbol": "BHARATFORG",
-      "sector": "Automobile and Auto Components",
-      "weight": 1.25
-    },
-    {
-      "name": "Indus Towers Ltd.",
-      "symbol": "INDUSTOWER",
-      "sector": "Telecommunication",
-      "weight": 1.2
-    },
-    {
-      "name": "Suzlon Energy Ltd.",
-      "symbol": "SUZLON",
-      "sector": "Capital Goods",
-      "weight": 1.09
-    },
-    {
-      "name": "Ashok Leyland Ltd.",
-      "symbol": "ASHOKLEY",
-      "sector": "Capital Goods",
-      "weight": 1.07
     },
     {
       "name": "Fortis Healthcare Ltd.",
       "symbol": "FORTIS",
       "sector": "Healthcare",
-      "weight": 1.07
+      "weight": 1.22
     },
     {
-      "name": "Adani Green Energy Ltd.",
-      "symbol": "ADANIGREEN",
-      "sector": "Power",
-      "weight": 1.05
+      "name": "Indus Towers Ltd.",
+      "symbol": "INDUSTOWER",
+      "sector": "Telecommunication",
+      "weight": 1.19
+    },
+    {
+      "name": "Ashok Leyland Ltd.",
+      "symbol": "ASHOKLEY",
+      "sector": "Capital Goods",
+      "weight": 0.98
     },
     {
       "name": "Hindustan Petroleum Corporation Ltd.",
       "symbol": "HINDPETRO",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.91
+      "weight": 0.98
+    },
+    {
+      "name": "Suzlon Energy Ltd.",
+      "symbol": "SUZLON",
+      "sector": "Capital Goods",
+      "weight": 0.97
+    },
+    {
+      "name": "Adani Green Energy Ltd.",
+      "symbol": "ADANIGREEN",
+      "sector": "Power",
+      "weight": 0.92
     }
   ],
   "sectors": [
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 6,
-      "weight": 28.03
+      "weight": 27.39
     },
     {
       "name": "Telecommunication",
       "count": 2,
-      "weight": 17.19
+      "weight": 16.58
     },
     {
       "name": "Construction",
       "count": 1,
-      "weight": 12.04
+      "weight": 12.67
     },
     {
       "name": "Power",
       "count": 5,
-      "weight": 11.43
-    },
-    {
-      "name": "Construction Materials",
-      "count": 2,
-      "weight": 6.71
+      "weight": 11.37
     },
     {
       "name": "Services",
       "count": 2,
-      "weight": 6.69
+      "weight": 6.9
+    },
+    {
+      "name": "Construction Materials",
+      "count": 2,
+      "weight": 6.56
     },
     {
       "name": "Capital Goods",
       "count": 5,
-      "weight": 6.29
+      "weight": 6.03
     },
     {
       "name": "Healthcare",
       "count": 3,
-      "weight": 5.3
+      "weight": 5.92
     },
     {
       "name": "Automobile and Auto Components",
       "count": 2,
-      "weight": 3.12
+      "weight": 3.18
     },
     {
       "name": "Consumer Services",
       "count": 1,
-      "weight": 1.92
+      "weight": 2.1
     },
     {
       "name": "Realty",
       "count": 1,
-      "weight": 1.27
+      "weight": 1.3
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyinfralist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

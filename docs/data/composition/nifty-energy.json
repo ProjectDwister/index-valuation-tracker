@@ -1,197 +1,203 @@
 {
   "slug": "nifty-energy",
   "index_name": "NIFTY Energy",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-energy",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20ENERGY_Sector.js",
   "source_type": "official_nse_indices_sector_chart",
   "completeness": "full",
   "stock_count": 40,
-  "weight_coverage": 100.0,
-  "top10_weight": 59.94,
+  "weight_coverage": 100.02,
+  "top10_weight": 59.39,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "Reliance Industries Ltd.",
       "symbol": "RELIANCE",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 11.28
+      "weight": 10.05
     },
     {
       "name": "Coal India Ltd.",
       "symbol": "COALINDIA",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 9.17
+      "weight": 9.76
     },
     {
       "name": "Oil & Natural Gas Corporation Ltd.",
       "symbol": "ONGC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 8.97
+      "weight": 8.89
     },
     {
       "name": "NTPC Ltd.",
       "symbol": "NTPC",
       "sector": "Power",
-      "weight": 6.2
+      "weight": 6.25
     },
     {
       "name": "GAIL (India) Ltd.",
       "symbol": "GAIL",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 5.32
+      "weight": 5.18
     },
     {
       "name": "Power Grid Corporation of India Ltd.",
       "symbol": "POWERGRID",
       "sector": "Power",
-      "weight": 4.93
+      "weight": 5.14
     },
     {
       "name": "Bharat Heavy Electricals Ltd.",
       "symbol": "BHEL",
       "sector": "Capital Goods",
-      "weight": 3.93
+      "weight": 4.25
     },
     {
       "name": "CG Power and Industrial Solutions Ltd.",
       "symbol": "CGPOWER",
       "sector": "Capital Goods",
-      "weight": 3.47
-    },
-    {
-      "name": "GE Vernova T&D India Ltd.",
-      "symbol": "GVT&D",
-      "sector": "Capital Goods",
-      "weight": 3.41
+      "weight": 3.44
     },
     {
       "name": "Adani Power Ltd.",
       "symbol": "ADANIPOWER",
       "sector": "Power",
-      "weight": 3.26
+      "weight": 3.23
     },
     {
-      "name": "Suzlon Energy Ltd.",
-      "symbol": "SUZLON",
+      "name": "GE Vernova T&D India Ltd.",
+      "symbol": "GVT&D",
       "sector": "Capital Goods",
-      "weight": 2.77
-    },
-    {
-      "name": "Petronet LNG Ltd.",
-      "symbol": "PETRONET",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.6
-    },
-    {
-      "name": "Oil India Ltd.",
-      "symbol": "OIL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.53
-    },
-    {
-      "name": "Hitachi Energy India Ltd.",
-      "symbol": "POWERINDIA",
-      "sector": "Capital Goods",
-      "weight": 2.53
-    },
-    {
-      "name": "ABB India Ltd.",
-      "symbol": "ABB",
-      "sector": "Capital Goods",
-      "weight": 2.39
-    },
-    {
-      "name": "Bharat Petroleum Corporation Ltd.",
-      "symbol": "BPCL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.24
-    },
-    {
-      "name": "Tata Power Co. Ltd.",
-      "symbol": "TATAPOWER",
-      "sector": "Power",
-      "weight": 2.11
+      "weight": 3.2
     },
     {
       "name": "Aegis Logistics Ltd.",
       "symbol": "AEGISLOG",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.06
+      "weight": 2.7
+    },
+    {
+      "name": "Petronet LNG Ltd.",
+      "symbol": "PETRONET",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 2.66
+    },
+    {
+      "name": "ABB India Ltd.",
+      "symbol": "ABB",
+      "sector": "Capital Goods",
+      "weight": 2.62
+    },
+    {
+      "name": "Hitachi Energy India Ltd.",
+      "symbol": "POWERINDIA",
+      "sector": "Capital Goods",
+      "weight": 2.54
+    },
+    {
+      "name": "Oil India Ltd.",
+      "symbol": "OIL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 2.46
+    },
+    {
+      "name": "Suzlon Energy Ltd.",
+      "symbol": "SUZLON",
+      "sector": "Capital Goods",
+      "weight": 2.46
+    },
+    {
+      "name": "Tata Power Co. Ltd.",
+      "symbol": "TATAPOWER",
+      "sector": "Power",
+      "weight": 2.26
     },
     {
       "name": "Siemens Ltd.",
       "symbol": "SIEMENS",
       "sector": "Capital Goods",
-      "weight": 2.05
+      "weight": 2.2
+    },
+    {
+      "name": "Bharat Petroleum Corporation Ltd.",
+      "symbol": "BPCL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 2.08
     },
     {
       "name": "Indian Oil Corporation Ltd.",
       "symbol": "IOC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 1.91
+      "weight": 1.94
     },
     {
       "name": "Siemens Energy India Ltd.",
       "symbol": "ENRIN",
       "sector": "Capital Goods",
-      "weight": 1.83
+      "weight": 1.93
     },
     {
       "name": "Adani Energy Solutions Ltd.",
       "symbol": "ADANIENSOL",
       "sector": "Power",
-      "weight": 1.69
+      "weight": 1.67
     },
     {
       "name": "Adani Green Energy Ltd.",
       "symbol": "ADANIGREEN",
       "sector": "Power",
-      "weight": 1.66
-    },
-    {
-      "name": "Adani Total Gas Ltd.",
-      "symbol": "ATGL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 1.59
+      "weight": 1.48
     },
     {
       "name": "Hindustan Petroleum Corporation Ltd.",
       "symbol": "HINDPETRO",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 1.33
+      "weight": 1.34
     },
     {
-      "name": "NHPC Ltd.",
-      "symbol": "NHPC",
-      "sector": "Power",
-      "weight": 1.17
+      "name": "Adani Total Gas Ltd.",
+      "symbol": "ATGL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.33
     },
     {
       "name": "JSW Energy Ltd.",
       "symbol": "JSWENERGY",
       "sector": "Power",
-      "weight": 1.14
+      "weight": 1.24
+    },
+    {
+      "name": "NHPC Ltd.",
+      "symbol": "NHPC",
+      "sector": "Power",
+      "weight": 1.22
     },
     {
       "name": "Indraprastha Gas Ltd.",
       "symbol": "IGL",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 1.07
-    },
-    {
-      "name": "TD Power Systems Ltd.",
-      "symbol": "TDPOWERSYS",
-      "sector": "Capital Goods",
-      "weight": 0.92
+      "weight": 1.04
     },
     {
       "name": "Torrent Power Ltd.",
       "symbol": "TORNTPOWER",
       "sector": "Power",
-      "weight": 0.87
+      "weight": 0.99
+    },
+    {
+      "name": "TD Power Systems Ltd.",
+      "symbol": "TDPOWERSYS",
+      "sector": "Capital Goods",
+      "weight": 0.89
+    },
+    {
+      "name": "Mahanagar Gas Ltd.",
+      "symbol": "MGL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 0.67
     },
     {
       "name": "Thermax Ltd.",
@@ -200,34 +206,34 @@
       "weight": 0.66
     },
     {
-      "name": "Mahanagar Gas Ltd.",
-      "symbol": "MGL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.63
-    },
-    {
-      "name": "NLC India Ltd.",
-      "symbol": "NLCINDIA",
-      "sector": "Power",
-      "weight": 0.33
-    },
-    {
       "name": "Castrol India Ltd.",
       "symbol": "CASTROLIND",
       "sector": "Oil Gas & Consumable Fuels",
       "weight": 0.32
     },
     {
-      "name": "Inox Wind Ltd.",
-      "symbol": "INOXWIND",
-      "sector": "Capital Goods",
-      "weight": 0.32
-    },
-    {
       "name": "CESC Ltd.",
       "symbol": "CESC",
       "sector": "Power",
-      "weight": 0.31
+      "weight": 0.32
+    },
+    {
+      "name": "NLC India Ltd.",
+      "symbol": "NLCINDIA",
+      "sector": "Power",
+      "weight": 0.32
+    },
+    {
+      "name": "Inox Wind Ltd.",
+      "symbol": "INOXWIND",
+      "sector": "Capital Goods",
+      "weight": 0.3
+    },
+    {
+      "name": "Nava Ltd.",
+      "symbol": "NAVA",
+      "sector": "Power",
+      "weight": 0.3
     },
     {
       "name": "NTPC Green Energy Ltd.",
@@ -236,41 +242,35 @@
       "weight": 0.3
     },
     {
-      "name": "Nava Ltd.",
-      "symbol": "NAVA",
-      "sector": "Power",
-      "weight": 0.29
-    },
-    {
       "name": "Jaiprakash Power Ventures Ltd.",
       "symbol": "JPPOWER",
       "sector": "Power",
-      "weight": 0.25
+      "weight": 0.21
     },
     {
       "name": "Reliance Power Ltd.",
       "symbol": "RPOWER",
       "sector": "Power",
-      "weight": 0.19
+      "weight": 0.18
     }
   ],
   "sectors": [
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 14,
-      "weight": 51.03
+      "weight": 50.4
     },
     {
       "name": "Power",
       "count": 15,
-      "weight": 24.68
+      "weight": 25.11
     },
     {
       "name": "Capital Goods",
       "count": 11,
-      "weight": 24.29
+      "weight": 24.49
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftyenergylist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

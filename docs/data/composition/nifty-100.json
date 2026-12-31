@@ -1,95 +1,95 @@
 {
   "slug": "nifty-100",
   "index_name": "NIFTY 100",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/broad-based-indices/nifty-100",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20100_Sector.js",
   "source_type": "official_nse_indices_sector_chart",
   "completeness": "full",
   "stock_count": 100,
-  "weight_coverage": 100.0,
-  "top10_weight": 45.02,
+  "weight_coverage": 100.04,
+  "top10_weight": 44.4,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "HDFC Bank Ltd.",
       "symbol": "HDFCBANK",
       "sector": "Financial Services",
-      "weight": 9.13
+      "weight": 9.15
     },
     {
       "name": "ICICI Bank Ltd.",
       "symbol": "ICICIBANK",
       "sector": "Financial Services",
-      "weight": 8.23
+      "weight": 8.19
     },
     {
       "name": "Reliance Industries Ltd.",
       "symbol": "RELIANCE",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 6.3
+      "weight": 5.78
     },
     {
       "name": "Bharti Airtel Ltd.",
       "symbol": "BHARTIARTL",
       "sector": "Telecommunication",
-      "weight": 4.45
+      "weight": 4.2
     },
     {
       "name": "Larsen & Toubro Ltd.",
       "symbol": "LT",
       "sector": "Construction",
-      "weight": 3.35
+      "weight": 3.46
     },
     {
       "name": "State Bank of India",
       "symbol": "SBIN",
       "sector": "Financial Services",
-      "weight": 3.28
-    },
-    {
-      "name": "Infosys Ltd.",
-      "symbol": "INFY",
-      "sector": "Information Technology",
-      "weight": 2.85
+      "weight": 3.15
     },
     {
       "name": "Axis Bank Ltd.",
       "symbol": "AXISBANK",
       "sector": "Financial Services",
-      "weight": 2.73
+      "weight": 2.84
+    },
+    {
+      "name": "Infosys Ltd.",
+      "symbol": "INFY",
+      "sector": "Information Technology",
+      "weight": 2.7
     },
     {
       "name": "Kotak Mahindra Bank Ltd.",
       "symbol": "KOTAKBANK",
       "sector": "Financial Services",
-      "weight": 2.57
-    },
-    {
-      "name": "Mahindra & Mahindra Ltd.",
-      "symbol": "M&M",
-      "sector": "Automobile and Auto Components",
-      "weight": 2.13
+      "weight": 2.7
     },
     {
       "name": "Bajaj Finance Ltd.",
       "symbol": "BAJFINANCE",
       "sector": "Financial Services",
-      "weight": 2.04
+      "weight": 2.23
     },
     {
-      "name": "ITC Ltd.",
-      "symbol": "ITC",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 2.04
+      "name": "Mahindra & Mahindra Ltd.",
+      "symbol": "M&M",
+      "sector": "Automobile and Auto Components",
+      "weight": 2.17
     },
     {
       "name": "Eternal Ltd.",
       "symbol": "ETERNAL",
       "sector": "Consumer Services",
-      "weight": 1.89
+      "weight": 2.13
+    },
+    {
+      "name": "ITC Ltd.",
+      "symbol": "ITC",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 2.01
     },
     {
       "name": "Tata Consultancy Services Ltd.",
@@ -101,109 +101,109 @@
       "name": "Sun Pharmaceutical Industries Ltd.",
       "symbol": "SUNPHARMA",
       "sector": "Healthcare",
-      "weight": 1.42
+      "weight": 1.64
     },
     {
       "name": "Titan Company Ltd.",
       "symbol": "TITAN",
       "sector": "Consumer Durables",
-      "weight": 1.33
+      "weight": 1.38
     },
     {
       "name": "Hindustan Unilever Ltd.",
       "symbol": "HINDUNILVR",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 1.3
-    },
-    {
-      "name": "Maruti Suzuki India Ltd.",
-      "symbol": "MARUTI",
-      "sector": "Automobile and Auto Components",
-      "weight": 1.23
+      "weight": 1.32
     },
     {
       "name": "BSE Ltd.",
       "symbol": "BSE",
       "sector": "Financial Services",
-      "weight": 1.13
-    },
-    {
-      "name": "NTPC Ltd.",
-      "symbol": "NTPC",
-      "sector": "Power",
-      "weight": 1.09
+      "weight": 1.19
     },
     {
       "name": "Divi's Laboratories Ltd.",
       "symbol": "DIVISLAB",
       "sector": "Healthcare",
-      "weight": 1.05
+      "weight": 1.17
+    },
+    {
+      "name": "Maruti Suzuki India Ltd.",
+      "symbol": "MARUTI",
+      "sector": "Automobile and Auto Components",
+      "weight": 1.17
     },
     {
       "name": "HCL Technologies Ltd.",
       "symbol": "HCLTECH",
       "sector": "Information Technology",
-      "weight": 1.03
+      "weight": 1.06
     },
     {
-      "name": "UltraTech Cement Ltd.",
-      "symbol": "ULTRACEMCO",
-      "sector": "Construction Materials",
-      "weight": 1.03
-    },
-    {
-      "name": "Bharat Electronics Ltd.",
-      "symbol": "BEL",
-      "sector": "Capital Goods",
-      "weight": 1.0
+      "name": "NTPC Ltd.",
+      "symbol": "NTPC",
+      "sector": "Power",
+      "weight": 1.06
     },
     {
       "name": "Adani Ports and Special Economic Zone Ltd.",
       "symbol": "ADANIPORTS",
       "sector": "Services",
-      "weight": 0.99
+      "weight": 1.02
     },
     {
-      "name": "Tata Steel Ltd.",
-      "symbol": "TATASTEEL",
-      "sector": "Metals & Mining",
-      "weight": 0.94
+      "name": "Bharat Electronics Ltd.",
+      "symbol": "BEL",
+      "sector": "Capital Goods",
+      "weight": 1.02
+    },
+    {
+      "name": "UltraTech Cement Ltd.",
+      "symbol": "ULTRACEMCO",
+      "sector": "Construction Materials",
+      "weight": 0.98
     },
     {
       "name": "Hindalco Industries Ltd.",
       "symbol": "HINDALCO",
       "sector": "Metals & Mining",
-      "weight": 0.91
+      "weight": 0.93
     },
     {
-      "name": "Shriram Finance Ltd.",
-      "symbol": "SHRIRAMFIN",
-      "sector": "Financial Services",
-      "weight": 0.9
-    },
-    {
-      "name": "InterGlobe Aviation Ltd.",
-      "symbol": "INDIGO",
-      "sector": "Services",
-      "weight": 0.87
+      "name": "Tata Steel Ltd.",
+      "symbol": "TATASTEEL",
+      "sector": "Metals & Mining",
+      "weight": 0.92
     },
     {
       "name": "JSW Steel Ltd.",
       "symbol": "JSWSTEEL",
       "sector": "Metals & Mining",
-      "weight": 0.87
+      "weight": 0.89
     },
     {
       "name": "Power Grid Corporation of India Ltd.",
       "symbol": "POWERGRID",
       "sector": "Power",
+      "weight": 0.87
+    },
+    {
+      "name": "InterGlobe Aviation Ltd.",
+      "symbol": "INDIGO",
+      "sector": "Services",
       "weight": 0.86
     },
     {
-      "name": "Grasim Industries Ltd.",
-      "symbol": "GRASIM",
-      "sector": "Construction Materials",
+      "name": "Shriram Finance Ltd.",
+      "symbol": "SHRIRAMFIN",
+      "sector": "Financial Services",
       "weight": 0.83
+    },
+    {
+      "name": "Eicher Motors Ltd.",
+      "symbol": "EICHERMOT",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.82
     },
     {
       "name": "Tech Mahindra Ltd.",
@@ -212,46 +212,58 @@
       "weight": 0.82
     },
     {
+      "name": "Bajaj Auto Ltd.",
+      "symbol": "BAJAJ-AUTO",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.81
+    },
+    {
+      "name": "Grasim Industries Ltd.",
+      "symbol": "GRASIM",
+      "sector": "Construction Materials",
+      "weight": 0.81
+    },
+    {
+      "name": "Trent Ltd.",
+      "symbol": "TRENT",
+      "sector": "Consumer Services",
+      "weight": 0.79
+    },
+    {
       "name": "Asian Paints Ltd.",
       "symbol": "ASIANPAINT",
       "sector": "Consumer Durables",
       "weight": 0.78
     },
     {
-      "name": "Bajaj Auto Ltd.",
-      "symbol": "BAJAJ-AUTO",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.78
-    },
-    {
-      "name": "Eicher Motors Ltd.",
-      "symbol": "EICHERMOT",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.76
-    },
-    {
       "name": "Bajaj Finserv Ltd.",
       "symbol": "BAJAJFINSV",
       "sector": "Financial Services",
-      "weight": 0.75
-    },
-    {
-      "name": "Trent Ltd.",
-      "symbol": "TRENT",
-      "sector": "Consumer Services",
-      "weight": 0.75
-    },
-    {
-      "name": "TVS Motor Company Ltd.",
-      "symbol": "TVSMOTOR",
-      "sector": "Automobile and Auto Components",
       "weight": 0.74
     },
     {
       "name": "Hindustan Aeronautics Ltd.",
       "symbol": "HAL",
       "sector": "Capital Goods",
-      "weight": 0.68
+      "weight": 0.72
+    },
+    {
+      "name": "TVS Motor Company Ltd.",
+      "symbol": "TVSMOTOR",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.71
+    },
+    {
+      "name": "Apollo Hospitals Enterprise Ltd.",
+      "symbol": "APOLLOHOSP",
+      "sector": "Healthcare",
+      "weight": 0.7
+    },
+    {
+      "name": "Coal India Ltd.",
+      "symbol": "COALINDIA",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 0.65
     },
     {
       "name": "Nestle India Ltd.",
@@ -260,28 +272,10 @@
       "weight": 0.65
     },
     {
-      "name": "Apollo Hospitals Enterprise Ltd.",
-      "symbol": "APOLLOHOSP",
+      "name": "Cipla Ltd.",
+      "symbol": "CIPLA",
       "sector": "Healthcare",
-      "weight": 0.64
-    },
-    {
-      "name": "Coal India Ltd.",
-      "symbol": "COALINDIA",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.64
-    },
-    {
-      "name": "Adani Enterprises Ltd.",
-      "symbol": "ADANIENT",
-      "sector": "Metals & Mining",
-      "weight": 0.61
-    },
-    {
-      "name": "Tata Motors Ltd.",
-      "symbol": "TMCV",
-      "sector": "Capital Goods",
-      "weight": 0.61
+      "weight": 0.6
     },
     {
       "name": "Oil & Natural Gas Corporation Ltd.",
@@ -290,32 +284,44 @@
       "weight": 0.59
     },
     {
-      "name": "SBI Life Insurance Company Ltd.",
-      "symbol": "SBILIFE",
-      "sector": "Financial Services",
+      "name": "Max Healthcare Institute Ltd.",
+      "symbol": "MAXHEALTH",
+      "sector": "Healthcare",
       "weight": 0.58
     },
     {
-      "name": "Adani Power Ltd.",
-      "symbol": "ADANIPOWER",
-      "sector": "Power",
+      "name": "Tata Motors Ltd.",
+      "symbol": "TMCV",
+      "sector": "Capital Goods",
       "weight": 0.57
     },
     {
       "name": "Dr. Reddy's Laboratories Ltd.",
       "symbol": "DRREDDY",
       "sector": "Healthcare",
-      "weight": 0.57
-    },
-    {
-      "name": "Cipla Ltd.",
-      "symbol": "CIPLA",
-      "sector": "Healthcare",
       "weight": 0.56
     },
     {
-      "name": "Max Healthcare Institute Ltd.",
-      "symbol": "MAXHEALTH",
+      "name": "Adani Power Ltd.",
+      "symbol": "ADANIPOWER",
+      "sector": "Power",
+      "weight": 0.55
+    },
+    {
+      "name": "SBI Life Insurance Company Ltd.",
+      "symbol": "SBILIFE",
+      "sector": "Financial Services",
+      "weight": 0.55
+    },
+    {
+      "name": "Adani Enterprises Ltd.",
+      "symbol": "ADANIENT",
+      "sector": "Metals & Mining",
+      "weight": 0.54
+    },
+    {
+      "name": "Torrent Pharmaceuticals Ltd.",
+      "symbol": "TORNTPHARM",
       "sector": "Healthcare",
       "weight": 0.54
     },
@@ -329,25 +335,19 @@
       "name": "Samvardhana Motherson International Ltd.",
       "symbol": "MOTHERSON",
       "sector": "Automobile and Auto Components",
-      "weight": 0.52
-    },
-    {
-      "name": "Torrent Pharmaceuticals Ltd.",
-      "symbol": "TORNTPHARM",
-      "sector": "Healthcare",
-      "weight": 0.52
-    },
-    {
-      "name": "Jio Financial Services Ltd.",
-      "symbol": "JIOFIN",
-      "sector": "Financial Services",
-      "weight": 0.5
+      "weight": 0.51
     },
     {
       "name": "Tata Consumer Products Ltd.",
       "symbol": "TATACONSUM",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 0.49
+      "weight": 0.5
+    },
+    {
+      "name": "Jio Financial Services Ltd.",
+      "symbol": "JIOFIN",
+      "sector": "Financial Services",
+      "weight": 0.46
     },
     {
       "name": "HDFC Life Insurance Company Ltd.",
@@ -356,27 +356,21 @@
       "weight": 0.44
     },
     {
-      "name": "Vedanta Aluminium Metal Ltd.",
-      "symbol": "VAML",
-      "sector": "Metals & Mining",
-      "weight": 0.44
-    },
-    {
       "name": "Bharat Petroleum Corporation Ltd.",
       "symbol": "BPCL",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.43
+      "weight": 0.42
     },
     {
-      "name": "Varun Beverages Ltd.",
-      "symbol": "VBL",
-      "sector": "Fast Moving Consumer Goods",
+      "name": "Vedanta Aluminium Metal Ltd.",
+      "symbol": "VAML",
+      "sector": "Metals & Mining",
       "weight": 0.41
     },
     {
-      "name": "Britannia Industries Ltd.",
-      "symbol": "BRITANNIA",
-      "sector": "Fast Moving Consumer Goods",
+      "name": "Cummins India Ltd.",
+      "symbol": "CUMMINSIND",
+      "sector": "Capital Goods",
       "weight": 0.4
     },
     {
@@ -386,63 +380,69 @@
       "weight": 0.4
     },
     {
-      "name": "Cummins India Ltd.",
-      "symbol": "CUMMINSIND",
-      "sector": "Capital Goods",
-      "weight": 0.39
-    },
-    {
-      "name": "CG Power and Industrial Solutions Ltd.",
-      "symbol": "CGPOWER",
-      "sector": "Capital Goods",
-      "weight": 0.38
-    },
-    {
-      "name": "Bajaj Holdings & Investment Ltd.",
-      "symbol": "BAJAJHLDNG",
-      "sector": "Financial Services",
-      "weight": 0.37
-    },
-    {
-      "name": "Tata Power Co. Ltd.",
-      "symbol": "TATAPOWER",
-      "sector": "Power",
-      "weight": 0.37
-    },
-    {
-      "name": "Tata Motors Passenger Vehicles Ltd.",
-      "symbol": "TMPV",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.37
-    },
-    {
-      "name": "Bank of Baroda",
-      "symbol": "BANKBARODA",
-      "sector": "Financial Services",
-      "weight": 0.36
+      "name": "Varun Beverages Ltd.",
+      "symbol": "VBL",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.4
     },
     {
       "name": "HDFC Asset Management Company Ltd.",
       "symbol": "HDFCAMC",
       "sector": "Financial Services",
-      "weight": 0.36
+      "weight": 0.39
     },
     {
       "name": "Indian Oil Corporation Ltd.",
       "symbol": "IOC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 0.36
+      "weight": 0.39
     },
     {
-      "name": "Wipro Ltd.",
-      "symbol": "WIPRO",
-      "sector": "Information Technology",
+      "name": "Bank of Baroda",
+      "symbol": "BANKBARODA",
+      "sector": "Financial Services",
+      "weight": 0.38
+    },
+    {
+      "name": "Britannia Industries Ltd.",
+      "symbol": "BRITANNIA",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 0.38
+    },
+    {
+      "name": "Tata Power Co. Ltd.",
+      "symbol": "TATAPOWER",
+      "sector": "Power",
+      "weight": 0.38
+    },
+    {
+      "name": "CG Power and Industrial Solutions Ltd.",
+      "symbol": "CGPOWER",
+      "sector": "Capital Goods",
+      "weight": 0.37
+    },
+    {
+      "name": "Bajaj Holdings & Investment Ltd.",
+      "symbol": "BAJAJHLDNG",
+      "sector": "Financial Services",
       "weight": 0.36
     },
     {
       "name": "DLF Ltd.",
       "symbol": "DLF",
       "sector": "Realty",
+      "weight": 0.36
+    },
+    {
+      "name": "Tata Motors Passenger Vehicles Ltd.",
+      "symbol": "TMPV",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.36
+    },
+    {
+      "name": "Bosch Ltd.",
+      "symbol": "BOSCHLTD",
+      "sector": "Automobile and Auto Components",
       "weight": 0.35
     },
     {
@@ -452,52 +452,34 @@
       "weight": 0.35
     },
     {
+      "name": "Pidilite Industries Ltd.",
+      "symbol": "PIDILITIND",
+      "sector": "Chemicals",
+      "weight": 0.35
+    },
+    {
       "name": "Punjab National Bank",
       "symbol": "PNB",
       "sector": "Financial Services",
       "weight": 0.35
     },
     {
-      "name": "Power Finance Corporation Ltd.",
-      "symbol": "PFC",
-      "sector": "Financial Services",
-      "weight": 0.34
-    },
-    {
-      "name": "Pidilite Industries Ltd.",
-      "symbol": "PIDILITIND",
-      "sector": "Chemicals",
-      "weight": 0.33
-    },
-    {
       "name": "Solar Industries India Ltd.",
       "symbol": "SOLARINDS",
       "sector": "Chemicals",
-      "weight": 0.33
+      "weight": 0.35
     },
     {
-      "name": "Bosch Ltd.",
-      "symbol": "BOSCHLTD",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.31
+      "name": "Wipro Ltd.",
+      "symbol": "WIPRO",
+      "sector": "Information Technology",
+      "weight": 0.35
     },
     {
-      "name": "Canara Bank",
-      "symbol": "CANBK",
+      "name": "Power Finance Corporation Ltd.",
+      "symbol": "PFC",
       "sector": "Financial Services",
-      "weight": 0.31
-    },
-    {
-      "name": "Adani Energy Solutions Ltd.",
-      "symbol": "ADANIENSOL",
-      "sector": "Power",
-      "weight": 0.3
-    },
-    {
-      "name": "Adani Green Energy Ltd.",
-      "symbol": "ADANIGREEN",
-      "sector": "Power",
-      "weight": 0.29
+      "weight": 0.32
     },
     {
       "name": "Jindal Steel Ltd.",
@@ -506,82 +488,88 @@
       "weight": 0.29
     },
     {
+      "name": "ABB India Ltd.",
+      "symbol": "ABB",
+      "sector": "Capital Goods",
+      "weight": 0.28
+    },
+    {
+      "name": "Adani Energy Solutions Ltd.",
+      "symbol": "ADANIENSOL",
+      "sector": "Power",
+      "weight": 0.28
+    },
+    {
+      "name": "Canara Bank",
+      "symbol": "CANBK",
+      "sector": "Financial Services",
+      "weight": 0.28
+    },
+    {
       "name": "Vedanta Ltd.",
       "symbol": "VEDL",
       "sector": "Metals & Mining",
-      "weight": 0.29
-    },
-    {
-      "name": "LTM Ltd.",
-      "symbol": "LTM",
-      "sector": "Information Technology",
       "weight": 0.28
     },
     {
       "name": "Polycab India Ltd.",
       "symbol": "POLYCAB",
       "sector": "Capital Goods",
-      "weight": 0.28
+      "weight": 0.27
     },
     {
       "name": "Hitachi Energy India Ltd.",
       "symbol": "POWERINDIA",
       "sector": "Capital Goods",
-      "weight": 0.28
+      "weight": 0.27
     },
     {
       "name": "Union Bank of India",
       "symbol": "UNIONBANK",
       "sector": "Financial Services",
-      "weight": 0.28
+      "weight": 0.27
     },
     {
-      "name": "ABB India Ltd.",
-      "symbol": "ABB",
-      "sector": "Capital Goods",
+      "name": "LTM Ltd.",
+      "symbol": "LTM",
+      "sector": "Information Technology",
       "weight": 0.26
+    },
+    {
+      "name": "Adani Green Energy Ltd.",
+      "symbol": "ADANIGREEN",
+      "sector": "Power",
+      "weight": 0.25
     },
     {
       "name": "Godrej Consumer Products Ltd.",
       "symbol": "GODREJCP",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 0.25
-    },
-    {
-      "name": "Vodafone Idea Ltd.",
-      "symbol": "IDEA",
-      "sector": "Telecommunication",
-      "weight": 0.22
+      "weight": 0.24
     },
     {
       "name": "Siemens Ltd.",
       "symbol": "SIEMENS",
       "sector": "Capital Goods",
-      "weight": 0.22
-    },
-    {
-      "name": "Siemens Energy India Ltd.",
-      "symbol": "ENRIN",
-      "sector": "Capital Goods",
-      "weight": 0.2
+      "weight": 0.23
     },
     {
       "name": "Zydus Lifesciences Ltd.",
       "symbol": "ZYDUSLIFE",
       "sector": "Healthcare",
+      "weight": 0.23
+    },
+    {
+      "name": "Siemens Energy India Ltd.",
+      "symbol": "ENRIN",
+      "sector": "Capital Goods",
+      "weight": 0.21
+    },
+    {
+      "name": "Vodafone Idea Ltd.",
+      "symbol": "IDEA",
+      "sector": "Telecommunication",
       "weight": 0.2
-    },
-    {
-      "name": "Hyundai Motor India Ltd.",
-      "symbol": "HYUNDAI",
-      "sector": "Automobile and Auto Components",
-      "weight": 0.19
-    },
-    {
-      "name": "Muthoot Finance Ltd.",
-      "symbol": "MUTHOOTFIN",
-      "sector": "Financial Services",
-      "weight": 0.19
     },
     {
       "name": "Hindustan Zinc Ltd.",
@@ -590,22 +578,34 @@
       "weight": 0.18
     },
     {
+      "name": "Hyundai Motor India Ltd.",
+      "symbol": "HYUNDAI",
+      "sector": "Automobile and Auto Components",
+      "weight": 0.18
+    },
+    {
+      "name": "Muthoot Finance Ltd.",
+      "symbol": "MUTHOOTFIN",
+      "sector": "Financial Services",
+      "weight": 0.18
+    },
+    {
       "name": "Ambuja Cements Ltd.",
       "symbol": "AMBUJACEM",
       "sector": "Construction Materials",
-      "weight": 0.17
-    },
-    {
-      "name": "Indian Railway Finance Corporation Ltd.",
-      "symbol": "IRFC",
-      "sector": "Financial Services",
-      "weight": 0.13
+      "weight": 0.14
     },
     {
       "name": "Tata Capital Ltd.",
       "symbol": "TATACAP",
       "sector": "Financial Services",
       "weight": 0.13
+    },
+    {
+      "name": "Indian Railway Finance Corporation Ltd.",
+      "symbol": "IRFC",
+      "sector": "Financial Services",
+      "weight": 0.12
     },
     {
       "name": "Mazagoan Dock Shipbuilders Ltd.",
@@ -618,89 +618,89 @@
     {
       "name": "Financial Services",
       "count": 23,
-      "weight": 35.6
+      "weight": 35.77
     },
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 6,
-      "weight": 8.67
-    },
-    {
-      "name": "Information Technology",
-      "count": 6,
-      "weight": 7.15
+      "weight": 8.18
     },
     {
       "name": "Automobile and Auto Components",
       "count": 9,
-      "weight": 7.04
+      "weight": 7.1
     },
     {
-      "name": "Fast Moving Consumer Goods",
-      "count": 7,
-      "weight": 5.54
+      "name": "Information Technology",
+      "count": 6,
+      "weight": 7.01
     },
     {
       "name": "Healthcare",
       "count": 8,
+      "weight": 6.01
+    },
+    {
+      "name": "Fast Moving Consumer Goods",
+      "count": 7,
       "weight": 5.49
-    },
-    {
-      "name": "Telecommunication",
-      "count": 2,
-      "weight": 4.67
-    },
-    {
-      "name": "Metals & Mining",
-      "count": 8,
-      "weight": 4.54
     },
     {
       "name": "Capital Goods",
       "count": 11,
-      "weight": 4.41
+      "weight": 4.46
     },
     {
-      "name": "Power",
-      "count": 6,
-      "weight": 3.48
+      "name": "Metals & Mining",
+      "count": 8,
+      "weight": 4.42
+    },
+    {
+      "name": "Telecommunication",
+      "count": 2,
+      "weight": 4.39
     },
     {
       "name": "Construction",
       "count": 1,
-      "weight": 3.35
+      "weight": 3.46
+    },
+    {
+      "name": "Power",
+      "count": 6,
+      "weight": 3.38
     },
     {
       "name": "Consumer Services",
       "count": 3,
-      "weight": 3.03
+      "weight": 3.32
     },
     {
       "name": "Consumer Durables",
       "count": 2,
-      "weight": 2.11
+      "weight": 2.16
     },
     {
       "name": "Construction Materials",
       "count": 3,
-      "weight": 2.03
+      "weight": 1.93
     },
     {
       "name": "Services",
       "count": 2,
-      "weight": 1.86
+      "weight": 1.88
     },
     {
       "name": "Chemicals",
       "count": 2,
-      "weight": 0.67
+      "weight": 0.7
     },
     {
       "name": "Realty",
       "count": 1,
-      "weight": 0.35
+      "weight": 0.36
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

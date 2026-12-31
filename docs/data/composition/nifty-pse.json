@@ -1,8 +1,8 @@
 {
   "slug": "nifty-pse",
   "index_name": "NIFTY Pse",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-pse",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20PSE_Sector.js",
@@ -10,86 +10,86 @@
   "completeness": "full",
   "stock_count": 20,
   "weight_coverage": 99.99,
-  "top10_weight": 76.63,
+  "top10_weight": 77.23,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "NTPC Ltd.",
       "symbol": "NTPC",
       "sector": "Power",
-      "weight": 12.94
+      "weight": 12.51
     },
     {
       "name": "Bharat Electronics Ltd.",
       "symbol": "BEL",
       "sector": "Capital Goods",
-      "weight": 11.94
+      "weight": 12.12
     },
     {
       "name": "Power Grid Corporation of India Ltd.",
       "symbol": "POWERGRID",
       "sector": "Power",
-      "weight": 10.28
+      "weight": 10.29
     },
     {
       "name": "Hindustan Aeronautics Ltd.",
       "symbol": "HAL",
       "sector": "Capital Goods",
-      "weight": 8.12
+      "weight": 8.58
     },
     {
       "name": "Coal India Ltd.",
       "symbol": "COALINDIA",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 7.6
+      "weight": 7.72
     },
     {
       "name": "Oil & Natural Gas Corporation Ltd.",
       "symbol": "ONGC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 7.04
+      "weight": 7.03
     },
     {
       "name": "Bharat Heavy Electricals Ltd.",
       "symbol": "BHEL",
       "sector": "Capital Goods",
-      "weight": 5.14
+      "weight": 5.38
     },
     {
       "name": "Bharat Petroleum Corporation Ltd.",
       "symbol": "BPCL",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 5.07
+      "weight": 4.93
     },
     {
       "name": "Indian Oil Corporation Ltd.",
       "symbol": "IOC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 4.33
+      "weight": 4.58
     },
     {
       "name": "GAIL (India) Ltd.",
       "symbol": "GAIL",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 4.17
+      "weight": 4.09
     },
     {
       "name": "Power Finance Corporation Ltd.",
       "symbol": "PFC",
       "sector": "Financial Services",
-      "weight": 4.01
-    },
-    {
-      "name": "REC Ltd.",
-      "symbol": "RECLTD",
-      "sector": "Financial Services",
-      "weight": 3.09
+      "weight": 3.74
     },
     {
       "name": "Hindustan Petroleum Corporation Ltd.",
       "symbol": "HINDPETRO",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 3.01
+      "weight": 3.17
+    },
+    {
+      "name": "REC Ltd.",
+      "symbol": "RECLTD",
+      "sector": "Financial Services",
+      "weight": 2.89
     },
     {
       "name": "NHPC Ltd.",
@@ -101,71 +101,71 @@
       "name": "National Aluminium Co. Ltd.",
       "symbol": "NATIONALUM",
       "sector": "Metals & Mining",
-      "weight": 2.28
-    },
-    {
-      "name": "Oil India Ltd.",
-      "symbol": "OIL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 1.99
-    },
-    {
-      "name": "NMDC Ltd.",
-      "symbol": "NMDC",
-      "sector": "Metals & Mining",
-      "weight": 1.95
+      "weight": 2.12
     },
     {
       "name": "Steel Authority of India Ltd.",
       "symbol": "SAIL",
       "sector": "Metals & Mining",
-      "weight": 1.9
+      "weight": 2.11
+    },
+    {
+      "name": "Oil India Ltd.",
+      "symbol": "OIL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.94
+    },
+    {
+      "name": "NMDC Ltd.",
+      "symbol": "NMDC",
+      "sector": "Metals & Mining",
+      "weight": 1.84
     },
     {
       "name": "Indian Railway Finance Corporation Ltd.",
       "symbol": "IRFC",
       "sector": "Financial Services",
-      "weight": 1.51
+      "weight": 1.39
     },
     {
       "name": "Container Corporation of India Ltd.",
       "symbol": "CONCOR",
       "sector": "Services",
-      "weight": 1.19
+      "weight": 1.13
     }
   ],
   "sectors": [
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 7,
-      "weight": 33.22
-    },
-    {
-      "name": "Power",
-      "count": 3,
-      "weight": 25.65
+      "weight": 33.47
     },
     {
       "name": "Capital Goods",
       "count": 3,
-      "weight": 25.2
+      "weight": 26.08
+    },
+    {
+      "name": "Power",
+      "count": 3,
+      "weight": 25.23
     },
     {
       "name": "Financial Services",
       "count": 3,
-      "weight": 8.61
+      "weight": 8.02
     },
     {
       "name": "Metals & Mining",
       "count": 3,
-      "weight": 6.14
+      "weight": 6.06
     },
     {
       "name": "Services",
       "count": 1,
-      "weight": 1.19
+      "weight": 1.13
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftypselist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

@@ -1,261 +1,251 @@
 {
   "slug": "nifty100-quality-30",
   "index_name": "Nifty100 Quality 30",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty100-quality-30",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY100%20QUALITY%2030_Sector.js",
   "source_type": "official_nse_indices_sector_chart",
   "completeness": "full",
   "stock_count": 30,
-  "weight_coverage": 100.01,
-  "top10_weight": 47.33,
-  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled. The dated weight snapshot differs from the latest constituent list; the snapshot's own membership is shown.",
+  "weight_coverage": 100.0,
+  "top10_weight": 46.43,
+  "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "Tata Consultancy Services Ltd.",
       "symbol": "TCS",
       "sector": "Information Technology",
-      "weight": 5.71
-    },
-    {
-      "name": "Infosys Ltd.",
-      "symbol": "INFY",
-      "sector": "Information Technology",
-      "weight": 5.19
-    },
-    {
-      "name": "Divi's Laboratories Ltd.",
-      "symbol": "DIVISLAB",
-      "sector": "Healthcare",
-      "weight": 5.0
+      "weight": 5.06
     },
     {
       "name": "ITC Ltd.",
       "symbol": "ITC",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 4.96
+      "weight": 4.99
     },
     {
-      "name": "HCL Technologies Ltd.",
-      "symbol": "HCLTECH",
+      "name": "Infosys Ltd.",
+      "symbol": "INFY",
       "sector": "Information Technology",
-      "weight": 4.84
-    },
-    {
-      "name": "Bharat Electronics Ltd.",
-      "symbol": "BEL",
-      "sector": "Capital Goods",
-      "weight": 4.58
-    },
-    {
-      "name": "Hindustan Unilever Ltd.",
-      "symbol": "HINDUNILVR",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 4.53
+      "weight": 4.98
     },
     {
       "name": "Nestle India Ltd.",
       "symbol": "NESTLEIND",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 4.44
+      "weight": 4.97
     },
     {
-      "name": "Maruti Suzuki India Ltd.",
-      "symbol": "MARUTI",
-      "sector": "Automobile and Auto Components",
-      "weight": 4.26
+      "name": "BSE Ltd.",
+      "symbol": "BSE",
+      "sector": "Financial Services",
+      "weight": 4.92
     },
     {
-      "name": "Bajaj Auto Ltd.",
-      "symbol": "BAJAJ-AUTO",
-      "sector": "Automobile and Auto Components",
-      "weight": 3.82
+      "name": "Hindustan Unilever Ltd.",
+      "symbol": "HINDUNILVR",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 4.64
     },
     {
-      "name": "Hindustan Aeronautics Ltd.",
-      "symbol": "HAL",
+      "name": "Bharat Electronics Ltd.",
+      "symbol": "BEL",
       "sector": "Capital Goods",
-      "weight": 3.76
+      "weight": 4.52
+    },
+    {
+      "name": "HCL Technologies Ltd.",
+      "symbol": "HCLTECH",
+      "sector": "Information Technology",
+      "weight": 4.42
+    },
+    {
+      "name": "Divi's Laboratories Ltd.",
+      "symbol": "DIVISLAB",
+      "sector": "Healthcare",
+      "weight": 4.06
     },
     {
       "name": "Britannia Industries Ltd.",
       "symbol": "BRITANNIA",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 3.72
+      "weight": 3.87
+    },
+    {
+      "name": "Maruti Suzuki India Ltd.",
+      "symbol": "MARUTI",
+      "sector": "Automobile and Auto Components",
+      "weight": 3.84
     },
     {
       "name": "Eicher Motors Ltd.",
       "symbol": "EICHERMOT",
       "sector": "Automobile and Auto Components",
-      "weight": 3.59
+      "weight": 3.66
     },
     {
-      "name": "Tech Mahindra Ltd.",
-      "symbol": "TECHM",
-      "sector": "Information Technology",
-      "weight": 3.51
+      "name": "Hindustan Aeronautics Ltd.",
+      "symbol": "HAL",
+      "sector": "Capital Goods",
+      "weight": 3.41
     },
     {
-      "name": "Coal India Ltd.",
-      "symbol": "COALINDIA",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 3.45
+      "name": "Bajaj Auto Ltd.",
+      "symbol": "BAJAJ-AUTO",
+      "sector": "Automobile and Auto Components",
+      "weight": 3.36
     },
     {
       "name": "Asian Paints Ltd.",
       "symbol": "ASIANPAINT",
       "sector": "Consumer Durables",
-      "weight": 3.3
-    },
-    {
-      "name": "Solar Industries India Ltd.",
-      "symbol": "SOLARINDS",
-      "sector": "Chemicals",
-      "weight": 2.87
-    },
-    {
-      "name": "HDFC Asset Management Company Ltd.",
-      "symbol": "HDFCAMC",
-      "sector": "Financial Services",
-      "weight": 2.86
-    },
-    {
-      "name": "Dr. Reddy's Laboratories Ltd.",
-      "symbol": "DRREDDY",
-      "sector": "Healthcare",
-      "weight": 2.78
+      "weight": 3.34
     },
     {
       "name": "Hindustan Zinc Ltd.",
       "symbol": "HINDZINC",
       "sector": "Metals & Mining",
-      "weight": 2.74
+      "weight": 3.29
     },
     {
-      "name": "Bosch Ltd.",
-      "symbol": "BOSCHLTD",
-      "sector": "Automobile and Auto Components",
-      "weight": 2.42
+      "name": "Tech Mahindra Ltd.",
+      "symbol": "TECHM",
+      "sector": "Information Technology",
+      "weight": 3.29
+    },
+    {
+      "name": "Coal India Ltd.",
+      "symbol": "COALINDIA",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 3.13
+    },
+    {
+      "name": "HDFC Asset Management Company Ltd.",
+      "symbol": "HDFCAMC",
+      "sector": "Financial Services",
+      "weight": 2.99
+    },
+    {
+      "name": "Cummins India Ltd.",
+      "symbol": "CUMMINSIND",
+      "sector": "Capital Goods",
+      "weight": 2.86
+    },
+    {
+      "name": "Solar Industries India Ltd.",
+      "symbol": "SOLARINDS",
+      "sector": "Chemicals",
+      "weight": 2.79
     },
     {
       "name": "Pidilite Industries Ltd.",
       "symbol": "PIDILITIND",
       "sector": "Chemicals",
-      "weight": 2.38
+      "weight": 2.52
     },
     {
-      "name": "LTM Ltd.",
-      "symbol": "LTM",
-      "sector": "Information Technology",
-      "weight": 2.22
+      "name": "Bosch Ltd.",
+      "symbol": "BOSCHLTD",
+      "sector": "Automobile and Auto Components",
+      "weight": 2.27
     },
     {
-      "name": "Wipro Ltd.",
-      "symbol": "WIPRO",
-      "sector": "Information Technology",
+      "name": "Varun Beverages Ltd.",
+      "symbol": "VBL",
+      "sector": "Fast Moving Consumer Goods",
       "weight": 2.19
     },
     {
       "name": "ABB India Ltd.",
       "symbol": "ABB",
       "sector": "Capital Goods",
-      "weight": 2.14
+      "weight": 2.17
     },
     {
-      "name": "United Spirits Ltd.",
-      "symbol": "UNITDSPR",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 2.13
+      "name": "LTM Ltd.",
+      "symbol": "LTM",
+      "sector": "Information Technology",
+      "weight": 2.11
     },
     {
-      "name": "Varun Beverages Ltd.",
-      "symbol": "VBL",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 2.1
+      "name": "Wipro Ltd.",
+      "symbol": "WIPRO",
+      "sector": "Information Technology",
+      "weight": 1.95
     },
     {
       "name": "Zydus Lifesciences Ltd.",
       "symbol": "ZYDUSLIFE",
       "sector": "Healthcare",
-      "weight": 1.76
+      "weight": 1.53
     },
     {
       "name": "Godrej Consumer Products Ltd.",
       "symbol": "GODREJCP",
       "sector": "Fast Moving Consumer Goods",
-      "weight": 1.47
+      "weight": 1.51
     },
     {
       "name": "Mazagoan Dock Shipbuilders Ltd.",
       "symbol": "MAZDOCK",
       "sector": "Capital Goods",
-      "weight": 1.29
+      "weight": 1.36
     }
   ],
   "sectors": [
     {
-      "name": "Information Technology",
+      "name": "Fast Moving Consumer Goods",
       "count": 6,
-      "weight": 23.66
+      "weight": 22.18
     },
     {
-      "name": "Fast Moving Consumer Goods",
-      "count": 7,
-      "weight": 23.35
+      "name": "Information Technology",
+      "count": 6,
+      "weight": 21.8
+    },
+    {
+      "name": "Capital Goods",
+      "count": 5,
+      "weight": 14.32
     },
     {
       "name": "Automobile and Auto Components",
       "count": 4,
-      "weight": 14.09
+      "weight": 13.13
     },
     {
-      "name": "Capital Goods",
-      "count": 4,
-      "weight": 11.77
+      "name": "Financial Services",
+      "count": 2,
+      "weight": 7.92
     },
     {
       "name": "Healthcare",
-      "count": 3,
-      "weight": 9.54
+      "count": 2,
+      "weight": 5.59
     },
     {
       "name": "Chemicals",
       "count": 2,
-      "weight": 5.25
-    },
-    {
-      "name": "Oil Gas & Consumable Fuels",
-      "count": 1,
-      "weight": 3.45
+      "weight": 5.31
     },
     {
       "name": "Consumer Durables",
       "count": 1,
-      "weight": 3.3
-    },
-    {
-      "name": "Financial Services",
-      "count": 1,
-      "weight": 2.86
+      "weight": 3.34
     },
     {
       "name": "Metals & Mining",
       "count": 1,
-      "weight": 2.74
+      "weight": 3.29
+    },
+    {
+      "name": "Oil Gas & Consumable Fuels",
+      "count": 1,
+      "weight": 3.13
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_nifty100Quality30list.csv",
-  "membership_retrieved_on": "2026-12-30",
-  "membership_difference": {
-    "only_in_weight_snapshot": [
-      "DRREDDY",
-      "UNITDSPR"
-    ],
-    "only_in_current_list": [
-      "BSE",
-      "CUMMINSIND"
-    ]
-  }
+  "membership_retrieved_on": "2026-12-31"
 }

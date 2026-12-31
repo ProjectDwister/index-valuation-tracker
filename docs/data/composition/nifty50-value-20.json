@@ -1,8 +1,8 @@
 {
   "slug": "nifty50-value-20",
   "index_name": "Nifty50 Value 20",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/strategy-indices/nifty-50-value-20",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY50%20VALUE%2020_Sector.js",
@@ -10,177 +10,177 @@
   "completeness": "full",
   "stock_count": 20,
   "weight_coverage": 100.0,
-  "top10_weight": 79.46,
+  "top10_weight": 76.51,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "HDFC Bank Ltd.",
       "symbol": "HDFCBANK",
       "sector": "Financial Services",
-      "weight": 15.74
+      "weight": 14.91
     },
     {
       "name": "ICICI Bank Ltd.",
       "symbol": "ICICIBANK",
       "sector": "Financial Services",
-      "weight": 12.53
+      "weight": 12.77
     },
     {
       "name": "Reliance Industries Ltd.",
       "symbol": "RELIANCE",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 12.27
+      "weight": 12.23
     },
     {
       "name": "State Bank of India",
       "symbol": "SBIN",
       "sector": "Financial Services",
-      "weight": 9.57
+      "weight": 8.01
     },
     {
       "name": "Infosys Ltd.",
       "symbol": "INFY",
       "sector": "Information Technology",
-      "weight": 6.73
-    },
-    {
-      "name": "ITC Ltd.",
-      "symbol": "ITC",
-      "sector": "Fast Moving Consumer Goods",
-      "weight": 5.71
+      "weight": 6.46
     },
     {
       "name": "Axis Bank Ltd.",
       "symbol": "AXISBANK",
       "sector": "Financial Services",
-      "weight": 5.31
+      "weight": 5.07
     },
     {
-      "name": "Tata Consultancy Services Ltd.",
-      "symbol": "TCS",
-      "sector": "Information Technology",
-      "weight": 4.04
-    },
-    {
-      "name": "Kotak Mahindra Bank Ltd.",
-      "symbol": "KOTAKBANK",
-      "sector": "Financial Services",
-      "weight": 4.0
+      "name": "ITC Ltd.",
+      "symbol": "ITC",
+      "sector": "Fast Moving Consumer Goods",
+      "weight": 4.94
     },
     {
       "name": "Oil & Natural Gas Corporation Ltd.",
       "symbol": "ONGC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 3.56
+      "weight": 4.1
     },
     {
-      "name": "NTPC Ltd.",
-      "symbol": "NTPC",
-      "sector": "Power",
-      "weight": 2.89
+      "name": "Tata Consultancy Services Ltd.",
+      "symbol": "TCS",
+      "sector": "Information Technology",
+      "weight": 4.08
     },
     {
-      "name": "Coal India Ltd.",
-      "symbol": "COALINDIA",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.69
+      "name": "Kotak Mahindra Bank Ltd.",
+      "symbol": "KOTAKBANK",
+      "sector": "Financial Services",
+      "weight": 3.94
     },
     {
       "name": "Tata Motors Passenger Vehicles Ltd.",
       "symbol": "TMPV",
       "sector": "Automobile and Auto Components",
-      "weight": 2.56
+      "weight": 3.38
     },
     {
-      "name": "Hindalco Industries Ltd.",
-      "symbol": "HINDALCO",
-      "sector": "Metals & Mining",
-      "weight": 2.3
-    },
-    {
-      "name": "HCL Technologies Ltd.",
-      "symbol": "HCLTECH",
-      "sector": "Information Technology",
-      "weight": 2.27
-    },
-    {
-      "name": "Power Grid Corporation of India Ltd.",
-      "symbol": "POWERGRID",
+      "name": "NTPC Ltd.",
+      "symbol": "NTPC",
       "sector": "Power",
-      "weight": 1.99
+      "weight": 3.16
     },
     {
-      "name": "Grasim Industries Ltd.",
-      "symbol": "GRASIM",
-      "sector": "Construction Materials",
-      "weight": 1.9
+      "name": "Coal India Ltd.",
+      "symbol": "COALINDIA",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 2.84
     },
     {
       "name": "Tata Steel Ltd.",
       "symbol": "TATASTEEL",
       "sector": "Metals & Mining",
-      "weight": 1.8
+      "weight": 2.66
+    },
+    {
+      "name": "Hindalco Industries Ltd.",
+      "symbol": "HINDALCO",
+      "sector": "Metals & Mining",
+      "weight": 2.63
+    },
+    {
+      "name": "HCL Technologies Ltd.",
+      "symbol": "HCLTECH",
+      "sector": "Information Technology",
+      "weight": 2.4
+    },
+    {
+      "name": "Grasim Industries Ltd.",
+      "symbol": "GRASIM",
+      "sector": "Construction Materials",
+      "weight": 2.1
+    },
+    {
+      "name": "Power Grid Corporation of India Ltd.",
+      "symbol": "POWERGRID",
+      "sector": "Power",
+      "weight": 2.07
     },
     {
       "name": "Bajaj Finserv Ltd.",
       "symbol": "BAJAJFINSV",
       "sector": "Financial Services",
-      "weight": 1.18
+      "weight": 1.37
     },
     {
       "name": "Dr. Reddy's Laboratories Ltd.",
       "symbol": "DRREDDY",
       "sector": "Healthcare",
-      "weight": 0.96
+      "weight": 0.88
     }
   ],
   "sectors": [
     {
       "name": "Financial Services",
       "count": 6,
-      "weight": 48.33
+      "weight": 46.06
     },
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 3,
-      "weight": 18.51
+      "weight": 19.17
     },
     {
       "name": "Information Technology",
       "count": 3,
-      "weight": 13.04
-    },
-    {
-      "name": "Fast Moving Consumer Goods",
-      "count": 1,
-      "weight": 5.71
-    },
-    {
-      "name": "Power",
-      "count": 2,
-      "weight": 4.89
+      "weight": 12.95
     },
     {
       "name": "Metals & Mining",
       "count": 2,
-      "weight": 4.1
+      "weight": 5.3
+    },
+    {
+      "name": "Power",
+      "count": 2,
+      "weight": 5.23
+    },
+    {
+      "name": "Fast Moving Consumer Goods",
+      "count": 1,
+      "weight": 4.94
     },
     {
       "name": "Automobile and Auto Components",
       "count": 1,
-      "weight": 2.56
+      "weight": 3.38
     },
     {
       "name": "Construction Materials",
       "count": 1,
-      "weight": 1.9
+      "weight": 2.1
     },
     {
       "name": "Healthcare",
       "count": 1,
-      "weight": 0.96
+      "weight": 0.88
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_Nifty50_Value20.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }

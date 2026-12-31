@@ -1,8 +1,8 @@
 {
   "slug": "nifty-commodities",
   "index_name": "NIFTY Commodities",
-  "as_of": "2026-11-30",
-  "retrieved_on": "2026-12-30",
+  "as_of": "2026-12-31",
+  "retrieved_on": "2026-12-31",
   "source": "NSE Indices — Constituent & sector weights",
   "source_url": "https://www.niftyindices.com/indices/equity/thematic-indices/nifty-commodities",
   "data_url": "https://liveindexsa.niftyindices.com/jsonfiles/Sector/SectorialIndexDataNIFTY%20COMMODITIES_Sector.js",
@@ -10,44 +10,44 @@
   "completeness": "full",
   "stock_count": 30,
   "weight_coverage": 99.99,
-  "top10_weight": 63.12,
+  "top10_weight": 62.74,
   "coverage_note": "Official month-end index weights. Small differences from 100% are due to published rounding; weights are not rescaled.",
   "holdings": [
     {
       "name": "Reliance Industries Ltd.",
       "symbol": "RELIANCE",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 11.31
+      "weight": 10.03
     },
     {
       "name": "NTPC Ltd.",
       "symbol": "NTPC",
       "sector": "Power",
-      "weight": 7.52
+      "weight": 7.55
     },
     {
       "name": "UltraTech Cement Ltd.",
       "symbol": "ULTRACEMCO",
       "sector": "Construction Materials",
-      "weight": 7.16
-    },
-    {
-      "name": "Tata Steel Ltd.",
-      "symbol": "TATASTEEL",
-      "sector": "Metals & Mining",
-      "weight": 6.49
+      "weight": 7.04
     },
     {
       "name": "Hindalco Industries Ltd.",
       "symbol": "HINDALCO",
       "sector": "Metals & Mining",
-      "weight": 6.34
+      "weight": 6.63
+    },
+    {
+      "name": "Tata Steel Ltd.",
+      "symbol": "TATASTEEL",
+      "sector": "Metals & Mining",
+      "weight": 6.56
     },
     {
       "name": "JSW Steel Ltd.",
       "symbol": "JSWSTEEL",
       "sector": "Metals & Mining",
-      "weight": 6.06
+      "weight": 6.34
     },
     {
       "name": "Grasim Industries Ltd.",
@@ -59,173 +59,173 @@
       "name": "Coal India Ltd.",
       "symbol": "COALINDIA",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 4.42
+      "weight": 4.66
     },
     {
       "name": "Oil & Natural Gas Corporation Ltd.",
       "symbol": "ONGC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 4.1
+      "weight": 4.25
     },
     {
       "name": "Adani Power Ltd.",
       "symbol": "ADANIPOWER",
       "sector": "Power",
-      "weight": 3.95
-    },
-    {
-      "name": "Vedanta Aluminium Metal Ltd.",
-      "symbol": "VAML",
-      "sector": "Metals & Mining",
-      "weight": 3.05
+      "weight": 3.91
     },
     {
       "name": "Bharat Petroleum Corporation Ltd.",
       "symbol": "BPCL",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.95
+      "weight": 2.98
     },
     {
-      "name": "Tata Power Co. Ltd.",
-      "symbol": "TATAPOWER",
-      "sector": "Power",
-      "weight": 2.56
+      "name": "Vedanta Aluminium Metal Ltd.",
+      "symbol": "VAML",
+      "sector": "Metals & Mining",
+      "weight": 2.95
     },
     {
       "name": "Indian Oil Corporation Ltd.",
       "symbol": "IOC",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 2.52
+      "weight": 2.77
+    },
+    {
+      "name": "Tata Power Co. Ltd.",
+      "symbol": "TATAPOWER",
+      "sector": "Power",
+      "weight": 2.73
     },
     {
       "name": "Pidilite Industries Ltd.",
       "symbol": "PIDILITIND",
       "sector": "Chemicals",
-      "weight": 2.31
-    },
-    {
-      "name": "Adani Energy Solutions Ltd.",
-      "symbol": "ADANIENSOL",
-      "sector": "Power",
-      "weight": 2.05
-    },
-    {
-      "name": "Adani Green Energy Ltd.",
-      "symbol": "ADANIGREEN",
-      "sector": "Power",
-      "weight": 2.02
-    },
-    {
-      "name": "Vedanta Ltd.",
-      "symbol": "VEDL",
-      "sector": "Metals & Mining",
-      "weight": 2.02
+      "weight": 2.49
     },
     {
       "name": "Jindal Steel Ltd.",
       "symbol": "JINDALSTEL",
       "sector": "Metals & Mining",
-      "weight": 2.0
+      "weight": 2.04
     },
     {
-      "name": "SRF Ltd.",
-      "symbol": "SRF",
-      "sector": "Chemicals",
-      "weight": 1.8
+      "name": "Vedanta Ltd.",
+      "symbol": "VEDL",
+      "sector": "Metals & Mining",
+      "weight": 2.03
+    },
+    {
+      "name": "Adani Energy Solutions Ltd.",
+      "symbol": "ADANIENSOL",
+      "sector": "Power",
+      "weight": 2.02
     },
     {
       "name": "Hindustan Petroleum Corporation Ltd.",
       "symbol": "HINDPETRO",
       "sector": "Oil Gas & Consumable Fuels",
-      "weight": 1.75
+      "weight": 1.91
     },
     {
-      "name": "Shree Cement Ltd.",
-      "symbol": "SHREECEM",
-      "sector": "Construction Materials",
-      "weight": 1.65
-    },
-    {
-      "name": "UPL Ltd.",
-      "symbol": "UPL",
+      "name": "SRF Ltd.",
+      "symbol": "SRF",
       "sector": "Chemicals",
-      "weight": 1.51
+      "weight": 1.81
     },
     {
-      "name": "NHPC Ltd.",
-      "symbol": "NHPC",
+      "name": "Adani Green Energy Ltd.",
+      "symbol": "ADANIGREEN",
       "sector": "Power",
-      "weight": 1.41
-    },
-    {
-      "name": "APL Apollo Tubes Ltd.",
-      "symbol": "APLAPOLLO",
-      "sector": "Capital Goods",
-      "weight": 1.38
+      "weight": 1.79
     },
     {
       "name": "JSW Energy Ltd.",
       "symbol": "JSWENERGY",
       "sector": "Power",
-      "weight": 1.38
+      "weight": 1.5
     },
     {
-      "name": "Ambuja Cements Ltd.",
-      "symbol": "AMBUJACEM",
+      "name": "Shree Cement Ltd.",
+      "symbol": "SHREECEM",
       "sector": "Construction Materials",
-      "weight": 1.16
+      "weight": 1.49
     },
     {
-      "name": "Oil India Ltd.",
-      "symbol": "OIL",
-      "sector": "Oil Gas & Consumable Fuels",
-      "weight": 1.16
+      "name": "NHPC Ltd.",
+      "symbol": "NHPC",
+      "sector": "Power",
+      "weight": 1.47
     },
     {
-      "name": "NMDC Ltd.",
-      "symbol": "NMDC",
-      "sector": "Metals & Mining",
-      "weight": 1.14
+      "name": "APL Apollo Tubes Ltd.",
+      "symbol": "APLAPOLLO",
+      "sector": "Capital Goods",
+      "weight": 1.44
+    },
+    {
+      "name": "UPL Ltd.",
+      "symbol": "UPL",
+      "sector": "Chemicals",
+      "weight": 1.34
     },
     {
       "name": "Torrent Power Ltd.",
       "symbol": "TORNTPOWER",
       "sector": "Power",
-      "weight": 1.05
+      "weight": 1.2
+    },
+    {
+      "name": "Oil India Ltd.",
+      "symbol": "OIL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "weight": 1.17
+    },
+    {
+      "name": "NMDC Ltd.",
+      "symbol": "NMDC",
+      "sector": "Metals & Mining",
+      "weight": 1.11
+    },
+    {
+      "name": "Ambuja Cements Ltd.",
+      "symbol": "AMBUJACEM",
+      "sector": "Construction Materials",
+      "weight": 1.01
     }
   ],
   "sectors": [
     {
       "name": "Oil Gas & Consumable Fuels",
       "count": 7,
-      "weight": 28.21
+      "weight": 27.78
     },
     {
       "name": "Metals & Mining",
       "count": 7,
-      "weight": 27.1
+      "weight": 27.66
     },
     {
       "name": "Power",
       "count": 8,
-      "weight": 21.95
+      "weight": 22.17
     },
     {
       "name": "Construction Materials",
       "count": 4,
-      "weight": 15.75
+      "weight": 15.31
     },
     {
       "name": "Chemicals",
       "count": 3,
-      "weight": 5.61
+      "weight": 5.64
     },
     {
       "name": "Capital Goods",
       "count": 1,
-      "weight": 1.38
+      "weight": 1.44
     }
   ],
   "membership_source_url": "https://www.niftyindices.com/IndexConstituent/ind_niftycommoditieslist.csv",
-  "membership_retrieved_on": "2026-12-30"
+  "membership_retrieved_on": "2026-12-31"
 }
